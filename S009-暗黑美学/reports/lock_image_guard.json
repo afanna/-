@@ -1,0 +1,26 @@
+{
+  "status": "ok_pad",
+  "image": "D:\\down\\主题生成物\\S009-暗黑美学\\assets\\lock\\20261127_193029_036_ZQ_generated.png",
+  "raw_image": null,
+  "asset_kind": "wallpaper",
+  "draft": false,
+  "width": 1344,
+  "height": 2912,
+  "min_width": 1400,
+  "min_height": 3000,
+  "short_edge_tolerance": 0.05,
+  "shortfall_ratio": 0.04,
+  "allow_pad": true,
+  "watermark": null,
+  "sha256": "48f1d44e2c9927bb8c9809e7cbb15988062a60bb491faa50c527fbdf9e7f26ec",
+  "generated_at": "2026-11-27T19:30:29",
+  "attempts": [
+    {
+      "returncode": 0,
+      "duration_s": 16.23,
+      "output": "Generating image...\nPrompt: 竖版6:13比例、用于高端智能手机锁屏的纯黑银灰抽象金属壁纸...\n⚙️  生成时间可能较长，请耐心等待...\n⏳ Waiting for image generation API to complete...\n✅ 1 image(s) generated in 13.7s\n📊 本次计费: 5.5 输入0.0积分(0张) + 输出4.6积分(2K) = 4.6积分\n\nDownloading 1 image(s)...\n💾 Images Saved to: D:\\down\\主题生成物\\S009-暗黑美学\\assets\\lock\\20261127_193029_036_ZQ_generated.png\n",
+      "image": "D:\\down\\主题生成物\\S009-暗黑美学\\assets\\lock\\20261127_193029_036_ZQ_generated.png"
+    }
+  ],
+  "meta": "D:\\down\\主题生成物\\S009-暗黑美学\\assets\\lock\\20261127_193029_036_ZQ_generated.png.meta.json"
+}

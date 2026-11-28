@@ -1,0 +1,17 @@
+{
+  "theme": "S027-玻璃质感",
+  "decisions": [
+    "HarmonyOS 7.0 / specVersion 7.0 / apiVersion 5，直板机 1440×3120，DSL 虚拟宽 1080",
+    "核心材质：浅雾白冷灰蓝底 + 重度模糊光斑；锁屏玻璃卡片（半透明白、内高光、细亮边、柔和投影、磨砂颗粒）",
+    "动态：主题内 24 帧 GIF（540×1170，12 秒循环）表现玻璃高光缓慢斜向扫过 + 背景光斑漂移；另出独立 MP4（8fps，1080×2340）",
+    "图标：37 个入口（36 系统入口 + other_icons），程序化几何 glyph + 自制半透明磨砂玻璃底板 _glass_plate.png，遮罩自行生成",
+    "时间/日期颜色改为深灰蓝（#28323E / #37475A）以满足 L07 对比度",
+    "包体从 49MB 优化到 14MB：ambient GIF 降至 540×1170 / 96 色",
+    "用户已在三图总览确认效果后打包；未自动推送真机"
+  ],
+  "theme_dir": "D:\\down\\主题生成物\\S027-玻璃质感\\theme",
+  "hwt": "D:\\down\\主题生成物\\S027-玻璃质感\\theme\\build\\玻璃质感.hwt",
+  "gate": "dsl_lint FAIL=0 WARN=0；quality_gate FAIL=0 WARN=0",
+  "verification": "HWT ZIP 完整性通过，139 条目；必填资源齐全；GIF 24 帧/500ms；未真机验证",
+  "pending": null
+}

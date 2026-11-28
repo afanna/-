@@ -1,0 +1,36 @@
+{
+  "width": 540,
+  "height": 1170,
+  "elements": [
+    {
+      "name": "DateTime_2",
+      "type": "datetime",
+      "box": [
+        432,
+        660,
+        635,
+        721
+      ]
+    },
+    {
+      "name": "DateTime_3",
+      "type": "datetime",
+      "box": [
+        432,
+        772,
+        630,
+        797
+      ]
+    },
+    {
+      "name": "Rectangle_4",
+      "type": "rect",
+      "box": [
+        432,
+        824,
+        466,
+        858
+      ]
+    }
+  ]
+}

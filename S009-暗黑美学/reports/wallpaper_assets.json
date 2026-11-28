@@ -1,0 +1,36 @@
+{
+  "canvas": {
+    "width": 1440,
+    "height": 3120
+  },
+  "assets": {
+    "lock": {
+      "static": "D:\\down\\主题生成物\\S009-暗黑美学\\assets\\lock_static.png",
+      "dynamic": "D:\\down\\主题生成物\\S009-暗黑美学\\assets\\lock_dynamic.mp4",
+      "size": [
+        1440,
+        3120
+      ],
+      "video_size": [
+        720,
+        1560
+      ],
+      "duration_seconds": 8,
+      "fps": 24
+    },
+    "home": {
+      "static": "D:\\down\\主题生成物\\S009-暗黑美学\\assets\\home_static.png",
+      "dynamic": "D:\\down\\主题生成物\\S009-暗黑美学\\assets\\home_dynamic.mp4",
+      "size": [
+        1440,
+        3120
+      ],
+      "video_size": [
+        720,
+        1560
+      ],
+      "duration_seconds": 8,
+      "fps": 24
+    }
+  }
+}

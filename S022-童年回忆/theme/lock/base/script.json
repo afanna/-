@@ -1,0 +1,55 @@
+{
+  "nodeName": "Lockscreen",
+  "attributes": {"screenWidth": "1080", "frameRate": "30", "vibrate": "false"},
+  "childNodes": [
+    {
+      "nodeName": "Image",
+      "attributes": {"x": "0", "y": "0", "w": "1080", "h": "2340", "src": "courtyard_no_blades.jpg"},
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {"x": "393", "y": "1066", "w": "278", "h": "278", "src": "fan_blades.png", "pivotX": "139", "pivotY": "139"},
+      "childNodes": [
+        {
+          "nodeName": "RotationAnimation",
+          "attributes": {"repeat": "0"},
+          "childNodes": [
+            {"nodeName": "Rotation", "attributes": {"angle": "0", "time": "0"}, "childNodes": []},
+            {"nodeName": "Rotation", "attributes": {"angle": "360", "time": "2400"}, "childNodes": []}
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {"x": "0", "y": "0", "w": "1080", "h": "2340", "src": "sun_motes.png"},
+      "childNodes": [
+        {
+          "nodeName": "AlphaAnimation",
+          "attributes": {"repeat": "0"},
+          "childNodes": [
+            {"nodeName": "Alpha", "attributes": {"a": "100", "time": "0"}, "childNodes": []},
+            {"nodeName": "Alpha", "attributes": {"a": "210", "time": "1800"}, "childNodes": []},
+            {"nodeName": "Alpha", "attributes": {"a": "100", "time": "3600"}, "childNodes": []}
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "DateTime",
+      "attributes": {"x": "96", "y": "318", "color": "#193C30", "size": "184", "format": "HH:mm", "fontFamily": "serif"},
+      "childNodes": []
+    },
+    {
+      "nodeName": "DateTime",
+      "attributes": {"x": "106", "y": "532", "color": "#F4EDCC", "size": "46", "format": "M月d日 EEEE"},
+      "childNodes": []
+    },
+    {
+      "nodeName": "Text",
+      "attributes": {"x": "108", "y": "616", "color": "#3F5F42", "size": "29", "text": "风把夏天吹回小时候"},
+      "childNodes": []
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "unit": "fraction",
+  "shapes": [
+    {
+      "type": "line",
+      "x1": 0.4,
+      "y1": 0.68,
+      "x2": 0.4,
+      "y2": 0.25,
+      "color": "$primary",
+      "width": 0.055
+    },
+    {
+      "type": "line",
+      "x1": 0.4,
+      "y1": 0.25,
+      "x2": 0.73,
+      "y2": 0.17,
+      "color": "$primary",
+      "width": 0.055
+    },
+    {
+      "type": "line",
+      "x1": 0.73,
+      "y1": 0.17,
+      "x2": 0.73,
+      "y2": 0.6,
+      "color": "$primary",
+      "width": 0.055
+    },
+    {
+      "type": "ellipse",
+      "cx": 0.3,
+      "cy": 0.7,
+      "rx": 0.11,
+      "ry": 0.08,
+      "color": "$highlight",
+      "width": 0.04,
+      "fill": true
+    },
+    {
+      "type": "ellipse",
+      "cx": 0.63,
+      "cy": 0.62,
+      "rx": 0.11,
+      "ry": 0.08,
+      "color": "$secondary",
+      "width": 0.04,
+      "fill": true
+    },
+    {
+      "type": "line",
+      "x1": 0.4,
+      "y1": 0.36,
+      "x2": 0.73,
+      "y2": 0.28,
+      "color": "$accent",
+      "width": 0.035
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+S010-手账拼贴 · 本次会话上下文记录
+========================================
+记录时间：2026-11-28 11:05 ~ 11:20（UTC+8）
+工作目录：D:\down\主题生成物\S010-手账拼贴
+
+一、用户原始需求
+- 想把手机变成一本少女手账，有贴纸、手绘元素和纸张质感。
+- 需要锁屏、背景、图标等产物，静态和动态背景最好都要有。
+- 本次会话上下文要生成 txt 文件，存放到 D:\down\主题生成物\S010-手账拼贴。
+- 鸿蒙版本为 7.0，其余设计细节由 Agent 决定。
+
+二、确认过的决策
+1. 主题范围：壁纸 + 锁屏 + 图标 + 动态锁屏（用户说"静态动态背景最好都要有"，据此
+   锁屏与桌面都做静态图 + 循环视频）。
+2. 目标系统：HarmonyOS 7.0，specVersion=7.0、apiVersion=5，直板机通用规格，
+   资源基准 1440×3120（screenWidth 1080）。
+3. 风格方向（Agent 决定）：
+   - 纸面：奶油米白 #FCF7F1，横向笔记线 + 左侧粉色装订边 + 纸纤维颗粒 + 页边内阴影 +
+     淡色水渍，做真实纸感。
+   - 配色：樱花粉 #F4ACC6 / 深粉 #D67698 / 薰衣草紫 #B79ADC / 暖黄 #FAE29E，
+     文字墨棕 #46302B。
+   - 贴纸元素：和纸胶带（粉紫斜纹、蓝白斜纹、黄白斜纹三种）、撕边便签卡、拍立得、
+     爱心、五角星、五瓣花、蝴蝶结、虚线框、彩色圆点、十字星芒、手绘波浪线。
+   - 手写感字体：锁屏页眉与便签小字用 Segoe Print（"my diary ♡"、"today is a
+     sweet day ~"），中文用系统默认字体避免真机缺字。
+4. 锁屏构图：顶部和纸胶带 + 手写页眉 → 时间（196px 大号）→ 日期（44px）→ 手绘虚线
+   → 便签卡主视觉（便签上贴爱心/小花/蝴蝶结/星星/星芒）→ 拍立得 → 底部手绘波浪线 +
+   "上滑解锁" + 箭头。保留常规上滑解锁，不做点击切换。
+5. 桌面构图：同一纸面语言但笔记线更淡（rule_alpha 120）、贴纸集中在顶部与底部，
+   中间大面积留白给图标。
+6. 动态效果：贴纸按正弦轨迹轻微上下浮动（振幅 12~26px）、纸面斜向柔光缓慢扫过、
+   16 个星点/圆点自下向上缓慢飘落；8 秒 / 24fps / 720×1560 无缝循环，无音轨。
+7. 图标：奶油纸片圆角底板（radius 0.24）+ 粉色细边 #E8A9C0 + 纸纤维纹理；
+   glyph 为深棕 #5E443C 手绘抖动墨线（路径重采样 + 抖动 + 三层笔压叠加 + 纸张吸墨噪声）。
+8. 交付边界：不自动推送真机；动态效果与图标覆盖建议真机验证。
+
+三、关键实现路径
+- 素材：scripts/build_wallpapers.py 纯本地绘制纸面与贴纸，PIL + numpy 合成；
+  视频用 imageio_ffmpeg 逐帧写入 libx264（yuv420p、crf19、faststart、-an）。
+- DSL：scripts/write_dsl.py 生成 lock/home 的 script.json、manifest.json、
+  description.json、i18n；字段依据 Wiki 快照 d_datetime / d_text / d_video /
+  d_pos_ani / d_geo / spec.txt。
+- 图标：scripts/draw_glyphs.py 绘制 54 个手绘 glyph（1024px 画布），
+  icon_pipeline.py 合成 foreground，scripts/paper_plates.py 合成纸片底板与 other_icons。
+- 预览与质检：preview_suite.py → quality_gate.py（FAIL=0）→
+  make_home_icons_preview.py → make_preview_sheet.py（三图总图）。
+- 打包：build_package.py 组装 + 质检 + pack_hwt，输出 10.1 MB 的 .hwt。
+- AIGC：aigc-marker-win 为静态 PNG 与 MP4 写入隐式元数据标识（不加水印）。
+
+四、遇到的问题与处理
+1. 首版动态视频把浮动贴纸同时烘焙进底图和逐帧叠加，出现重影；改为
+   build_*_wallpaper(with_float=False) 生成视频底图，贴纸只在视频帧内叠加。
+2. 首版 lock_dynamic.mp4 / home_dynamic.mp4 未拷入 theme_source 资源目录，
+   预览报"资源不存在"；已补拷贝，复跑后无资源缺失警告。
+3. quality_gate 首轮 FAIL=2（缺 preview/base/cover.jpg、cover_icons.jpg），
+   补 scripts/make_covers.py 生成商店封面与详情图后清零。
+4. quality_gate 首轮 L07 提示时间/日期与纸面背景对比度不足（文字亮度 86/115，
+   背景 245/247）；把 INK 加深到 #46302B、INK_SOFT 加深到 #553B34 后通过。
+5. 预览脚本对 Arc / Unlocker / StartPoint / EndPoint 报"未完整支持节点"，
+   属预览渲染器限制，非 DSL 错误；dsl_lint 与 quality_gate 均为 FAIL=0。
+
+五、质检结果
+- dsl_lint：lock / home 均 FAIL=0 WARN=0。
+- quality_gate（prepack，包根）：FAIL=0 WARN=9；WARN 为 #w/#h 系统变量提示、
+  lock_wallpaper_1.jpg 备用资源未直接引用，均属正常。
+- HWT：zip CRC 通过，130 个条目，54 个图标入口，description.specVersion=7.0。
+- 视频：720×1560 / 24fps / 8.0s / 192 帧 / h264；GIF 预览 540 宽 96 帧。
+
+六、产物清单
+S010_手账拼贴_HarmonyOS7.hwt   theme_source/   assets/   preview/
+icons.json   icon_groups.json   brief.md   安装说明.txt   本次会话上下文.txt
+scripts/（build_wallpapers / write_dsl / draw_glyphs / paper_plates /
+make_covers / verify_delivery）   reports/   交付校验清单.json
+
+七、未做与建议
+- 未推送真机，未做真机安装验证。
+- 未做折叠屏 / 平板专项适配（按直板机通用规格交付）。
+- 建议真机确认：动态视频循环是否流畅、图标在小尺寸下笔触是否仍可辨、
+  浅色纸面上时间文字在强光下的可读性。

@@ -1,0 +1,52 @@
+{
+  "unit": "fraction",
+  "shapes": [
+    {
+      "type": "circle",
+      "cx": 0.5,
+      "cy": 0.5,
+      "r": 0.3,
+      "color": "$primary",
+      "width": 0.04,
+      "fill": false
+    },
+    {
+      "type": "ellipse",
+      "cx": 0.5,
+      "cy": 0.5,
+      "rx": 0.14,
+      "ry": 0.3,
+      "color": "$secondary",
+      "width": 0.025,
+      "fill": false
+    },
+    {
+      "type": "line",
+      "x1": 0.2,
+      "y1": 0.5,
+      "x2": 0.8,
+      "y2": 0.5,
+      "color": "$highlight",
+      "width": 0.025
+    },
+    {
+      "type": "arc",
+      "cx": 0.5,
+      "cy": 0.5,
+      "r": 0.22,
+      "start": 200,
+      "end": 340,
+      "color": "$accent",
+      "width": 0.035
+    },
+    {
+      "type": "circle",
+      "cx": 0.72,
+      "cy": 0.25,
+      "r": 0.035,
+      "color": "$success",
+      "width": 0.04,
+      "fill": true
+    }
+  ]
+}

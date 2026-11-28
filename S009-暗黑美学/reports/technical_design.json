@@ -1,0 +1,11 @@
+{
+  "lockswipeUnlock": "loop",
+  "homeMotion": "loop",
+  "design": {
+    "screenWidth": 1080,
+    "screenHeight": 2340,
+    "lock_resource": "1440x3120",
+    "safe_margins_px_at_1440x3120": {"left":58,"right":58,"top":120,"bottom":120},
+    "node_sources": ["d_lockscreen.txt","d_wallpaper.txt","d_video.txt","d_image.txt","d_datetime.txt","d_text.txt","d_geo.txt","d_unlocker.txt"]
+  }
+}

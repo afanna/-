@@ -1,0 +1,116 @@
+S029-科技几何 · 会话上下文
+====================================
+生成方式：技能 harmonyos-theme-lockscreen（HarmonyOS 主题制作）
+目标 ROM：HarmonyOS 7.0（specVersion 7.0 / apiVersion 5）
+设备形态：直板机通用规格，1440×3120（screenWidth 虚拟宽 720，虚拟高 1560）
+生成日期：2026-11-28
+真机部署：本轮不做（未申请 AT、未调用 theme_upload）
+
+一、需求
+--------
+用户原话：把图标设计成由几何图形组成的未来科技风格。锁屏、背景、图标等
+          产物（静态动态背景最好都要有）和本次会话上下文生成 txt 文件
+          存放到 D:\down\主题生成物\S029-科技几何，鸿蒙是 7.0 版本，
+          其他的你来决定。
+
+范围（三件套全做，含动态）：
+  - 锁屏：静态 + 动态（虚线环自转 60s/圈 + 轨道虚线长短呼吸 + 环心光环呼吸）
+  - 桌面背景：静态 + 动态（细圆环呼吸 + 青色方点上下漂移 9s 一来回 + 六边形线框自转 80s/圈）
+  - 应用图标：36 个系统应用，程序化几何线描（无 AI 生图）
+
+风格裁定（“其他的你来决定”部分）：
+  - 配色：深空底 #05080F / 科技青 #3CF0D4 / 电紫蓝 #6E7CFF / 白青 #E8FFFB
+  - 造型：双层圆环、六边形、三角、方点、细直线、极暗网格、四角框线
+  - 光感：局部青色/紫色柔光晕（仅壁纸，图标不用渐变）
+  - 禁忌：文字（图标内）、写实插画、大面积彩色块、复杂插画
+
+交付边界：主题包 hwt + 静态壁纸 + 动态预览 GIF + 三图总图 + 需求文档 + 本上下文；
+          不做折叠屏/平板适配，不做三方图标回退（other_icons），不推真机。
+
+二、产物清单
+------------
+主题包
+  S029-科技几何.hwt                     2,000,924 字节（zip，正斜杠条目，94 个条目；
+                                        包内含 description.json / i18n / lock / home /
+                                        icons / preview / animation_intents.json）
+  build\科技几何\                        解包后的包根（闸门 --src 指向这里）
+  build\科技几何.hwt                     同一份包（pack_hwt 输出副本）
+
+锁屏（lock/）
+  lock\manifest.json                     type=script、clockVisible=false、
+                                        wallpaperTouchable=true
+  lock\base\script.json                  3,287 字节；Lockscreen 根，screenWidth=720
+                                        Image 背景 + 轨道 GIF（RotationAnimation repeat=0，
+                                        已声明 loop）+ 环心光环 GIF + DateTime 时间/日期
+                                        + 装饰文本 + 底部点击解锁 Button
+  lock\base\resources\lock_wallpaper_0.jpg      静态兜底壁纸 1440×3120，481,285 字节
+  lock\base\resources\unlock_wallpaper_0.jpg    解锁过渡壁纸 1440×3120，479,207 字节
+  lock\base\resources\orbit_ring.gif            1000×1000，28 帧，3.0s 循环，243,653 字节
+  lock\base\resources\core_glow.gif             520×520，22 帧，3.08s 循环，66,684 字节
+
+桌面（home/）
+  home\manifest.json                     type=script、wallpaperTouchable=false、permissions=[]
+  home\base\script.json                  2,512 字节；Wallpaper 根，screenWidth=720
+                                        Image 背景 + 呼吸圆环 GIF + 六边形线框（自转）
+                                        + 方点（PositionAnimation 上下漂移）
+  home\base\resources\home_wallpaper_0.jpg      桌面壁纸 1440×3120，454,213 字节
+  home\base\resources\home_pulse.gif            420×420，22 帧，3.12s 循环，70,379 字节
+  home\base\resources\hex_outline.png           560×560 透明 PNG，5,601 字节
+  home\base\resources\dot_cyan.png              48×48 透明 PNG，172 字节
+
+图标（icons/）
+  icons.json                             36 个入口 + style 契约（tech-geometry-v1）
+  icons\<bundle>\background.png          256×256 圆角矩形底板，圆角比例 0.22，色 #0B1224
+  icons\<bundle>\foreground.png          256×256 透明底几何线描 glyph，主色 #3CF0D4
+  assets\procedural\*.json               36 份几何 glyph 规格（圆/环/六边形/三角/线/方点）
+  assets\icons_work\contact_sheet.jpg    底板+前景合成总览图
+
+预览与壁纸
+  preview\总图-壁纸-锁屏-带图标桌面.png   1×3 总图（257,089 字节）
+  preview\总图-...-review.jpg            审阅版（每列 ≤540px）
+  preview\桌面-带图标.png                 1440×3120，20 个图标 + 中文应用名标签
+  preview\anim\锁屏动态预览.gif           540×1170，120 帧，60s 循环，4,335,693 字节
+  preview\anim\桌面动态预览.gif           540×1170，120 帧，79.2s 循环，3,251,986 字节
+  preview\base\cover.jpg                 1080×1920 主题库封面
+  preview\base\cover_icons.jpg           158×158 图标选择器预览
+  preview\base\detail\detail_0..2.jpg    1080×1920（0=锁屏，1=桌面，2=带图标桌面）
+  壁纸\锁屏壁纸-1440x3120.jpg             独立静态壁纸
+  壁纸\桌面壁纸-1440x3120.jpg             独立静态壁纸
+
+文档与脚本
+  brief.md                               已确认的效果描述文档
+  会话上下文_S029-科技几何.txt            本文件
+  assets\build_art.py                    壁纸 + 动态 GIF 生成脚本（坐标写 720 虚拟宽）
+  assets\gen_icons.py                    从技能 procedural 库生成本主题 icons.json
+  assets\build_preview_assets.py         封面/详情/图标选择器预览图生成
+  animation_intents.json                 持续氛围动画 loop 声明（3 项）
+
+三、质量闸门与检查结果
+----------------------
+  dsl_lint.py --src .                    lock FAIL=0 WARN=0；home FAIL=0 WARN=0
+  quality_gate.py --form icons
+    --icons-only --expected-icons 36     FAIL=0 WARN=0（36 个入口，256×256，alpha 正常）
+  preview_suite.py（1440×3120）          lock/home 均 coverage=1.0、strict_ok=true
+                                        锁屏日期+时间齐全（lockscreen_datetime ok=true）
+                                        无未支持节点、无未解析表达式、无缺失资源
+  quality_gate.py --stage prepack
+    --width 1440 --height 3120           包根 build\科技几何：FAIL=0 WARN=0
+  pack_hwt.py                            94 条目，全部正斜杠，无缓存/临时文件
+
+四、关键技术决定
+----------------
+1. 坐标系：screenWidth=720、虚拟高 1560；壁纸按 720 坐标绘制后统一 ×2 落盘 1440×3120。
+2. 锁屏时钟自绘（clockVisible=false），DateTime 直接用系统变量排版，避免双重时钟。
+3. GIF 用固定调色板（索引 0 透明 / 1 科技青 / 2 白青），避免自适应量化把青色压成杂色。
+4. 图标全部 procedural 本地绘制，跳过 AI 生图：几何图形可精确描述，风格一致性最高。
+5. 底板色 #0B1224 比壁纸底 #05080F 亮一阶，保证图标在深色壁纸上能浮起来。
+6. 总图顺序固定：壁纸 / 锁屏 / 带图标桌面；图标效果只通过桌面图呈现，不用 contact sheet。
+7. 动态分两层：DSL 属性动画（旋转、位移，长周期无缝循环）+ GIF 帧动画（虚线呼吸、光环脉动）。
+
+五、已知边界与后续可做
+----------------------
+  - 未做真机验证；动态效果以 DSL 属性动画 + GIF 实现，真机节奏需实机复核。
+  - 未提供 other_icons 三方图标回退，未装主题的三方应用沿用系统图标。
+  - 未做折叠屏 / 平板适配。
+  - 未做 AOD（息屏显示）样式、百变卡片、充电动效、一镜到底。
+  - 如需推真机：先跑 quality_gate.py --stage preupload，再走 theme_upload.py 一轮授权。

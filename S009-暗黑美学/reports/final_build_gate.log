@@ -1,0 +1,15 @@
+WARN L03  lock/base/script.json: root.childNodes[0] 引用 #w，未发现同名 Var；若为系统变量请核对 Wiki
+WARN L03  lock/base/script.json: root.childNodes[0] 引用 #h，未发现同名 Var；若为系统变量请核对 Wiki
+WARN L03  lock/base/script.json: root.childNodes[1] 引用 #w，未发现同名 Var；若为系统变量请核对 Wiki
+WARN L03  lock/base/script.json: root.childNodes[1] 引用 #h，未发现同名 Var；若为系统变量请核对 Wiki
+WARN L07  lock/base/resources/lock_wallpaper_0.jpg: 锁屏存在连续 23% 高度的无内容空白带（阈值 18%）；请让主体铺满画面，不要用「渐暗收口」解释大片纯黑；当前为动态背景，仅核对静态兜底图
+WARN L03  home/base/script.json: root.childNodes[0] 引用 #w，未发现同名 Var；若为系统变量请核对 Wiki
+WARN L03  home/base/script.json: root.childNodes[0] 引用 #h，未发现同名 Var；若为系统变量请核对 Wiki
+WARN L03  home/base/script.json: root.childNodes[1] 引用 #w，未发现同名 Var；若为系统变量请核对 Wiki
+WARN L03  home/base/script.json: root.childNodes[1] 引用 #h，未发现同名 Var；若为系统变量请核对 Wiki
+RESULT: FAIL=0 WARN=9；自动检查通过
+
+C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\xiaoyiwork\agent\workspace\skills\harmonyos-theme-lockscreen-win\scripts\quality_gate.py:261: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  px = list(g.getdata())
+C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\xiaoyiwork\agent\workspace\skills\harmonyos-theme-lockscreen-win\scripts\quality_gate.py:354: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  mean = sum(region.getdata()) / (24 * 24)

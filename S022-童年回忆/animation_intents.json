@@ -1,0 +1,11 @@
+{
+  "animations": {
+    "root.childNodes[1].childNodes[0]": "loop",
+    "root.childNodes[2].childNodes[0]": "loop"
+  },
+  "notes": {
+    "fan_blades": "风扇持续匀速旋转，2400ms一圈",
+    "sun_motes": "光点轻微闪动，3600ms一循环",
+    "portable_gif": "36帧，6480ms，仅供查看"
+  }
+}

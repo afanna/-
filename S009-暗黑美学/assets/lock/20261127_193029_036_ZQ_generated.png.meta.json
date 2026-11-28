@@ -1,0 +1,17 @@
+{
+  "status": "ok_pad",
+  "image": "D:\\down\\主题生成物\\S009-暗黑美学\\assets\\lock\\20261127_193029_036_ZQ_generated.png",
+  "raw_image": null,
+  "asset_kind": "wallpaper",
+  "draft": false,
+  "width": 1344,
+  "height": 2912,
+  "min_width": 1400,
+  "min_height": 3000,
+  "short_edge_tolerance": 0.05,
+  "shortfall_ratio": 0.04,
+  "allow_pad": true,
+  "watermark": null,
+  "sha256": "48f1d44e2c9927bb8c9809e7cbb15988062a60bb491faa50c527fbdf9e7f26ec",
+  "generated_at": "2026-11-27T19:30:29"
+}

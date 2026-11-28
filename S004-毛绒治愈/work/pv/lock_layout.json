@@ -1,0 +1,26 @@
+{
+  "width": 540,
+  "height": 1170,
+  "elements": [
+    {
+      "name": "DateTime_2",
+      "type": "datetime",
+      "box": [
+        135,
+        300,
+        404,
+        381
+      ]
+    },
+    {
+      "name": "DateTime_3",
+      "type": "datetime",
+      "box": [
+        154,
+        432,
+        385,
+        460
+      ]
+    }
+  ]
+}

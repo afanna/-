@@ -1,0 +1,130 @@
+S024-儿童主题「恐龙探险乐园」本次会话上下文
+生成时间：2026-11-28
+会话目录：D:\down\主题生成物\S024-儿童主题
+
+===========================================================
+一、需求与已确认决策
+===========================================================
+用户原话要点：
+- 给小朋友做一套恐龙主题，颜色活泼一些，但图标还是要能认出来。
+- 范围：锁屏、背景、图标等；静态动态背景最好都要有。
+- 产物和本次会话上下文生成 txt 文件，存放到 D:\down\主题生成物\S024-儿童主题。
+- 鸿蒙是 7.0 版本，其他由我决定。
+
+据此确定的方案（brief.md / 需求效果说明.md 已写入）：
+- 目标平台：HarmonyOS 7.0 直板机通用规格，specVersion=7.0，apiVersion=5。
+- 壁纸资源尺寸 1440×3120（直板机 Lock 互动壁纸规范），DSL 虚拟宽 screenWidth=1080，
+  虚拟高按 1440:3120 等比换算为 2340；锁屏与桌面 screenWidth 保持一致。
+- 视觉语言：扁平圆润儿童绘本插画、粗描边、纸片式层次。
+- 配色：薄荷绿 #4FB3A6 / 湖水蓝 #5AA9E6 / 阳光橙 #F2724F / 柠檬黄 #F2A93B /
+  珊瑚红 #E4633F / 奶油白 #FFF8E7；文字主色深蓝灰 #274A57。
+- 角色：薄荷绿小霸王龙为主角，浅紫小三角龙、橙色小翼龙为伙伴；不出现凶猛写实形象。
+- 图标策略：功能符号优先、恐龙只作点缀（本版用统一的圆润白色粗线符号 + 明快底色，
+  不做遮挡主体的角标，保证缩小后仍能认出是电话、相机、信息等）。
+- 动态实现：用 DSL 属性动画（PositionAnimation / RotationAnimation / AlphaAnimation）
+  驱动云朵漂移、叶片轻摆、星点呼吸，全部 repeat=0 无限循环、无声，并在
+  animation_intents.json 中声明 loop。没有使用 Video，避免视频资源体积与兼容风险。
+- 交互：仅保留上滑解锁（Unlocker），不做点击换壁纸，避免影响小朋友误触。
+
+===========================================================
+二、制作过程与关键命令
+===========================================================
+1) 壁纸底图（AI 生成，Seedream 5.0 Flash，2K，无水印）
+   - 锁屏底图：薄荷绿小霸王龙 + 三角龙 + 翼龙 + 丛林山丘 + 恐龙蛋脚印，上方天空留白。
+   - 桌面底图：以锁屏图为参考图保持角色一致，上方 2/3 大面积留白给图标，
+     恐龙只露出上半身趴在底部草地。
+   - 两张原图生成后等比缩放到 1440 宽、顶部用天空色延展补齐到 1440×3120，
+     避免裁掉两侧主体；接缝处做 90px 过渡。
+
+2) 装饰图层（scripts/build_theme.py 程序化绘制，透明 PNG）
+   - deco_cloud_a.png / deco_cloud_b.png：圆角云朵，横向缓慢漂移。
+   - deco_leaf_a.png / deco_leaf_b.png：叶片，绕顶部枢轴 ±10~12° 轻摆。
+   - deco_sparkle_a.png：四角星点，alpha 70→255→70 呼吸。
+   - deco_egg.png 生成后未使用，已从 resources 删除（避免质量闸门 L04 未引用告警）。
+
+3) DSL 脚本（scripts/build_theme.py 生成正式 script.json）
+   - lock/base/script.json：根节点 Lockscreen，screenWidth=1080，frameRate=30；
+     背景 Image(isBackground+center_crop) → 装饰层 → 时间 → 日期 → 主题名 → 上滑提示 → Unlocker。
+     时间 DateTime(format=HH:mm, size=196, color=#274A57, x=540,y=470, align=center)
+     日期 DateTime(format=M月d日 EEEE, size=46, color=#274A57, x=540,y=700)
+     标题 Text「恐龙探险乐园」size=34 color=#2F5A66，y=772
+     上滑提示 Text「上滑解锁」size=30 color=#1F3F4C，y=2238
+     Unlocker：StartPoint(0,1800,1080,540) → EndPoint(0,120,1080,1680)
+   - home/base/script.json：根节点 Wallpaper，同样的背景与装饰层，无时间日期。
+   - lock/manifest.json：type=script，image.src=unlock_wallpaper_0.jpg，
+     clockVisible=false（自绘时钟），quickToolsVisible=true，
+     quickToolsIconColor=#2E4A5A，formVisible=false，wallpaperTouchable=true。
+   - home/manifest.json：type=script，image.src=home_wallpaper_0.jpg，wallpaperTouchable=false。
+
+4) 应用图标（icon_pipeline.py + 程序化 glyph）
+   - 清单 icons.json：37 项（36 个系统入口 + other_icons），style.id=dino-park-v1，
+     glyph 为圆润粗线条、白色，background 为本地绘制圆角矩形（radius=0.24）。
+   - 首轮统一底色 #4FB3A6 后，按功能语义重铺 36 个明快底色（每个应用一种），
+     other_icons 用中性灰蓝 #8FA6B2，避免第三方应用撞色。
+   - 电话 com.ohos.contacts 与联系人 EntryAbility 分开制作。
+   - 遮罩：icons/icon_mask.svg 与 other_icons/icon_mask.png + pattern.json 本地生成。
+
+5) 质量闸门
+   python scripts/dsl_lint.py --src theme                        → FAIL=0 WARN=0
+   python scripts/quality_gate.py --src theme --stage prepack \
+     --width 1440 --height 3120 --expected-icons 36               → FAIL=0 WARN=0
+   期间修复：icons_work 从包内移出（G04 绝对路径）、补齐 other_icons 遮罩（I04）、
+   删除未引用的 deco_egg.png（L04）、把日期/标题/上滑提示改成深色以消除 L07 对比度告警。
+
+6) 预览与确认
+   - 静态：预览/壁纸_静态.png、预览/锁屏_静态.png、预览/桌面_静态.png（720×1560）
+   - 带图标桌面：make_home_icons_preview.py，图标边长 13.6% 屏宽、4 列、含应用名
+   - 总图：make_preview_sheet.py --review → 预览/预览总图.png（壁纸/锁屏/桌面 一行三列）
+   - 动图：make_preview.py 输出 120 帧 GIF，再抽帧压缩为 39 帧、399ms/帧 的交付版
+   - 已发送总图与两张动图给用户，用户回复「确认，打包」。
+
+7) 打包
+   build_package.py --src theme --name DinoPark --overwrite
+     --width 1440 --height 3120 --expected-icons 36
+     --aigc-marker <aigc-marker-win> --require-aigc
+   → theme/build/DinoPark.hwt，3.7MB，100 个条目，AIGC 隐式标识写入 91 个文件。
+
+===========================================================
+三、产物清单
+===========================================================
+恐龙探险乐园_S024.hwt        可直接安装的 HarmonyOS 7.0 主题包（= theme/build/DinoPark.hwt）
+theme/                       主题源工程
+  ├ description.json         id=local.dino.park.s024，specVersion=7.0，apiVersion=5
+  ├ i18n/zh-CN.json, en.json 主题标题与简介
+  ├ animation_intents.json   装饰节点 loop 声明
+  ├ lock/  home/  icons/     锁屏、桌面、图标三形态
+  └ preview/base/            cover.jpg(540×1170)、cover_icons.jpg(158×158)
+静态背景/
+  锁屏_恐龙探险乐园.png       1440×3120
+  桌面_恐龙探险乐园.png       1440×3120
+动态背景/
+  锁屏_恐龙探险乐园.gif       300×650，39 帧，399ms/帧，约 2.2MB
+  桌面_恐龙探险乐园.gif       300×650，39 帧，399ms/帧，约 1.6MB
+预览/
+  预览总图.png               壁纸/锁屏/带图标桌面 一行三列总图
+  壁纸_静态.png 锁屏_静态.png 桌面_静态.png 桌面_图标.png（720×1560）
+  锁屏_动态.gif 桌面_动态.gif（540×1170 原始渲染，120 帧，体积较大）
+  图标总览.png               36 个图标 + 应用名
+icons.json                   图标清单（含 style 契约与 37 项）
+icon_groups.json             图标分组映射
+icon_asset_sources.json      图标与壁纸素材来源说明
+procedural/                  程序化 glyph 定义（36 份）
+icons_work/                  图标中间产物与 contact sheet
+checks/build_report.json     打包报告
+checks/gate.json             质量闸门报告
+scripts/build_theme.py       壁纸处理 + 装饰层 + DSL + 元数据生成脚本
+brief.md / 需求效果说明.md   需求与效果文档
+work_notes.json              决策记录
+
+===========================================================
+四、边界与说明
+===========================================================
+- 本次未做真机部署，未在设备上验证实际显示与动效节奏；锁屏动效由 DSL 属性动画实现，
+  真机表现以安装后为准。
+- 壁纸底图为 AI 生成（Seedream 5.0 Flash），已通过 aigc-marker 写入隐式元数据；
+  装饰图层、图标、遮罩均为本地程序化绘制。
+- 图标使用统一的白色圆润粗线符号，未加恐龙角标，原因是在 256px 缩到桌面 98px 后，
+  角标会挤压主体识别度；若需要恐龙点缀，可后续单独加一层小图标。
+- 预览图由脚本渲染，不等同于真机 100% 还原（如系统字体、解锁动画不在预览中体现）。
+- 未使用 Video 节点，动态背景通过 DSL 属性动画实现，因此没有 mp4 资源；
+  如后续想要视频级动效（恐龙眨眼、走路），可另出 mp4 版本再打包。

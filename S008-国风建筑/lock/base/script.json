@@ -1,0 +1,269 @@
+{
+  "nodeName": "Lockscreen",
+  "attributes": {
+    "screenWidth": "540",
+    "frameRate": "60",
+    "vibrate": "false"
+  },
+  "childNodes": [
+    {
+      "nodeName": "ExternalCommands",
+      "attributes": {},
+      "childNodes": [
+        {
+          "nodeName": "Trigger",
+          "attributes": {
+            "action": "resume"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Command",
+              "attributes": {
+                "target": "eaveGlow.animation",
+                "value": "play"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Command",
+              "attributes": {
+                "target": "haloA.animation",
+                "value": "play"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Command",
+              "attributes": {
+                "target": "haloB.animation",
+                "value": "play"
+              },
+              "childNodes": []
+            }
+          ]
+        },
+        {
+          "nodeName": "Trigger",
+          "attributes": {
+            "action": "pause"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Command",
+              "attributes": {
+                "target": "eaveGlow.animation",
+                "value": "stop"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Command",
+              "attributes": {
+                "target": "haloA.animation",
+                "value": "stop"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Command",
+              "attributes": {
+                "target": "haloB.animation",
+                "value": "stop"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "src": "lock_wallpaper_0.jpg",
+        "isFullScreenNode": "true",
+        "isBackground": "true",
+        "scaleType": "center_crop"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "eaveGlow",
+        "src": "eave_glow.png",
+        "x": "0",
+        "y": "356",
+        "w": "540",
+        "h": "130",
+        "alpha": "150"
+      },
+      "childNodes": [
+        {
+          "nodeName": "PositionAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "-46",
+                "y": "0",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "46",
+                "y": "0",
+                "time": "4500"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "-46",
+                "y": "0",
+                "time": "9000"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "haloA",
+        "src": "halo_0.png",
+        "x": "236",
+        "y": "34",
+        "w": "300",
+        "h": "300",
+        "alpha": "90"
+      },
+      "childNodes": [
+        {
+          "nodeName": "AlphaAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "time": "0",
+                "a": "90"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "time": "3000",
+                "a": "150"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "time": "6000",
+                "a": "90"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "haloB",
+        "src": "halo_1.png",
+        "x": "300",
+        "y": "196",
+        "w": "220",
+        "h": "220",
+        "alpha": "70"
+      },
+      "childNodes": [
+        {
+          "nodeName": "AlphaAnimation",
+          "attributes": {
+            "delay": "1200",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "time": "0",
+                "a": "110"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "time": "3000",
+                "a": "55"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "time": "6000",
+                "a": "110"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "DateTime",
+      "attributes": {
+        "format": "HH:mm",
+        "size": "96",
+        "color": "#E8C766",
+        "x": "486",
+        "y": "132",
+        "align": "right"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "DateTime",
+      "attributes": {
+        "format": "M月d日 EEEE",
+        "size": "26",
+        "color": "#F3E4C2",
+        "x": "486",
+        "y": "262",
+        "align": "right"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Rectangle",
+      "attributes": {
+        "x": "330",
+        "y": "318",
+        "w": "156",
+        "h": "2",
+        "fillColor": "#C9A227"
+      },
+      "childNodes": []
+    }
+  ]
+}

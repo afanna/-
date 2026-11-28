@@ -1,0 +1,39 @@
+曜银 · Obsidian Silver — 安装与交付说明
+
+一、主题包
+文件：曜银_Obsidian_Silver_HarmonyOS7.hwt
+目标：HarmonyOS 7.0 直板手机通用规格。
+元信息：specVersion=7.0，apiVersion=5，version=1。
+
+二、包含内容
+1. 动态锁屏：低速银灰流光，循环播放；显示系统时间与日期；底部区域上滑解锁。
+2. 动态桌面：同主题低速流光，无触摸交互。
+3. 静态兜底：锁屏和桌面均内置 1440×3120 JPG 静态图。
+4. 独立壁纸：assets/lock_static.png、assets/home_static.png 为 1440×3120 PNG。
+5. 动态壁纸：assets/lock_dynamic.mp4、assets/home_dynamic.mp4 为 720×1560、24 fps、8 秒、无声 H.264 循环视频。
+6. 动图预览：preview/lock_motion.gif、preview/home_motion.gif，由实际 MP4 解码生成，各 96 帧、8 秒。
+7. 图标：54 个应用入口，含联系人独立 EntryAbility；256×256 分层 PNG。
+8. 第三方适配：other_icons 提供统一底板、边框、400×400 有效裁剪区和 pattern.json。
+9. 总览：preview/theme_overview.png；图标总览：preview/icons_contact_sheet.jpg。
+10. 制作源文件：theme_source/；图标清单 icons.json；映射 icon_groups.json；脚本 scripts/；检查报告 reports/。
+
+三、安装建议
+1. 将 HWT 文件传到手机。
+2. 优先使用 Theme Studio 的测试包/主题调试能力安装；若设备或主题应用支持本地 HWT 导入，也可按系统提示操作。
+3. 在“主题”中选择“曜银 · Obsidian Silver”，应用完整主题；如仅需单项，可在混搭中分别选择锁屏、壁纸或图标。
+4. 应用后测试亮屏、日期时间、上滑解锁、动态循环和常用应用图标。
+
+四、已知边界与验证状态
+1. 已通过 DSL 语义检查、图标结构检查及打包前质量闸门，FAIL=0。
+2. 已验证 MP4 尺寸、帧率、时长、完整帧数及相邻帧像素变化。
+3. 尚未在真实 HarmonyOS 7.0 设备上安装验证；不同设备对本地 HWT 导入、动态壁纸和图标包名覆盖可能存在差异。
+4. #w/#h 为规范中的屏幕宽高系统变量；质量工具未建立自定义变量时会产生提示，已按 Wiki 核对。
+5. 锁屏静态兜底图上方存在约 23% 高度低内容区域，用于时钟阅读；动态背景模式下该项仅提示、不阻塞。
+6. 电脑 DSL 预览器不模拟 Unlocker，故上滑解锁需要真机验证；MP4 动图由解码视频生成，确保展示真实流光。
+7. 壁纸图片已写入隐式 AIGC 元数据；当前环境缺少系统 ffmpeg，视频的隐式 AIGC 元数据未写入，视频本身仍可正常打包和播放。
+
+五、图标资源来源
+全部前景符号由本次任务使用本地几何绘制脚本生成，未使用第三方原始图标位图。
+通用底板、描边、蒙版和适配参数由本次任务制作。
+原生系统资源：未复制、未修改任何原生系统图标资源。
+部分应用包名可能随系统版本、地区或应用版本变化；未覆盖的应用由 other_icons 兜底。

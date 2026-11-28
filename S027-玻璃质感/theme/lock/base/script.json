@@ -1,0 +1,321 @@
+{
+  "nodeName": "Lockscreen",
+  "attributes": {
+    "screenWidth": "1080",
+    "frameRate": "8"
+  },
+  "childNodes": [
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "src": "lock_wallpaper_0.jpg",
+        "scaleType": "center_crop",
+        "isBackground": "true"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "glass_ambient",
+        "src": "ambient/glass_00.gif",
+        "w": "1080",
+        "h": "2340",
+        "scaleType": "fill"
+      },
+      "childNodes": [
+        {
+          "nodeName": "SourcesAnimation",
+          "attributes": {
+            "repeat": "0",
+            "delay": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_00.gif",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_01.gif",
+                "time": "500"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_02.gif",
+                "time": "1000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_03.gif",
+                "time": "1500"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_04.gif",
+                "time": "2000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_05.gif",
+                "time": "2500"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_06.gif",
+                "time": "3000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_07.gif",
+                "time": "3500"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_08.gif",
+                "time": "4000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_09.gif",
+                "time": "4500"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_10.gif",
+                "time": "5000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_11.gif",
+                "time": "5500"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_12.gif",
+                "time": "6000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_13.gif",
+                "time": "6500"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_14.gif",
+                "time": "7000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_15.gif",
+                "time": "7500"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_16.gif",
+                "time": "8000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_17.gif",
+                "time": "8500"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_18.gif",
+                "time": "9000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_19.gif",
+                "time": "9500"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_20.gif",
+                "time": "10000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_21.gif",
+                "time": "10500"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_22.gif",
+                "time": "11000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/glass_23.gif",
+                "time": "11500"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Text",
+      "attributes": {
+        "x": "540",
+        "y": "330",
+        "align": "center",
+        "text": "GLASS",
+        "size": "26",
+        "color": "#8B9AA8"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "DateTime",
+      "attributes": {
+        "x": "540",
+        "y": "376",
+        "align": "center",
+        "format": "HH:mm",
+        "size": "184",
+        "color": "#28323E"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "DateTime",
+      "attributes": {
+        "x": "540",
+        "y": "614",
+        "align": "center",
+        "format": "M月d日 EEEE",
+        "size": "42",
+        "color": "#37475A"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Text",
+      "attributes": {
+        "x": "540",
+        "y": "690",
+        "align": "center",
+        "text": "半透明 · 磨砂",
+        "size": "26",
+        "color": "#7B8B9A"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Text",
+      "attributes": {
+        "x": "540",
+        "y": "2124",
+        "align": "center",
+        "text": "上滑解锁",
+        "size": "30",
+        "color": "#4C5E70"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Unlocker",
+      "attributes": {
+        "name": "glass_unlock",
+        "bounceInitSpeed": "100",
+        "bounceAcceleration": "10"
+      },
+      "childNodes": [
+        {
+          "nodeName": "StartPoint",
+          "attributes": {
+            "x": "0",
+            "y": "1830",
+            "w": "1080",
+            "h": "510"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "EndPoint",
+          "attributes": {
+            "x": "0",
+            "y": "120",
+            "w": "1080",
+            "h": "1710"
+          },
+          "childNodes": []
+        }
+      ]
+    }
+  ]
+}

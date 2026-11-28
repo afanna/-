@@ -1,0 +1,129 @@
+S031-超简约（纯色极简）— 会话上下文记录
+生成时间：2026-11-28 10:27 ~ 10:35
+目标系统：HarmonyOS 7.0（specVersion=7.0，apiVersion=5）
+设备形态：直板机通用规格（1440×3120 资源，虚拟宽度 540）
+
+==================================================
+一、用户原始需求（原话要点）
+==================================================
+1. 最近喜欢"一整片奶白色的手机界面"，几乎没有图案，图标也淡一点。
+2. 需要锁屏、背景（桌面壁纸）、图标等产物，静态与动态背景最好都要有。
+3. 产物 + 本次会话上下文 txt 存放到：D:\down\主题生成物\S031-超简约（纯色极简）
+4. 鸿蒙 7.0 版本，其他细节由 Agent 决定。
+
+==================================================
+二、已确认的需求（brief.md，用户确认："确认需求文档"）
+==================================================
+整体：整屏一层暖白微渐变（#FBF8F4 → #F4EEE7），无图案、无光斑、无线条；
+文字用暖褐灰 #4A423A，图标底板比底色再白一档，图形用淡褐灰 #A79C90。
+
+锁屏：
+- 满屏奶白微渐变 + 极淡暖光呼吸（明暗 ±3% 左右，8 秒一循环）。
+- 时间 HH:mm 大号细体居中，日期 M月d日 EEEE 下一行小号，居中对齐。
+- 底部一行极淡"上滑解锁"提示。
+- 仅上滑解锁，无点击交互，时钟文字不做动画。
+
+桌面壁纸：同一套奶白渐变但更亮（#FDFBF8 → #F7F2EC），10 秒更慢更弱的呼吸光，不响应触摸。
+
+图标：
+- 圆角方形底板 #FDFBF7，无描边/阴影/渐变。
+- 单色淡褐灰 #A79C90 细线图形，线宽统一、圆角收尾。
+- 刻意"淡"，与壁纸对比度低，应用名标签清晰可读。
+- 覆盖系统常用应用，未覆盖的三方应用用 other_icons 缩小适配。
+
+明确不含：百变卡片、充电动效、一镜到底、锁屏点击交互、图标点击动效、视频壁纸。
+
+==================================================
+三、最终效果确认（用户答复："确认，可以打包"）
+==================================================
+第二次也是最后一次用户效果确认，看的是三图总图（静态壁纸 / 锁屏 / 带图标桌面）
++ 锁屏与桌面动态背景 GIF。确认后执行打包。
+
+==================================================
+四、技术实现
+==================================================
+包结构（StarAurora 规范）：
+  description.json / i18n/{zh,en}.json
+  lock/manifest.json + lock/base/script.json + resources
+  home/manifest.json + home/base/script.json + resources
+  icons/<bundle>/{background.png, foreground.png}
+  icons/other_icons/{background,foreground,icon_mask}.png + pattern.json
+  preview/base/cover.jpg + cover_icons.jpg
+
+锁屏 script.json（screenWidth=540，frameRate=30）：
+- Image 全屏 lock_wallpaper_0.jpg（isBackground=true, center_crop）
+- Image lock_glow（glow_lock.png, fill）+ AlphaAnimation repeat=0：
+  a=120 → a=235 @4000ms → a=120 @8000ms（无限呼吸）
+- DateTime HH:mm，size=168，color=#4A423A，x=270 y=330，align=center
+- DateTime M月d日 EEEE，size=34，color=#5A5147，x=270 y=546，align=center
+- Text "上滑解锁"，size=24，color=#8B8076，x=270 y=1076
+- Unlocker（bounceInitSpeed=100, bounceAcceleration=10）+
+  StartPoint(0,912,540,258) / EndPoint(0,60,540,1006)
+
+桌面 script.json（Wallpaper，screenWidth=540，frameRate=30）：
+- Image 全屏 home_wallpaper_0.jpg
+- Image home_glow（glow_home.png）+ AlphaAnimation repeat=0：
+  a=140 → a=225 @5000ms → a=140 @10000ms
+
+manifest：
+- lock：type=script，image.src=lock_wallpaper_0.jpg，clockVisible=false，
+  quickToolsVisible=true，formVisible=false，wallpaperTouchable=false
+- home：type=script，image.src=home_wallpaper_0.jpg，permissions=[]，wallpaperTouchable=false
+
+description.json：id=milky_pure_minimal_20261128，origin=online，
+  title/description 用 $t: 键，specVersion=7.0，version=1，apiVersion=5
+
+animation_intents.json：lock_glow/home_glow 均声明 "loop"，
+  lock 8s / home 10s，type=alpha，fps=15。
+
+图标：37 项清单（36 个 bundle 目录 + contacts EntryAbility 子目录），
+  全部走 procedural 路线（本地几何绘制，未用 AI 生图），
+  统一 glyph 色 #A79C90，底板 #FDFBF7，fill=0.54，line_ratio=0.042。
+  icon_pipeline 参数：--glyph-color "#A79C90" --background-color "#FDFBF7"
+  --allow-unlocked --no-generate --contact-sheet contact_sheet.jpg
+
+==================================================
+五、校验记录
+==================================================
+1. dsl_lint：lock FAIL=0 WARN=0，home FAIL=0 WARN=0。
+2. quality_gate --src <包根> --width 1440 --height 3120 --expected-icons 36：
+   RESULT FAIL=0 WARN=37（WARN 均为 I03 图标底板边缘近白，属于本主题刻意的奶白底色）。
+3. preview_suite：lock.gif 96 帧 / 8000ms，home.gif 96 帧 / 10000ms，
+   锁屏日期与时间均存在（lockscreen_datetime ok=true）。
+4. make_home_icons_preview：图标边长 73px（屏宽 13.5%），4 列，放置 20 个。
+5. build_package：BUILD_PACKAGE OK，size=3362197 字节，copied=92。
+   注意：首次用 --expected-icons 37 报 FAIL I02（实际入口 36），
+   因为 com.ohos.contacts 目录本身 + EntryAbility 子目录的计数规则，
+   改为 36 后通过。
+
+==================================================
+六、产物清单（D:\down\主题生成物\S031-超简约（纯色极简））
+==================================================
+S031-超简约（纯色极简）.hwt    打包好的主题包（3.36 MB）
+brief.md                       已确认的需求文档
+最终预览总图.jpg                静态壁纸 / 锁屏 / 带图标桌面 三图一行三列
+锁屏动态预览.gif                锁屏 8 秒呼吸光动态预览
+桌面动态预览.gif                桌面 10 秒呼吸光动态预览
+静态背景\锁屏_超简约奶白.png      1440×3120 静态锁屏壁纸
+静态背景\桌面_超简约奶白.png      1440×3120 静态桌面壁纸
+动态背景\锁屏_超简约奶白.mp4      1440×3120 H.264，8 秒循环
+动态背景\桌面_超简约奶白.mp4      1440×3120 H.264，10 秒循环
+动态背景\*_预览.gif              对应动态背景的小尺寸预览
+icons\                          36 个应用图标（background.png + foreground.png）
+icons.json                      图标清单与 style 契约
+icon_groups.json                图标分组映射
+icons_report.json               图标流水线报告
+contact_sheet.jpg               图标总览图
+build_assets.py                 壁纸 / 图标清单 / DSL 生成脚本
+make_dynamic_bg.py              动态背景 mp4 生成脚本
+theme\                          组装后的包根（未压缩，便于复查）
+
+==================================================
+七、已知边界与备注
+==================================================
+- 未部署到真机（用户本次未要求推送）。
+- 动态背景为锁屏/桌面内的呼吸光（AlphaAnimation），不是视频壁纸；
+  另附的 mp4 为静态交付素材，可直接当视频壁纸使用，但未进 hwt。
+- 图标为本地程序化几何绘制，未使用 AI 生图，因此未写 AIGC 标识。
+- 未覆盖的三方应用依赖 other_icons 回退（icon_mask + 缩小适配）。
+- 若后续需真机验证，按 theme_upload.py 流程推包；调整效果需重新走最终预览确认。

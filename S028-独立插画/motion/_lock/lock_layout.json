@@ -1,0 +1,236 @@
+{
+  "width": 720,
+  "height": 1560,
+  "elements": [
+    {
+      "name": "bg",
+      "type": "image",
+      "box": [
+        0,
+        0,
+        720,
+        1560
+      ]
+    },
+    {
+      "name": "sunBeam",
+      "type": "image",
+      "box": [
+        -150,
+        -60,
+        750,
+        1540
+      ]
+    },
+    {
+      "name": "fogFar_0",
+      "type": "image",
+      "box": [
+        -56,
+        600,
+        1023,
+        980
+      ]
+    },
+    {
+      "name": "fogFar_1",
+      "type": "image",
+      "box": [
+        2103,
+        600,
+        3183,
+        980
+      ]
+    },
+    {
+      "name": "fogMid_0",
+      "type": "image",
+      "box": [
+        -90,
+        940,
+        990,
+        1250
+      ]
+    },
+    {
+      "name": "fogMid_1",
+      "type": "image",
+      "box": [
+        2070,
+        940,
+        3150,
+        1250
+      ]
+    },
+    {
+      "name": "fogNear_0",
+      "type": "image",
+      "box": [
+        -144,
+        1380,
+        936,
+        1620
+      ]
+    },
+    {
+      "name": "fogNear_1",
+      "type": "image",
+      "box": [
+        2016,
+        1380,
+        3096,
+        1620
+      ]
+    },
+    {
+      "name": "firefly_00",
+      "type": "image",
+      "box": [
+        196,
+        1309,
+        238,
+        1351
+      ]
+    },
+    {
+      "name": "firefly_01",
+      "type": "image",
+      "box": [
+        398,
+        1749,
+        428,
+        1779
+      ]
+    },
+    {
+      "name": "firefly_02",
+      "type": "image",
+      "box": [
+        1229,
+        1418,
+        1265,
+        1454
+      ]
+    },
+    {
+      "name": "firefly_03",
+      "type": "image",
+      "box": [
+        1047,
+        1824,
+        1073,
+        1850
+      ]
+    },
+    {
+      "name": "firefly_04",
+      "type": "image",
+      "box": [
+        606,
+        1217,
+        640,
+        1251
+      ]
+    },
+    {
+      "name": "firefly_05",
+      "type": "image",
+      "box": [
+        1328,
+        2067,
+        1356,
+        2095
+      ]
+    },
+    {
+      "name": "firefly_06",
+      "type": "image",
+      "box": [
+        287,
+        2101,
+        319,
+        2133
+      ]
+    },
+    {
+      "name": "firefly_07",
+      "type": "image",
+      "box": [
+        845,
+        1531,
+        869,
+        1555
+      ]
+    },
+    {
+      "name": "firefly_08",
+      "type": "image",
+      "box": [
+        508,
+        2305,
+        542,
+        2339
+      ]
+    },
+    {
+      "name": "firefly_09",
+      "type": "image",
+      "box": [
+        1167,
+        2360,
+        1193,
+        2386
+      ]
+    },
+    {
+      "name": "firefly_10",
+      "type": "image",
+      "box": [
+        948,
+        2158,
+        970,
+        2180
+      ]
+    },
+    {
+      "name": "firefly_11",
+      "type": "image",
+      "box": [
+        246,
+        1656,
+        272,
+        1682
+      ]
+    },
+    {
+      "name": "clockText",
+      "type": "datetime",
+      "box": [
+        62,
+        470,
+        516,
+        607
+      ]
+    },
+    {
+      "name": "dateText",
+      "type": "datetime",
+      "box": [
+        66,
+        700,
+        297,
+        728
+      ]
+    },
+    {
+      "name": "hintText",
+      "type": "text",
+      "box": [
+        320,
+        1440,
+        400,
+        1460
+      ]
+    }
+  ]
+}

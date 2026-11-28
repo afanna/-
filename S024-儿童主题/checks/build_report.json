@@ -1,0 +1,35 @@
+{
+  "src": "D:\\down\\主题生成物\\S024-儿童主题\\theme",
+  "build_dir": "D:\\down\\主题生成物\\S024-儿童主题\\theme\\build\\DinoPark",
+  "out": "D:\\down\\主题生成物\\S024-儿童主题\\theme\\build\\DinoPark.hwt",
+  "forms": [
+    "lock",
+    "home",
+    "icons"
+  ],
+  "copied_files": 100,
+  "aigc": {
+    "script": "C:\\Users\\afan\\AppData\\Roaming\\xiaoyiWorkDebug\\users\\0da15bd2dffe198c\\xiaoyiwork\\agent\\workspace\\skills\\aigc-marker-win\\scripts\\main.py",
+    "total": 91,
+    "ok": 91,
+    "failed": 0,
+    "errors": [],
+    "duration_s": 23.99,
+    "enabled": true
+  },
+  "gate": {
+    "skipped": false,
+    "returncode": 0,
+    "log": "D:\\down\\主题生成物\\S024-儿童主题\\theme\\build\\DinoPark_gate.log",
+    "json": "D:\\down\\主题生成物\\S024-儿童主题\\checks\\gate.json",
+    "tail": [
+      "RESULT: FAIL=0 WARN=0；自动检查通过"
+    ]
+  },
+  "pack": {
+    "skipped": false,
+    "returncode": 0,
+    "size_bytes": 3806629
+  },
+  "duration_s": 25.38
+}

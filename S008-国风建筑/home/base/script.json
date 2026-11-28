@@ -1,0 +1,18 @@
+{
+  "nodeName": "Wallpaper",
+  "attributes": {
+    "screenWidth": "540"
+  },
+  "childNodes": [
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "src": "home_wallpaper_0.jpg",
+        "isFullScreenNode": "true",
+        "isBackground": "true",
+        "scaleType": "center_crop"
+      },
+      "childNodes": []
+    }
+  ]
+}

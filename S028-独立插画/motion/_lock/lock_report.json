@@ -1,0 +1,160 @@
+{
+  "script": "lock/base/script.json",
+  "form": "Lockscreen",
+  "canvas": {
+    "width": 720,
+    "height": 1560
+  },
+  "elements": 23,
+  "element_types": {
+    "image": 20,
+    "datetime": 2,
+    "text": 1
+  },
+  "animations": 31,
+  "infinite_animations": [
+    {
+      "target": "sunBeam",
+      "type": "alpha"
+    },
+    {
+      "target": "fogFar_0",
+      "type": "position"
+    },
+    {
+      "target": "fogFar_1",
+      "type": "position"
+    },
+    {
+      "target": "fogMid_0",
+      "type": "position"
+    },
+    {
+      "target": "fogMid_1",
+      "type": "position"
+    },
+    {
+      "target": "fogNear_0",
+      "type": "position"
+    },
+    {
+      "target": "fogNear_1",
+      "type": "position"
+    },
+    {
+      "target": "firefly_00",
+      "type": "position"
+    },
+    {
+      "target": "firefly_00",
+      "type": "alpha"
+    },
+    {
+      "target": "firefly_01",
+      "type": "position"
+    },
+    {
+      "target": "firefly_01",
+      "type": "alpha"
+    },
+    {
+      "target": "firefly_02",
+      "type": "position"
+    },
+    {
+      "target": "firefly_02",
+      "type": "alpha"
+    },
+    {
+      "target": "firefly_03",
+      "type": "position"
+    },
+    {
+      "target": "firefly_03",
+      "type": "alpha"
+    },
+    {
+      "target": "firefly_04",
+      "type": "position"
+    },
+    {
+      "target": "firefly_04",
+      "type": "alpha"
+    },
+    {
+      "target": "firefly_05",
+      "type": "position"
+    },
+    {
+      "target": "firefly_05",
+      "type": "alpha"
+    },
+    {
+      "target": "firefly_06",
+      "type": "position"
+    },
+    {
+      "target": "firefly_06",
+      "type": "alpha"
+    },
+    {
+      "target": "firefly_07",
+      "type": "position"
+    },
+    {
+      "target": "firefly_07",
+      "type": "alpha"
+    },
+    {
+      "target": "firefly_08",
+      "type": "position"
+    },
+    {
+      "target": "firefly_08",
+      "type": "alpha"
+    },
+    {
+      "target": "firefly_09",
+      "type": "position"
+    },
+    {
+      "target": "firefly_09",
+      "type": "alpha"
+    },
+    {
+      "target": "firefly_10",
+      "type": "position"
+    },
+    {
+      "target": "firefly_10",
+      "type": "alpha"
+    },
+    {
+      "target": "firefly_11",
+      "type": "position"
+    },
+    {
+      "target": "firefly_11",
+      "type": "alpha"
+    }
+  ],
+  "duration_ms": 76000,
+  "lockscreen_datetime": {
+    "required": true,
+    "date": true,
+    "time": true,
+    "ok": true
+  },
+  "issues": {
+    "unsupported_nodes": [],
+    "unresolved_expressions": [],
+    "missing_resources": [],
+    "clip_ignored": [],
+    "animation_warnings": [],
+    "lockscreen_datetime": []
+  },
+  "notes": [],
+  "coverage": 1.0,
+  "strict_ok": true,
+  "warnings": []
+}

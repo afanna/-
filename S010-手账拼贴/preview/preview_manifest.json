@@ -1,0 +1,49 @@
+{
+  "src": "D:\\down\\主题生成物\\S010-手账拼贴\\theme_source",
+  "out_dir": "D:\\down\\主题生成物\\S010-手账拼贴\\preview",
+  "width": 1440,
+  "height": 3120,
+  "fast": true,
+  "review": true,
+  "review_width": 540,
+  "forms": [
+    {
+      "form": "lock",
+      "script": "D:\\down\\主题生成物\\S010-手账拼贴\\theme_source\\lock\\base\\script.json",
+      "returncode": 0,
+      "lint": {
+        "script": "D:\\down\\主题生成物\\S010-手账拼贴\\theme_source\\lock\\base\\script.json",
+        "fail": 0,
+        "warn": 0,
+        "findings": []
+      },
+      "files": {
+        "static": "D:\\down\\主题生成物\\S010-手账拼贴\\preview\\lock.png",
+        "layout_png": "D:\\down\\主题生成物\\S010-手账拼贴\\preview\\lock_layout.png",
+        "layout_json": "D:\\down\\主题生成物\\S010-手账拼贴\\preview\\lock_layout.json",
+        "report": "D:\\down\\主题生成物\\S010-手账拼贴\\preview\\lock_report.json",
+        "review": "D:\\down\\主题生成物\\S010-手账拼贴\\preview\\lock_review.jpg",
+        "review_sheet": "D:\\down\\主题生成物\\S010-手账拼贴\\preview\\lock_review_sheet.jpg"
+      }
+    },
+    {
+      "form": "home",
+      "script": "D:\\down\\主题生成物\\S010-手账拼贴\\theme_source\\home\\base\\script.json",
+      "returncode": 0,
+      "lint": {
+        "script": "D:\\down\\主题生成物\\S010-手账拼贴\\theme_source\\home\\base\\script.json",
+        "fail": 0,
+        "warn": 0,
+        "findings": []
+      },
+      "files": {
+        "static": "D:\\down\\主题生成物\\S010-手账拼贴\\preview\\home.png",
+        "layout_png": "D:\\down\\主题生成物\\S010-手账拼贴\\preview\\home_layout.png",
+        "layout_json": "D:\\down\\主题生成物\\S010-手账拼贴\\preview\\home_layout.json",
+        "report": "D:\\down\\主题生成物\\S010-手账拼贴\\preview\\home_report.json",
+        "review": "D:\\down\\主题生成物\\S010-手账拼贴\\preview\\home_review.jpg",
+        "review_sheet": "D:\\down\\主题生成物\\S010-手账拼贴\\preview\\home_review_sheet.jpg"
+      }
+    }
+  ]
+}

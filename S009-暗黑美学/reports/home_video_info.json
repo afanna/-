@@ -1,0 +1,12 @@
+{
+  "size": [
+    720,
+    1560
+  ],
+  "fps": 24.0,
+  "duration": 8.0,
+  "decoded_frames": 192,
+  "codec": "h264",
+  "bytes": 314673,
+  "mean_pixel_delta_frame1_to2": 1.2445
+}

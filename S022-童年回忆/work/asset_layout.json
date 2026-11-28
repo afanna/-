@@ -1,0 +1,31 @@
+{
+  "source_size": [
+    1584,
+    2816
+  ],
+  "virtual_size": [
+    1080,
+    2340
+  ],
+  "fan_center": [
+    532,
+    1205
+  ],
+  "blade_size": [
+    278,
+    278
+  ],
+  "blade_xy": [
+    393.0,
+    1066.0
+  ],
+  "gif": {
+    "frames": 36,
+    "duration_ms": 6480,
+    "size": [
+      432,
+      936
+    ],
+    "bytes": 5174899
+  }
+}

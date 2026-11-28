@@ -1,0 +1,206 @@
+{
+  "unit": "fraction",
+  "shapes": [
+    {
+      "type": "rrect",
+      "x": 0.24,
+      "y": 0.14,
+      "w": 0.52,
+      "h": 0.24,
+      "radius": 0.06,
+      "color": "$accent",
+      "width": 0.04,
+      "fill": true
+    },
+    {
+      "type": "polygon",
+      "points": [
+        [
+          0.24,
+          0.34
+        ],
+        [
+          0.76,
+          0.34
+        ],
+        [
+          0.76,
+          0.42
+        ],
+        [
+          0.5,
+          0.54
+        ],
+        [
+          0.24,
+          0.42
+        ]
+      ],
+      "color": "$accent",
+      "fill": true
+    },
+    {
+      "type": "circle",
+      "cx": 0.5,
+      "cy": 0.215,
+      "r": 0.025,
+      "color": "$success",
+      "width": 0.014,
+      "fill": false
+    },
+    {
+      "type": "circle",
+      "cx": 0.539,
+      "cy": 0.2375,
+      "r": 0.025,
+      "color": "$highlight",
+      "width": 0.014,
+      "fill": false
+    },
+    {
+      "type": "circle",
+      "cx": 0.539,
+      "cy": 0.2825,
+      "r": 0.025,
+      "color": "$highlight",
+      "width": 0.014,
+      "fill": false
+    },
+    {
+      "type": "circle",
+      "cx": 0.5,
+      "cy": 0.305,
+      "r": 0.025,
+      "color": "$accent",
+      "width": 0.014,
+      "fill": false
+    },
+    {
+      "type": "circle",
+      "cx": 0.461,
+      "cy": 0.2825,
+      "r": 0.025,
+      "color": "$highlight",
+      "width": 0.014,
+      "fill": false
+    },
+    {
+      "type": "circle",
+      "cx": 0.461,
+      "cy": 0.2375,
+      "r": 0.025,
+      "color": "$success",
+      "width": 0.014,
+      "fill": false
+    },
+    {
+      "type": "circle",
+      "cx": 0.5,
+      "cy": 0.26,
+      "r": 0.015,
+      "color": "$highlight",
+      "width": 0.04,
+      "fill": true
+    },
+    {
+      "type": "polygon",
+      "points": [
+        [
+          0.18,
+          0.42
+        ],
+        [
+          0.5,
+          0.54
+        ],
+        [
+          0.5,
+          0.84
+        ],
+        [
+          0.18,
+          0.7
+        ]
+      ],
+      "color": "$porcelain",
+      "fill": true
+    },
+    {
+      "type": "polyline",
+      "points": [
+        [
+          0.18,
+          0.42
+        ],
+        [
+          0.5,
+          0.54
+        ],
+        [
+          0.5,
+          0.84
+        ],
+        [
+          0.18,
+          0.7
+        ],
+        [
+          0.18,
+          0.42
+        ]
+      ],
+      "color": "$highlight",
+      "width": 0.035
+    },
+    {
+      "type": "polygon",
+      "points": [
+        [
+          0.5,
+          0.54
+        ],
+        [
+          0.82,
+          0.42
+        ],
+        [
+          0.82,
+          0.7
+        ],
+        [
+          0.5,
+          0.84
+        ]
+      ],
+      "color": "$porcelain_dark",
+      "fill": true
+    },
+    {
+      "type": "polyline",
+      "points": [
+        [
+          0.5,
+          0.54
+        ],
+        [
+          0.82,
+          0.42
+        ],
+        [
+          0.82,
+          0.7
+        ],
+        [
+          0.5,
+          0.84
+        ],
+        [
+          0.5,
+          0.54
+        ]
+      ],
+      "color": "$primary",
+      "width": 0.035
+    }
+  ]
+}

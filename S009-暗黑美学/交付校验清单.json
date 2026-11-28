@@ -1,0 +1,1471 @@
+{
+  "status": "PASS",
+  "package": {
+    "zip_crc_test": "PASS",
+    "entries": 129,
+    "icon_entries": 54,
+    "required_files": "PASS",
+    "specVersion": "7.0",
+    "apiVersion": 5,
+    "hwt_bytes": 5688886
+  },
+  "file_count": 364,
+  "files": {
+    "assets\\home\\20261127_193108_843_Es_generated.png": {
+      "bytes": 3978928,
+      "sha256": "240ba215760123a2f1aaf3ae4f49a37fcce952c754d1a1d6a63f7feebbc4749c"
+    },
+    "assets\\home\\20261127_193108_843_Es_generated.png.meta.json": {
+      "bytes": 519,
+      "sha256": "bacb3d7c8e6987e2a8f0add43bfa15443e4f0c4b3f5e9e1e31a21e98ac3da17a"
+    },
+    "assets\\home_dynamic.mp4": {
+      "bytes": 314673,
+      "sha256": "27bd80b63b710af0b48d2dd9714bdff59a0347427ee0500ba4f6314fa5291914"
+    },
+    "assets\\home_static.png": {
+      "bytes": 1962631,
+      "sha256": "a4eacfa1d815a3d4520a31be102456ee4b6e4d93386cae60a5d8b12af45f1de1"
+    },
+    "assets\\lock\\20261127_193029_036_ZQ_generated.png": {
+      "bytes": 4006454,
+      "sha256": "48f1d44e2c9927bb8c9809e7cbb15988062a60bb491faa50c527fbdf9e7f26ec"
+    },
+    "assets\\lock\\20261127_193029_036_ZQ_generated.png.meta.json": {
+      "bytes": 519,
+      "sha256": "da318cd0d431f34ae12bd11c268b4f6d942b984c75ed99b39b58d77958b634fd"
+    },
+    "assets\\lock_dynamic.mp4": {
+      "bytes": 391659,
+      "sha256": "2f5dfb5c1cd4efb34b2d3bebe72728a59b75c18eb4e4c88c3ce7f3f923106021"
+    },
+    "assets\\lock_static.png": {
+      "bytes": 2127845,
+      "sha256": "4430e3432e9465c878c691893f7bb8ec20a5e8665d45b3f94132ae382c9d3383"
+    },
+    "brief.md": {
+      "bytes": 2612,
+      "sha256": "161c259dc9964bc1ab217839fec783c50c6e506d4e5755af65cc29d5b4fb2694"
+    },
+    "build\\package_root\\description.json": {
+      "bytes": 256,
+      "sha256": "d0554f9f9fae467a4881eeb1bb315662b41884e8f971c17cd1eef08bfe47670c"
+    },
+    "build\\package_root\\home\\base\\resources\\home_dynamic.mp4": {
+      "bytes": 314673,
+      "sha256": "27bd80b63b710af0b48d2dd9714bdff59a0347427ee0500ba4f6314fa5291914"
+    },
+    "build\\package_root\\home\\base\\resources\\home_wallpaper_0.jpg": {
+      "bytes": 664215,
+      "sha256": "cef6cba72e8a0658c6580eee7f8aebfad4e3ff2c3590e1001dc32fde7789c097"
+    },
+    "build\\package_root\\home\\base\\script.json": {
+      "bytes": 1209,
+      "sha256": "d6b7db18452c29ed897977c6e0569e98a0afb9adcf895b7c617ecf76f136579c"
+    },
+    "build\\package_root\\home\\manifest.json": {
+      "bytes": 121,
+      "sha256": "d47f80b77e8ee73b9f385963433ecf3e25d3377b12873181259c6468f2526ced"
+    },
+    "build\\package_root\\i18n\\en.json": {
+      "bytes": 176,
+      "sha256": "d099f788f82a264d5bb18481106b2b479b2f376ac148f732c49480f832977694"
+    },
+    "build\\package_root\\i18n\\zh.json": {
+      "bytes": 192,
+      "sha256": "556346d04c201837ba8830da414f218d80831e9ba005d295b3109c563edfd861"
+    },
+    "build\\package_root\\icons\\cn.wps.moffice_eng\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\cn.wps.moffice_eng\\foreground.png": {
+      "bytes": 11380,
+      "sha256": "fd5afafde629c86b5ae97d883aebb94b175044b1eed43aa1951fee36b1ad68ea"
+    },
+    "build\\package_root\\icons\\com.alibaba.android.rimet\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.alibaba.android.rimet\\foreground.png": {
+      "bytes": 12767,
+      "sha256": "36b3acaeff7126b7a166d10d4884c9f97868583ebf6551ddf76ab2254638fe84"
+    },
+    "build\\package_root\\icons\\com.autonavi.minimap\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.autonavi.minimap\\foreground.png": {
+      "bytes": 18836,
+      "sha256": "3a48a43c5790f9a0cb194b05e8256309a1e69cab9b5b4e2e02913189bf9342f2"
+    },
+    "build\\package_root\\icons\\com.baidu.BaiduMap\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.baidu.BaiduMap\\foreground.png": {
+      "bytes": 18836,
+      "sha256": "3a48a43c5790f9a0cb194b05e8256309a1e69cab9b5b4e2e02913189bf9342f2"
+    },
+    "build\\package_root\\icons\\com.eg.android.AlipayGphone\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.eg.android.AlipayGphone\\foreground.png": {
+      "bytes": 16990,
+      "sha256": "42e9c1e01d61be86a3a540088a1e21f47a4830d32708de649ec44820298379d5"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.ailife\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.ailife\\foreground.png": {
+      "bytes": 16160,
+      "sha256": "4ab0ddf52c7072d397bc0218d2a734c74ac1bc706415b1116adc489de0a8ecf2"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.browser\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.browser\\foreground.png": {
+      "bytes": 26546,
+      "sha256": "06fe78171e766bc3e08f76668faef86a352d21297700d84a046b25ffa747661a"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.calculator\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.calculator\\foreground.png": {
+      "bytes": 17526,
+      "sha256": "66887eeb7da5b3195b3c84a57bed81c8566dec6859cca825bb8967987109b01a"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.calendar\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.calendar\\foreground.png": {
+      "bytes": 17480,
+      "sha256": "2faa39c52f63719d8c9d6f71f1618dc4ec6dfa55d8a97921e0c09615eb112c00"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.camera\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.camera\\foreground.png": {
+      "bytes": 20092,
+      "sha256": "2bb18b865508e1a800bf6d8ffe2ef775561f6ebc9a32fd541986700ea07a7595"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.clock\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.clock\\foreground.png": {
+      "bytes": 26125,
+      "sha256": "7bb7c1c94e3e8763c207d6e1adecb9220675f6fa721ac3e1d7a0268c1e5ffe82"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.clouddrive\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.clouddrive\\foreground.png": {
+      "bytes": 15717,
+      "sha256": "7ed277dac68efa00ba3fceece46031e7c83ec2b119f62c1041f5aaff492bdbc0"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.dataclone\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.dataclone\\foreground.png": {
+      "bytes": 7782,
+      "sha256": "a7d14fb742d9bf6e8d36e002d8c597972b426866bec4f6f4fdbb2dc9e9a98aaa"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.email\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.email\\foreground.png": {
+      "bytes": 16052,
+      "sha256": "b98ac4d8a0296901ae15452d6303b00e0bea7d7abadc9a48577676fac51ef581"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.files\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.files\\foreground.png": {
+      "bytes": 3426,
+      "sha256": "2ef8c0f0a068deb520fb81fdb222d34c4a4247b2ca3613434c5ff95b6a2b8612"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.finddevice\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.finddevice\\foreground.png": {
+      "bytes": 19246,
+      "sha256": "c3d3fdfda4f98c3bddb2d5bb937e2a3dbfe7b401a7cec68cb723f1aebf90ecc5"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.health\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.health\\foreground.png": {
+      "bytes": 16815,
+      "sha256": "c331feb31c862eeb1b1d256747d4f62b4a2c5181779d97645565dc9ab8de59b5"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.hiskytone\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.hiskytone\\foreground.png": {
+      "bytes": 30586,
+      "sha256": "0e1045d291d09a52aa640bd4dd2186a0058aef11936af81bba225eaeb93f3847"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.meetime\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.meetime\\foreground.png": {
+      "bytes": 16501,
+      "sha256": "f7172d4b1e8b5f7b85fc89ef5d30aa476404fdbcaa170815d4790a41366b4c01"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.myhuawei\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.myhuawei\\foreground.png": {
+      "bytes": 27917,
+      "sha256": "74bcad2562c455800e8ee85980896b9bc0d0ade3d54ff6fd1f1ef7425e575aa5"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.notepad\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.notepad\\foreground.png": {
+      "bytes": 10970,
+      "sha256": "d4e9c3f126b02f5c44b79804fab20710b7989fc3278bcd9b2da32f1b4110ad02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.photos\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.photos\\foreground.png": {
+      "bytes": 12759,
+      "sha256": "e3c040fc74b6eb62f03f52759de76e289a51245e3a75c0cebf11c5f5c5c992f3"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.remotecontroller\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.remotecontroller\\foreground.png": {
+      "bytes": 15447,
+      "sha256": "82cef1e2a18a66b4436e901b39674f44b36be54f3b292b39cbe835f62889ddc5"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.settings\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.settings\\foreground.png": {
+      "bytes": 23747,
+      "sha256": "f77eb99e4b2d84ee35743f88b482d5bf21de5be5f316f62aa46e709d6b805125"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.simtoolkits\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.simtoolkits\\foreground.png": {
+      "bytes": 2415,
+      "sha256": "4b6586ad912ee2731de488b5f27b80141fb916b588bc210e379073e76b1138e1"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.soundrecorder\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.soundrecorder\\foreground.png": {
+      "bytes": 13912,
+      "sha256": "da5e2c1937a9e44604e0b9b9984a6b2e6152004c186bd3699c05c4f5ed621c36"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.tips\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.tips\\foreground.png": {
+      "bytes": 16807,
+      "sha256": "7f3e44aa0bdbb105a7d33f026b33980a1bc74d702874ae4a13e7e3a66d6cde31"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.vmall\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.vmall\\foreground.png": {
+      "bytes": 8739,
+      "sha256": "85a5332d084b8ae5541ed4d0620125b1902d0a284942c7ae8fd4e50945f2774e"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.wallet\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmos.wallet\\foreground.png": {
+      "bytes": 12333,
+      "sha256": "dd313c598f73ffac04041ff5934f8e1bda8d689c535db564b508004a578b2ca5"
+    },
+    "build\\package_root\\icons\\com.huawei.hmsapp.appgallery\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmsapp.appgallery\\foreground.png": {
+      "bytes": 15127,
+      "sha256": "b0c8a49255343f558633b6351498676a4f4b7be36a515549abf7ab1398ce2d34"
+    },
+    "build\\package_root\\icons\\com.huawei.hmsapp.books\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmsapp.books\\foreground.png": {
+      "bytes": 13543,
+      "sha256": "43955a120122e04ad2d5d62be072aacc52dc782408b2dc1feafabae3ec871324"
+    },
+    "build\\package_root\\icons\\com.huawei.hmsapp.compass\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmsapp.compass\\foreground.png": {
+      "bytes": 26546,
+      "sha256": "06fe78171e766bc3e08f76668faef86a352d21297700d84a046b25ffa747661a"
+    },
+    "build\\package_root\\icons\\com.huawei.hmsapp.gamecenter\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmsapp.gamecenter\\foreground.png": {
+      "bytes": 24430,
+      "sha256": "b82ba0bc6e08f2a29b34fcafb66a9ef21737a7dba4d4b56a2565a01fa6e909d5"
+    },
+    "build\\package_root\\icons\\com.huawei.hmsapp.himovie\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmsapp.himovie\\foreground.png": {
+      "bytes": 9538,
+      "sha256": "49a363110769b2f75ed7cdc039a569812b76a023a346e23c72af63b992fd0de6"
+    },
+    "build\\package_root\\icons\\com.huawei.hmsapp.litegames\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmsapp.litegames\\foreground.png": {
+      "bytes": 24430,
+      "sha256": "b82ba0bc6e08f2a29b34fcafb66a9ef21737a7dba4d4b56a2565a01fa6e909d5"
+    },
+    "build\\package_root\\icons\\com.huawei.hmsapp.music\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmsapp.music\\foreground.png": {
+      "bytes": 15026,
+      "sha256": "fac9c734133f141c86d5d7a4e557e53c021361d1730b878dd3a14ccaa02217ab"
+    },
+    "build\\package_root\\icons\\com.huawei.hmsapp.thememanager\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmsapp.thememanager\\foreground.png": {
+      "bytes": 26539,
+      "sha256": "a214618f563ae87a0155d7b2d1d71b9d113de06a44987328d3e490b823ce8bed"
+    },
+    "build\\package_root\\icons\\com.huawei.hmsapp.totemweather\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.huawei.hmsapp.totemweather\\foreground.png": {
+      "bytes": 20324,
+      "sha256": "c565b66437c483959820c77307fc964542b985dedd30a87e4d1da10e7ec88576"
+    },
+    "build\\package_root\\icons\\com.jingdong.app.mall\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.jingdong.app.mall\\foreground.png": {
+      "bytes": 13296,
+      "sha256": "d16fd6b6e8b2c25efee4c0db7eb7bea595db923c79d60cc63721be518a788d11"
+    },
+    "build\\package_root\\icons\\com.netease.cloudmusic\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.netease.cloudmusic\\foreground.png": {
+      "bytes": 22218,
+      "sha256": "d2d32b6996af3bdd99c465ef589bfd3c1ef4c27188fb79be44cd206f95a6e7da"
+    },
+    "build\\package_root\\icons\\com.ohos.contacts\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.ohos.contacts\\com.ohos.contacts.EntryAbility\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.ohos.contacts\\com.ohos.contacts.EntryAbility\\foreground.png": {
+      "bytes": 13961,
+      "sha256": "758c381eb79c16912ba42925fc1f90a3859ca958e407c816308e4bd88da06ca3"
+    },
+    "build\\package_root\\icons\\com.ohos.contacts\\foreground.png": {
+      "bytes": 12980,
+      "sha256": "1fbebb18cc730e4d8879f1a2f2a99686659b1327ad4d864f1424d691ba7f0e5e"
+    },
+    "build\\package_root\\icons\\com.ohos.mms\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.ohos.mms\\foreground.png": {
+      "bytes": 10886,
+      "sha256": "b928add8797e671949dee6acf2ad28d7af92c17bf94186bf7ae325f990735eac"
+    },
+    "build\\package_root\\icons\\com.sankuai.meituan\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.sankuai.meituan\\foreground.png": {
+      "bytes": 15821,
+      "sha256": "e51fd2696f8672f64ee6108fe13880a3b58f7da0b7478997887a78cb1148b139"
+    },
+    "build\\package_root\\icons\\com.sdu.didi.psnger\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.sdu.didi.psnger\\foreground.png": {
+      "bytes": 16894,
+      "sha256": "e10db93b84fa6549f23a8fef53dc47b05c53ee0e484ca84aaa2ebcff5b28ad5f"
+    },
+    "build\\package_root\\icons\\com.sina.weibo\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.sina.weibo\\foreground.png": {
+      "bytes": 25982,
+      "sha256": "5156c63e2adf32bac56b494059033e5c467a4e5aa217c184c5f17be14b83004e"
+    },
+    "build\\package_root\\icons\\com.ss.android.ugc.aweme\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.ss.android.ugc.aweme\\foreground.png": {
+      "bytes": 10015,
+      "sha256": "6a95ba6ac2f75dbbdd631905eb92ad0b00a2c431e6593f915af1275ae500c16f"
+    },
+    "build\\package_root\\icons\\com.taobao.taobao\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.taobao.taobao\\foreground.png": {
+      "bytes": 12668,
+      "sha256": "2eb3dc1b9714c534c126a7f4d7a6b366cf4e899494898e7c94b7c6296d1ce7a2"
+    },
+    "build\\package_root\\icons\\com.tencent.mm\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.tencent.mm\\foreground.png": {
+      "bytes": 16501,
+      "sha256": "f7172d4b1e8b5f7b85fc89ef5d30aa476404fdbcaa170815d4790a41366b4c01"
+    },
+    "build\\package_root\\icons\\com.tencent.mobileqq\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.tencent.mobileqq\\foreground.png": {
+      "bytes": 15345,
+      "sha256": "c17a4924327e2824ee3b2a69a8f7a8e3489b5313a26cd28c8b789ecaa1b6ba25"
+    },
+    "build\\package_root\\icons\\com.tencent.qqmusic\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.tencent.qqmusic\\foreground.png": {
+      "bytes": 15026,
+      "sha256": "fac9c734133f141c86d5d7a4e557e53c021361d1730b878dd3a14ccaa02217ab"
+    },
+    "build\\package_root\\icons\\com.xingin.xhs\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.xingin.xhs\\foreground.png": {
+      "bytes": 8957,
+      "sha256": "525359899af8459bd9778e581e368a9d33429e136e904e12a2542ee78aba0a3c"
+    },
+    "build\\package_root\\icons\\com.zhihu.android\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\com.zhihu.android\\foreground.png": {
+      "bytes": 10960,
+      "sha256": "e1f759e81c03dac68e29567705d94dfb8c7df8106195c01cf124587a2ef3fc3f"
+    },
+    "build\\package_root\\icons\\icon_mask.svg": {
+      "bytes": 187,
+      "sha256": "3cb23e36e57346de35df08a954684fb324462cef92378f004f16f86f3c144d41"
+    },
+    "build\\package_root\\icons\\other_icons\\background.png": {
+      "bytes": 32389,
+      "sha256": "e229a16c4de420b70b9de9174bf696b0c456cc16799f81f3fc0bed5a06152741"
+    },
+    "build\\package_root\\icons\\other_icons\\foreground.png": {
+      "bytes": 3030,
+      "sha256": "9b7408d177544c3e954f2ad47beb49ed607c9a11e34969b51fef0f31c9811ab8"
+    },
+    "build\\package_root\\icons\\other_icons\\icon_mask.png": {
+      "bytes": 2712,
+      "sha256": "ca1fb345a315c317e0d94a19bcd4896cca3a3bec5cb74bf459048019077140a0"
+    },
+    "build\\package_root\\icons\\other_icons\\pattern.json": {
+      "bytes": 190,
+      "sha256": "13853efa41c99d7e1657d98d0886362f6725e41d5ede1b17de448e76637cbcf0"
+    },
+    "build\\package_root\\icons\\tv.danmaku.bili\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "build\\package_root\\icons\\tv.danmaku.bili\\foreground.png": {
+      "bytes": 15139,
+      "sha256": "c3c18b82ddabea50ee40e543ea89bc9cb5fea00e8c8319f96732a36f77105f89"
+    },
+    "build\\package_root\\lock\\base\\resources\\lock_dynamic.mp4": {
+      "bytes": 391659,
+      "sha256": "2f5dfb5c1cd4efb34b2d3bebe72728a59b75c18eb4e4c88c3ce7f3f923106021"
+    },
+    "build\\package_root\\lock\\base\\resources\\lock_wallpaper_0.jpg": {
+      "bytes": 738595,
+      "sha256": "d5c727182e790d75869edf65b95b971f76b5d1327ba09ff71e27409f3dce9f54"
+    },
+    "build\\package_root\\lock\\base\\resources\\unlock_wallpaper_0.jpg": {
+      "bytes": 738595,
+      "sha256": "d5c727182e790d75869edf65b95b971f76b5d1327ba09ff71e27409f3dce9f54"
+    },
+    "build\\package_root\\lock\\base\\script.json": {
+      "bytes": 4120,
+      "sha256": "ab59cb601b7a326e10d213f6467d03ce777adcf4d2c1580d28a1efea692b306e"
+    },
+    "build\\package_root\\lock\\manifest.json": {
+      "bytes": 215,
+      "sha256": "b83ba4b79f4bf88250fb62f6e20c0823029a37044dd92fa1e9b2182094ff228d"
+    },
+    "build\\package_root\\preview\\base\\cover.jpg": {
+      "bytes": 369690,
+      "sha256": "0e8c2e94c03c8610038e729450291b2a823960c608a689e8998da2c22cf2a07c"
+    },
+    "build\\package_root\\preview\\base\\cover_icons.jpg": {
+      "bytes": 11420,
+      "sha256": "dfec662020065ea85da21a79bfcfbafc818cc2ccec970a26cd11a04500ec95c0"
+    },
+    "build\\package_root\\preview\\base\\detail\\detail_0.jpg": {
+      "bytes": 365620,
+      "sha256": "0edf93d9272bc656eb79a24de8728c65da490f537d6306da2c5e5cad00c0e86d"
+    },
+    "build\\package_root\\preview\\base\\detail\\detail_1.jpg": {
+      "bytes": 518313,
+      "sha256": "b0c66c8638c09620eb23a39a17f95c668c662d4ff3b0b1ceea0281677bb1955a"
+    },
+    "icon_groups.json": {
+      "bytes": 2259,
+      "sha256": "72183deb1cbc4b7a09bc7c826d00b42d8ef7116c06ac05fac4fffabec7fd7a0e"
+    },
+    "icons.json": {
+      "bytes": 16567,
+      "sha256": "a00dc0671008050fc4002381964e7db291ecd075c2a4035681a9190d43bd51c6"
+    },
+    "icons_work\\glyphs\\ailife.png": {
+      "bytes": 58768,
+      "sha256": "1c87f27f6854a0645640f893799223fbf1472faa4acf259e291343c68632819d"
+    },
+    "icons_work\\glyphs\\alipay.png": {
+      "bytes": 52624,
+      "sha256": "df9131fac37f2a614dba5522437a2e2407823fecb88b761b24ccfd8742708bd0"
+    },
+    "icons_work\\glyphs\\amap.png": {
+      "bytes": 68519,
+      "sha256": "545973aec5e9898d70f5cdfe2e16d40565cb8182d23a31e70154382879f197f0"
+    },
+    "icons_work\\glyphs\\appgallery.png": {
+      "bytes": 51369,
+      "sha256": "75177832862d6492c93686670918fb7b8b6d13f70e764a5370faeacd5df9676c"
+    },
+    "icons_work\\glyphs\\baidumap.png": {
+      "bytes": 68519,
+      "sha256": "545973aec5e9898d70f5cdfe2e16d40565cb8182d23a31e70154382879f197f0"
+    },
+    "icons_work\\glyphs\\bilibili.png": {
+      "bytes": 55264,
+      "sha256": "f5ccd01f89edea6947ce4b8803f341df2a2ced0806f247608cf9ca0adc3a3a30"
+    },
+    "icons_work\\glyphs\\books.png": {
+      "bytes": 43857,
+      "sha256": "788ce3f438a2a0d01e17ca31d6829d7cf6ffaa30b0bbed04a4b961c7d3e89b1e"
+    },
+    "icons_work\\glyphs\\browser.png": {
+      "bytes": 85825,
+      "sha256": "2185b88ac2457cfed43c9d19b2570d5fb4b58e7b64a9afc9015a2b221147b13a"
+    },
+    "icons_work\\glyphs\\calculator.png": {
+      "bytes": 55645,
+      "sha256": "22ab0749f5b34308e623d743d052295706d3ba8ce85aa9e9763a2507fad99920"
+    },
+    "icons_work\\glyphs\\calendar.png": {
+      "bytes": 52655,
+      "sha256": "1e2cc40653c379cdeae027351167f5b83af18a357443100abed255c7a19e6681"
+    },
+    "icons_work\\glyphs\\camera.png": {
+      "bytes": 70364,
+      "sha256": "44d2f6045d70e099b0f9d2b918ae0f95165f71cdd97f878a0b602ef097bde533"
+    },
+    "icons_work\\glyphs\\clock.png": {
+      "bytes": 75670,
+      "sha256": "22a0adb424307725ab4a04662ae823220e95104db10302da51dfb2dcef7e0737"
+    },
+    "icons_work\\glyphs\\clouddrive.png": {
+      "bytes": 48599,
+      "sha256": "c6c20e3013a344dd50ed1d725e84865fb11d920d52afeb14209d57ed65b2fcc9"
+    },
+    "icons_work\\glyphs\\compass.png": {
+      "bytes": 85825,
+      "sha256": "2185b88ac2457cfed43c9d19b2570d5fb4b58e7b64a9afc9015a2b221147b13a"
+    },
+    "icons_work\\glyphs\\contact_entry.png": {
+      "bytes": 53570,
+      "sha256": "4050ec65f859ade80c62fc55d4174451dcf73e59cefe985c3b8938a1ed6b6bca"
+    },
+    "icons_work\\glyphs\\dataclone.png": {
+      "bytes": 40152,
+      "sha256": "f4430f9d1f957b2804dd4fa81a0eb8f85989bb2dc74fb004c1ddd90a05178d47"
+    },
+    "icons_work\\glyphs\\didi.png": {
+      "bytes": 49066,
+      "sha256": "8df9b879b8eba6b727e187aeb1a3866070d0e8da6b77651918ad206ddbc79520"
+    },
+    "icons_work\\glyphs\\dingtalk.png": {
+      "bytes": 48385,
+      "sha256": "54ca529a6e0c060d85964ffbefe0a363fb2459e6d1a7a163221776b3de398cb2"
+    },
+    "icons_work\\glyphs\\douyin.png": {
+      "bytes": 41322,
+      "sha256": "08b13965f40f8b674a0750c717ab6c505164eab5a251b785537beace9bab1a2d"
+    },
+    "icons_work\\glyphs\\email.png": {
+      "bytes": 59463,
+      "sha256": "2ac7411959db7515c6c62fd270e04037329a30e79a60e2c4a58e4c5f24444eb1"
+    },
+    "icons_work\\glyphs\\files.png": {
+      "bytes": 41572,
+      "sha256": "88c114980105c85cb6d9a9e51ae397dbf39a30e017d7b45b8f4aa75425579b48"
+    },
+    "icons_work\\glyphs\\finddevice.png": {
+      "bytes": 70512,
+      "sha256": "569a2842df76ee8993c606de6cf31a4cbb6e7320ddafbb00f731de5bedbdf4ee"
+    },
+    "icons_work\\glyphs\\gamecenter.png": {
+      "bytes": 59903,
+      "sha256": "0ff0ddd650ba639001913558aa0b880e3fd40a9de6429733c506eeaccd4f4233"
+    },
+    "icons_work\\glyphs\\health.png": {
+      "bytes": 90590,
+      "sha256": "140bfec7ea03715fb6db81428016aedac45b435892493f47d82daeb56b4c858d"
+    },
+    "icons_work\\glyphs\\himovie.png": {
+      "bytes": 38920,
+      "sha256": "0281dde993d9e37c92ee18b12779c9da6e66e3f3bbe64661c6e9218cbdd167a0"
+    },
+    "icons_work\\glyphs\\hiskytone.png": {
+      "bytes": 92134,
+      "sha256": "1dd9b9b56d38b942eb05973cec21f7226412bcf65623e34ed55fc004b7ed5594"
+    },
+    "icons_work\\glyphs\\jd.png": {
+      "bytes": 75534,
+      "sha256": "46d084092555b1726e43914040796ac2f1227154b5569a56a7c9902bd812a02d"
+    },
+    "icons_work\\glyphs\\litegames.png": {
+      "bytes": 59903,
+      "sha256": "0ff0ddd650ba639001913558aa0b880e3fd40a9de6429733c506eeaccd4f4233"
+    },
+    "icons_work\\glyphs\\meetime.png": {
+      "bytes": 64404,
+      "sha256": "316d6a9ec6946d1854d9f30560b4ecc137a3ce7f08267322ed7d3a4895417cbf"
+    },
+    "icons_work\\glyphs\\meituan.png": {
+      "bytes": 55628,
+      "sha256": "72da864d26320303b263f4702707adeb4f95974a28e8516cef451ca129311edd"
+    },
+    "icons_work\\glyphs\\mms.png": {
+      "bytes": 43849,
+      "sha256": "6e9d20ad0c8375df5983bddcef9158fe496bf6d049efb260edeb5c5a80e25419"
+    },
+    "icons_work\\glyphs\\music.png": {
+      "bytes": 43144,
+      "sha256": "a67f566bfbf2e216c1d9db70e5f3dbe81de143416b73cee1c87ce7543f2b43e1"
+    },
+    "icons_work\\glyphs\\myhuawei.png": {
+      "bytes": 89916,
+      "sha256": "c931d54367c8ef6d67cfbdfdbbe41c0d2c76224c1d2cc08d0489340d38b4d0d9"
+    },
+    "icons_work\\glyphs\\netease.png": {
+      "bytes": 68199,
+      "sha256": "8566c358ea7f303e59fd6407c253dd1a257f2d279f23572531eb1e14d8e89924"
+    },
+    "icons_work\\glyphs\\notepad.png": {
+      "bytes": 44948,
+      "sha256": "c2828d314f85e9ff58722291734c2e9f0df97b206d853d5b336cd0984e4f587c"
+    },
+    "icons_work\\glyphs\\phone.png": {
+      "bytes": 48799,
+      "sha256": "68a4e35e47ec61cb6de13b85f8ccbd7341ced0e9c89add6ab719fd16002beba2"
+    },
+    "icons_work\\glyphs\\photos.png": {
+      "bytes": 50066,
+      "sha256": "0cb5aef48d3bbc1a2ffce56be8387ddf5ee62e9f5aae9ad808e72c0124a3bae6"
+    },
+    "icons_work\\glyphs\\qq.png": {
+      "bytes": 62101,
+      "sha256": "271828878377c8af58942d656055abf7554de26ba52ddb9bf665238b52045e8a"
+    },
+    "icons_work\\glyphs\\qqmusic.png": {
+      "bytes": 43144,
+      "sha256": "a67f566bfbf2e216c1d9db70e5f3dbe81de143416b73cee1c87ce7543f2b43e1"
+    },
+    "icons_work\\glyphs\\remotecontroller.png": {
+      "bytes": 62835,
+      "sha256": "c9d848aa19cf46394c6aef751f90f4426922b24e25522afba563b05762138eb1"
+    },
+    "icons_work\\glyphs\\settings.png": {
+      "bytes": 81513,
+      "sha256": "1930838e7a57413579749d7ec57e4e4e7cac023a577e4f646413c487c5a4ea1f"
+    },
+    "icons_work\\glyphs\\simtoolkits.png": {
+      "bytes": 40826,
+      "sha256": "103faf67262ff51d8830c929f0a60997b3623117e91e533630a7a102f087480e"
+    },
+    "icons_work\\glyphs\\soundrecorder.png": {
+      "bytes": 62568,
+      "sha256": "602aad25e52280bd875849b8a638b4986355b5d38e1e9736266d37d8eb0d6dd2"
+    },
+    "icons_work\\glyphs\\taobao.png": {
+      "bytes": 44643,
+      "sha256": "41e00753c64f1c3024416b1d413b415a19fbddffc2438d7238a60d3ccbe3b53e"
+    },
+    "icons_work\\glyphs\\thememanager.png": {
+      "bytes": 82620,
+      "sha256": "eaa744cfc59cc7e6b96377eae32a33c09067de65b7f6b3146f4901c82f545195"
+    },
+    "icons_work\\glyphs\\tips.png": {
+      "bytes": 57909,
+      "sha256": "97c7ee727c798bda6872639d9b9d17da36b07bffaceca1037c2f364181dfb6ba"
+    },
+    "icons_work\\glyphs\\totemweather.png": {
+      "bytes": 78294,
+      "sha256": "3f00ec5f128774b489dd124bff63308b054a47616db9193deb6813678a08a72f"
+    },
+    "icons_work\\glyphs\\vmall.png": {
+      "bytes": 33924,
+      "sha256": "1f00b768107fe0cba2d350678001f5126c7f386e910b27c08e89fbae115645a7"
+    },
+    "icons_work\\glyphs\\wallet.png": {
+      "bytes": 46224,
+      "sha256": "64679aa3eae9f8dbaa03ed2eb259c913471a5d777d878f664916c73a96e67dd8"
+    },
+    "icons_work\\glyphs\\wechat.png": {
+      "bytes": 64404,
+      "sha256": "316d6a9ec6946d1854d9f30560b4ecc137a3ce7f08267322ed7d3a4895417cbf"
+    },
+    "icons_work\\glyphs\\weibo.png": {
+      "bytes": 85784,
+      "sha256": "ef916161c46923ab6512eb98b3a859d21f28b431180b83f6ba128674b1a83472"
+    },
+    "icons_work\\glyphs\\wps.png": {
+      "bytes": 53551,
+      "sha256": "97276948d3b080394627a66af2130e5932ecc8ecf2e160ffa59ce8ab71b7c551"
+    },
+    "icons_work\\glyphs\\xhs.png": {
+      "bytes": 45942,
+      "sha256": "b94b788825e6da4b9f1a58ed1e66d5352a4dca911d58eb7ada3f995056781923"
+    },
+    "icons_work\\glyphs\\zhihu.png": {
+      "bytes": 45469,
+      "sha256": "d652b6ae9b22ad7116bc830770d299d45a18754e18e0e39de139e1afd2042711"
+    },
+    "icons_work\\pipeline\\compose_cache.json": {
+      "bytes": 47268,
+      "sha256": "84baea3ac2d752ec874b6e8596083d3a215b8d3c69aba72838a9ac880325d4c7"
+    },
+    "icons_work\\pipeline\\contact_sheet.jpg": {
+      "bytes": 317996,
+      "sha256": "68c4e57cd9376919d2064f0bf6741a0793481ee8ded3f415c9b7bb4fcb4dcf08"
+    },
+    "icons_work\\pipeline\\icon_report.json": {
+      "bytes": 36672,
+      "sha256": "9389e2b5a83e9484082a9fd747cf7e7cfe4914ba9a063f0e6c711e18f510b474"
+    },
+    "preview\\home_dynamic.gif": {
+      "bytes": 48734,
+      "sha256": "42c2134dac75b3170b60987110adfe2cacd51a9c5805f33f7c0faff0136c9d3e"
+    },
+    "preview\\home_motion.gif": {
+      "bytes": 2010106,
+      "sha256": "9797e4db62184feb87827cd6a9ef7e82ee2b8d55019a408f1691f3c9f04e208f"
+    },
+    "preview\\home_motion_video_info.json": {
+      "bytes": 186,
+      "sha256": "f3a69c75dd0df1471555740d342e1614adcdbf72005bbd2fa1f2ab20030a0b60"
+    },
+    "preview\\home_preview.png": {
+      "bytes": 584815,
+      "sha256": "7732996082d08550e45d4ff4d61a705e0dfb5d0da880b6875dc93e58916002d2"
+    },
+    "preview\\home_with_icons.png": {
+      "bytes": 2068707,
+      "sha256": "be49b9a16e8ba248e83943114f68c8b4cd317269a74a7c3b536e71b4ac9d63b7"
+    },
+    "preview\\icons_contact_sheet.jpg": {
+      "bytes": 317996,
+      "sha256": "68c4e57cd9376919d2064f0bf6741a0793481ee8ded3f415c9b7bb4fcb4dcf08"
+    },
+    "preview\\lock_dynamic.gif": {
+      "bytes": 82982,
+      "sha256": "c3130779100dd05bbd2f4bdb9c7512578a3b6a26abedf4fc8d2786aa4f1a56df"
+    },
+    "preview\\lock_motion.gif": {
+      "bytes": 2323628,
+      "sha256": "3ef7e85393ca1c4110a8d81c1fc9f84fc3d82ec521f98b7283bdb7be84ed7d00"
+    },
+    "preview\\lock_motion_video_info.json": {
+      "bytes": 186,
+      "sha256": "f270ec014a9fb651e5cc11de7e2c5ac72fd8f3e60ee2efbe1d7393f6c4ad03e5"
+    },
+    "preview\\lock_preview.png": {
+      "bytes": 660181,
+      "sha256": "5b9f06ed48043a438296612dae413178274aa506fb3199263aaf706db2ff1876"
+    },
+    "preview\\theme_overview.png": {
+      "bytes": 359689,
+      "sha256": "17672981af0543738643d75a56cbb0cb62ae728f29ce076c4411dd2783732be5"
+    },
+    "preview\\theme_overview_review.jpg": {
+      "bytes": 237520,
+      "sha256": "a320151dccc0187d768d371b3cc0b177279c6c679117e53ff646543719ea6f29"
+    },
+    "reports\\build_report.json": {
+      "bytes": 2103,
+      "sha256": "822edfe080639d02bf2b050ae4e15667818ad9045bbc0b22c16146499c55959b"
+    },
+    "reports\\final_asset_metrics.json": {
+      "bytes": 7203,
+      "sha256": "c35075177038d3d978c4b381706e28e5e1975686a61c104d7e6b618a26f6c058"
+    },
+    "reports\\final_build_gate.json": {
+      "bytes": 2216,
+      "sha256": "46be7937d47560a2af8781bb9470304e0576ea1c645468e5bbe90a1b0f4f5388"
+    },
+    "reports\\final_build_gate.log": {
+      "bytes": 1916,
+      "sha256": "e6eee3faa366375840031f8f2bc64549a8f971f139032b27e5759a7c7223bf90"
+    },
+    "reports\\home_icons_preview.json": {
+      "bytes": 257,
+      "sha256": "5992311b3c80c336a1d95918ff2314353d0ae6e019cfa5c061c5ef21c8ac4d33"
+    },
+    "reports\\home_image_guard.json": {
+      "bytes": 1361,
+      "sha256": "89ae729385a80c98e2e7944cfa276065c791dbbd037fc8e232aa1b9f5b4490d9"
+    },
+    "reports\\home_preview_report.json": {
+      "bytes": 728,
+      "sha256": "73fcffdd7f50b56d593d3f8f4f642e1aa09d80be61a79e6ac859e7a365ab9721"
+    },
+    "reports\\home_video_info.json": {
+      "bytes": 186,
+      "sha256": "f3a69c75dd0df1471555740d342e1614adcdbf72005bbd2fa1f2ab20030a0b60"
+    },
+    "reports\\icons_gate.json": {
+      "bytes": 155,
+      "sha256": "76b4fd2c47bfd803b18afc50d33c837f118f7b7e4419b8b64c4b9993080f832a"
+    },
+    "reports\\lock_image_guard.json": {
+      "bytes": 1353,
+      "sha256": "4bb5e58c7c5babf68bd161819802c9941e3c0dd138f386db72277bda51c63d34"
+    },
+    "reports\\lock_preview_report.json": {
+      "bytes": 1913,
+      "sha256": "a939250e4f8144eda8d0b845a89877c621a7acc86982b51f30da2f2bc08c0ffb"
+    },
+    "reports\\lock_video_info.json": {
+      "bytes": 186,
+      "sha256": "f270ec014a9fb651e5cc11de7e2c5ac72fd8f3e60ee2efbe1d7393f6c4ad03e5"
+    },
+    "reports\\prepack_gate.json": {
+      "bytes": 2209,
+      "sha256": "feb2f48d16504b712890cf99ef7e0a576175c95644d6d1a80b667d1285f48e8f"
+    },
+    "reports\\technical_design.json": {
+      "bytes": 389,
+      "sha256": "5880acd46018f6329399a036d26e61ea45ab00455b9808447539bc16d7134d6b"
+    },
+    "reports\\theme_overview_manifest.json": {
+      "bytes": 1028,
+      "sha256": "67cc3af08ce38924aa3ab36d46e26a0123a6be01bac4dbfbefe59e4904ed8a5e"
+    },
+    "reports\\wallpaper_assets.json": {
+      "bytes": 822,
+      "sha256": "6908e015c31725229fadfd8ce15fe424b90322bfb0618def2a5f565740085fc9"
+    },
+    "scripts\\assemble_theme.py": {
+      "bytes": 2261,
+      "sha256": "2b72230a51e3c0617347e6bb64d6e4a7f18e5d7fcba767f0afcdb38a48e39b5d"
+    },
+    "scripts\\draw_icons.py": {
+      "bytes": 16986,
+      "sha256": "2a39beb0949dfcf88fdb53223f8f9b546ef116d7a30a721227386bca35f2185b"
+    },
+    "scripts\\make_dynamic_previews.py": {
+      "bytes": 3642,
+      "sha256": "4af80241ab76169d8e81b58f3231219e7ef378ca6954f0dd1f89e84c3d8f161c"
+    },
+    "scripts\\make_wallpaper_assets.py": {
+      "bytes": 2865,
+      "sha256": "aaa3f44a12714668313c349ca76e8a4c4f759b1060683248401f7225eea9a22e"
+    },
+    "scripts\\verify_delivery.py": {
+      "bytes": 2418,
+      "sha256": "105826ffff0e06eb7b3892620f100770e9ccf0b31a92d1eb837d65509735b5bb"
+    },
+    "theme_source\\animation_intents.json": {
+      "bytes": 51,
+      "sha256": "604563c4f89f824c6fbe9d5667aad5917a810d9f351ca97d511e8fcfa3bbb68d"
+    },
+    "theme_source\\description.json": {
+      "bytes": 256,
+      "sha256": "d0554f9f9fae467a4881eeb1bb315662b41884e8f971c17cd1eef08bfe47670c"
+    },
+    "theme_source\\home\\base\\resources\\home_dynamic.mp4": {
+      "bytes": 314673,
+      "sha256": "27bd80b63b710af0b48d2dd9714bdff59a0347427ee0500ba4f6314fa5291914"
+    },
+    "theme_source\\home\\base\\resources\\home_wallpaper_0.jpg": {
+      "bytes": 664215,
+      "sha256": "cef6cba72e8a0658c6580eee7f8aebfad4e3ff2c3590e1001dc32fde7789c097"
+    },
+    "theme_source\\home\\base\\script.json": {
+      "bytes": 1209,
+      "sha256": "d6b7db18452c29ed897977c6e0569e98a0afb9adcf895b7c617ecf76f136579c"
+    },
+    "theme_source\\home\\manifest.json": {
+      "bytes": 121,
+      "sha256": "d47f80b77e8ee73b9f385963433ecf3e25d3377b12873181259c6468f2526ced"
+    },
+    "theme_source\\i18n\\en.json": {
+      "bytes": 176,
+      "sha256": "d099f788f82a264d5bb18481106b2b479b2f376ac148f732c49480f832977694"
+    },
+    "theme_source\\i18n\\zh.json": {
+      "bytes": 192,
+      "sha256": "556346d04c201837ba8830da414f218d80831e9ba005d295b3109c563edfd861"
+    },
+    "theme_source\\icons\\cn.wps.moffice_eng\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\cn.wps.moffice_eng\\foreground.png": {
+      "bytes": 11380,
+      "sha256": "fd5afafde629c86b5ae97d883aebb94b175044b1eed43aa1951fee36b1ad68ea"
+    },
+    "theme_source\\icons\\com.alibaba.android.rimet\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.alibaba.android.rimet\\foreground.png": {
+      "bytes": 12767,
+      "sha256": "36b3acaeff7126b7a166d10d4884c9f97868583ebf6551ddf76ab2254638fe84"
+    },
+    "theme_source\\icons\\com.autonavi.minimap\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.autonavi.minimap\\foreground.png": {
+      "bytes": 18836,
+      "sha256": "3a48a43c5790f9a0cb194b05e8256309a1e69cab9b5b4e2e02913189bf9342f2"
+    },
+    "theme_source\\icons\\com.baidu.BaiduMap\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.baidu.BaiduMap\\foreground.png": {
+      "bytes": 18836,
+      "sha256": "3a48a43c5790f9a0cb194b05e8256309a1e69cab9b5b4e2e02913189bf9342f2"
+    },
+    "theme_source\\icons\\com.eg.android.AlipayGphone\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.eg.android.AlipayGphone\\foreground.png": {
+      "bytes": 16990,
+      "sha256": "42e9c1e01d61be86a3a540088a1e21f47a4830d32708de649ec44820298379d5"
+    },
+    "theme_source\\icons\\com.huawei.hmos.ailife\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.ailife\\foreground.png": {
+      "bytes": 16160,
+      "sha256": "4ab0ddf52c7072d397bc0218d2a734c74ac1bc706415b1116adc489de0a8ecf2"
+    },
+    "theme_source\\icons\\com.huawei.hmos.browser\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.browser\\foreground.png": {
+      "bytes": 26546,
+      "sha256": "06fe78171e766bc3e08f76668faef86a352d21297700d84a046b25ffa747661a"
+    },
+    "theme_source\\icons\\com.huawei.hmos.calculator\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.calculator\\foreground.png": {
+      "bytes": 17526,
+      "sha256": "66887eeb7da5b3195b3c84a57bed81c8566dec6859cca825bb8967987109b01a"
+    },
+    "theme_source\\icons\\com.huawei.hmos.calendar\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.calendar\\foreground.png": {
+      "bytes": 17480,
+      "sha256": "2faa39c52f63719d8c9d6f71f1618dc4ec6dfa55d8a97921e0c09615eb112c00"
+    },
+    "theme_source\\icons\\com.huawei.hmos.camera\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.camera\\foreground.png": {
+      "bytes": 20092,
+      "sha256": "2bb18b865508e1a800bf6d8ffe2ef775561f6ebc9a32fd541986700ea07a7595"
+    },
+    "theme_source\\icons\\com.huawei.hmos.clock\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.clock\\foreground.png": {
+      "bytes": 26125,
+      "sha256": "7bb7c1c94e3e8763c207d6e1adecb9220675f6fa721ac3e1d7a0268c1e5ffe82"
+    },
+    "theme_source\\icons\\com.huawei.hmos.clouddrive\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.clouddrive\\foreground.png": {
+      "bytes": 15717,
+      "sha256": "7ed277dac68efa00ba3fceece46031e7c83ec2b119f62c1041f5aaff492bdbc0"
+    },
+    "theme_source\\icons\\com.huawei.hmos.dataclone\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.dataclone\\foreground.png": {
+      "bytes": 7782,
+      "sha256": "a7d14fb742d9bf6e8d36e002d8c597972b426866bec4f6f4fdbb2dc9e9a98aaa"
+    },
+    "theme_source\\icons\\com.huawei.hmos.email\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.email\\foreground.png": {
+      "bytes": 16052,
+      "sha256": "b98ac4d8a0296901ae15452d6303b00e0bea7d7abadc9a48577676fac51ef581"
+    },
+    "theme_source\\icons\\com.huawei.hmos.files\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.files\\foreground.png": {
+      "bytes": 3426,
+      "sha256": "2ef8c0f0a068deb520fb81fdb222d34c4a4247b2ca3613434c5ff95b6a2b8612"
+    },
+    "theme_source\\icons\\com.huawei.hmos.finddevice\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.finddevice\\foreground.png": {
+      "bytes": 19246,
+      "sha256": "c3d3fdfda4f98c3bddb2d5bb937e2a3dbfe7b401a7cec68cb723f1aebf90ecc5"
+    },
+    "theme_source\\icons\\com.huawei.hmos.health\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.health\\foreground.png": {
+      "bytes": 16815,
+      "sha256": "c331feb31c862eeb1b1d256747d4f62b4a2c5181779d97645565dc9ab8de59b5"
+    },
+    "theme_source\\icons\\com.huawei.hmos.hiskytone\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.hiskytone\\foreground.png": {
+      "bytes": 30586,
+      "sha256": "0e1045d291d09a52aa640bd4dd2186a0058aef11936af81bba225eaeb93f3847"
+    },
+    "theme_source\\icons\\com.huawei.hmos.meetime\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.meetime\\foreground.png": {
+      "bytes": 16501,
+      "sha256": "f7172d4b1e8b5f7b85fc89ef5d30aa476404fdbcaa170815d4790a41366b4c01"
+    },
+    "theme_source\\icons\\com.huawei.hmos.myhuawei\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.myhuawei\\foreground.png": {
+      "bytes": 27917,
+      "sha256": "74bcad2562c455800e8ee85980896b9bc0d0ade3d54ff6fd1f1ef7425e575aa5"
+    },
+    "theme_source\\icons\\com.huawei.hmos.notepad\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.notepad\\foreground.png": {
+      "bytes": 10970,
+      "sha256": "d4e9c3f126b02f5c44b79804fab20710b7989fc3278bcd9b2da32f1b4110ad02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.photos\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.photos\\foreground.png": {
+      "bytes": 12759,
+      "sha256": "e3c040fc74b6eb62f03f52759de76e289a51245e3a75c0cebf11c5f5c5c992f3"
+    },
+    "theme_source\\icons\\com.huawei.hmos.remotecontroller\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.remotecontroller\\foreground.png": {
+      "bytes": 15447,
+      "sha256": "82cef1e2a18a66b4436e901b39674f44b36be54f3b292b39cbe835f62889ddc5"
+    },
+    "theme_source\\icons\\com.huawei.hmos.settings\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.settings\\foreground.png": {
+      "bytes": 23747,
+      "sha256": "f77eb99e4b2d84ee35743f88b482d5bf21de5be5f316f62aa46e709d6b805125"
+    },
+    "theme_source\\icons\\com.huawei.hmos.simtoolkits\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.simtoolkits\\foreground.png": {
+      "bytes": 2415,
+      "sha256": "4b6586ad912ee2731de488b5f27b80141fb916b588bc210e379073e76b1138e1"
+    },
+    "theme_source\\icons\\com.huawei.hmos.soundrecorder\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.soundrecorder\\foreground.png": {
+      "bytes": 13912,
+      "sha256": "da5e2c1937a9e44604e0b9b9984a6b2e6152004c186bd3699c05c4f5ed621c36"
+    },
+    "theme_source\\icons\\com.huawei.hmos.tips\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.tips\\foreground.png": {
+      "bytes": 16807,
+      "sha256": "7f3e44aa0bdbb105a7d33f026b33980a1bc74d702874ae4a13e7e3a66d6cde31"
+    },
+    "theme_source\\icons\\com.huawei.hmos.vmall\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.vmall\\foreground.png": {
+      "bytes": 8739,
+      "sha256": "85a5332d084b8ae5541ed4d0620125b1902d0a284942c7ae8fd4e50945f2774e"
+    },
+    "theme_source\\icons\\com.huawei.hmos.wallet\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmos.wallet\\foreground.png": {
+      "bytes": 12333,
+      "sha256": "dd313c598f73ffac04041ff5934f8e1bda8d689c535db564b508004a578b2ca5"
+    },
+    "theme_source\\icons\\com.huawei.hmsapp.appgallery\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmsapp.appgallery\\foreground.png": {
+      "bytes": 15127,
+      "sha256": "b0c8a49255343f558633b6351498676a4f4b7be36a515549abf7ab1398ce2d34"
+    },
+    "theme_source\\icons\\com.huawei.hmsapp.books\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmsapp.books\\foreground.png": {
+      "bytes": 13543,
+      "sha256": "43955a120122e04ad2d5d62be072aacc52dc782408b2dc1feafabae3ec871324"
+    },
+    "theme_source\\icons\\com.huawei.hmsapp.compass\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmsapp.compass\\foreground.png": {
+      "bytes": 26546,
+      "sha256": "06fe78171e766bc3e08f76668faef86a352d21297700d84a046b25ffa747661a"
+    },
+    "theme_source\\icons\\com.huawei.hmsapp.gamecenter\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmsapp.gamecenter\\foreground.png": {
+      "bytes": 24430,
+      "sha256": "b82ba0bc6e08f2a29b34fcafb66a9ef21737a7dba4d4b56a2565a01fa6e909d5"
+    },
+    "theme_source\\icons\\com.huawei.hmsapp.himovie\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmsapp.himovie\\foreground.png": {
+      "bytes": 9538,
+      "sha256": "49a363110769b2f75ed7cdc039a569812b76a023a346e23c72af63b992fd0de6"
+    },
+    "theme_source\\icons\\com.huawei.hmsapp.litegames\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmsapp.litegames\\foreground.png": {
+      "bytes": 24430,
+      "sha256": "b82ba0bc6e08f2a29b34fcafb66a9ef21737a7dba4d4b56a2565a01fa6e909d5"
+    },
+    "theme_source\\icons\\com.huawei.hmsapp.music\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmsapp.music\\foreground.png": {
+      "bytes": 15026,
+      "sha256": "fac9c734133f141c86d5d7a4e557e53c021361d1730b878dd3a14ccaa02217ab"
+    },
+    "theme_source\\icons\\com.huawei.hmsapp.thememanager\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmsapp.thememanager\\foreground.png": {
+      "bytes": 26539,
+      "sha256": "a214618f563ae87a0155d7b2d1d71b9d113de06a44987328d3e490b823ce8bed"
+    },
+    "theme_source\\icons\\com.huawei.hmsapp.totemweather\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.huawei.hmsapp.totemweather\\foreground.png": {
+      "bytes": 20324,
+      "sha256": "c565b66437c483959820c77307fc964542b985dedd30a87e4d1da10e7ec88576"
+    },
+    "theme_source\\icons\\com.jingdong.app.mall\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.jingdong.app.mall\\foreground.png": {
+      "bytes": 13296,
+      "sha256": "d16fd6b6e8b2c25efee4c0db7eb7bea595db923c79d60cc63721be518a788d11"
+    },
+    "theme_source\\icons\\com.netease.cloudmusic\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.netease.cloudmusic\\foreground.png": {
+      "bytes": 22218,
+      "sha256": "d2d32b6996af3bdd99c465ef589bfd3c1ef4c27188fb79be44cd206f95a6e7da"
+    },
+    "theme_source\\icons\\com.ohos.contacts\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.ohos.contacts\\com.ohos.contacts.EntryAbility\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.ohos.contacts\\com.ohos.contacts.EntryAbility\\foreground.png": {
+      "bytes": 13961,
+      "sha256": "758c381eb79c16912ba42925fc1f90a3859ca958e407c816308e4bd88da06ca3"
+    },
+    "theme_source\\icons\\com.ohos.contacts\\foreground.png": {
+      "bytes": 12980,
+      "sha256": "1fbebb18cc730e4d8879f1a2f2a99686659b1327ad4d864f1424d691ba7f0e5e"
+    },
+    "theme_source\\icons\\com.ohos.mms\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.ohos.mms\\foreground.png": {
+      "bytes": 10886,
+      "sha256": "b928add8797e671949dee6acf2ad28d7af92c17bf94186bf7ae325f990735eac"
+    },
+    "theme_source\\icons\\com.sankuai.meituan\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.sankuai.meituan\\foreground.png": {
+      "bytes": 15821,
+      "sha256": "e51fd2696f8672f64ee6108fe13880a3b58f7da0b7478997887a78cb1148b139"
+    },
+    "theme_source\\icons\\com.sdu.didi.psnger\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.sdu.didi.psnger\\foreground.png": {
+      "bytes": 16894,
+      "sha256": "e10db93b84fa6549f23a8fef53dc47b05c53ee0e484ca84aaa2ebcff5b28ad5f"
+    },
+    "theme_source\\icons\\com.sina.weibo\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.sina.weibo\\foreground.png": {
+      "bytes": 25982,
+      "sha256": "5156c63e2adf32bac56b494059033e5c467a4e5aa217c184c5f17be14b83004e"
+    },
+    "theme_source\\icons\\com.ss.android.ugc.aweme\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.ss.android.ugc.aweme\\foreground.png": {
+      "bytes": 10015,
+      "sha256": "6a95ba6ac2f75dbbdd631905eb92ad0b00a2c431e6593f915af1275ae500c16f"
+    },
+    "theme_source\\icons\\com.taobao.taobao\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.taobao.taobao\\foreground.png": {
+      "bytes": 12668,
+      "sha256": "2eb3dc1b9714c534c126a7f4d7a6b366cf4e899494898e7c94b7c6296d1ce7a2"
+    },
+    "theme_source\\icons\\com.tencent.mm\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.tencent.mm\\foreground.png": {
+      "bytes": 16501,
+      "sha256": "f7172d4b1e8b5f7b85fc89ef5d30aa476404fdbcaa170815d4790a41366b4c01"
+    },
+    "theme_source\\icons\\com.tencent.mobileqq\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.tencent.mobileqq\\foreground.png": {
+      "bytes": 15345,
+      "sha256": "c17a4924327e2824ee3b2a69a8f7a8e3489b5313a26cd28c8b789ecaa1b6ba25"
+    },
+    "theme_source\\icons\\com.tencent.qqmusic\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.tencent.qqmusic\\foreground.png": {
+      "bytes": 15026,
+      "sha256": "fac9c734133f141c86d5d7a4e557e53c021361d1730b878dd3a14ccaa02217ab"
+    },
+    "theme_source\\icons\\com.xingin.xhs\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.xingin.xhs\\foreground.png": {
+      "bytes": 8957,
+      "sha256": "525359899af8459bd9778e581e368a9d33429e136e904e12a2542ee78aba0a3c"
+    },
+    "theme_source\\icons\\com.zhihu.android\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\com.zhihu.android\\foreground.png": {
+      "bytes": 10960,
+      "sha256": "e1f759e81c03dac68e29567705d94dfb8c7df8106195c01cf124587a2ef3fc3f"
+    },
+    "theme_source\\icons\\icon_mask.svg": {
+      "bytes": 187,
+      "sha256": "3cb23e36e57346de35df08a954684fb324462cef92378f004f16f86f3c144d41"
+    },
+    "theme_source\\icons\\other_icons\\background.png": {
+      "bytes": 32389,
+      "sha256": "e229a16c4de420b70b9de9174bf696b0c456cc16799f81f3fc0bed5a06152741"
+    },
+    "theme_source\\icons\\other_icons\\foreground.png": {
+      "bytes": 3030,
+      "sha256": "9b7408d177544c3e954f2ad47beb49ed607c9a11e34969b51fef0f31c9811ab8"
+    },
+    "theme_source\\icons\\other_icons\\icon_mask.png": {
+      "bytes": 2712,
+      "sha256": "ca1fb345a315c317e0d94a19bcd4896cca3a3bec5cb74bf459048019077140a0"
+    },
+    "theme_source\\icons\\other_icons\\pattern.json": {
+      "bytes": 190,
+      "sha256": "13853efa41c99d7e1657d98d0886362f6725e41d5ede1b17de448e76637cbcf0"
+    },
+    "theme_source\\icons\\tv.danmaku.bili\\background.png": {
+      "bytes": 14765,
+      "sha256": "18675e876bca73e541cc2d5239c05ab863d9dfa22799a171833bb31dedc33b02"
+    },
+    "theme_source\\icons\\tv.danmaku.bili\\foreground.png": {
+      "bytes": 15139,
+      "sha256": "c3c18b82ddabea50ee40e543ea89bc9cb5fea00e8c8319f96732a36f77105f89"
+    },
+    "theme_source\\lock\\base\\resources\\lock_dynamic.mp4": {
+      "bytes": 391659,
+      "sha256": "2f5dfb5c1cd4efb34b2d3bebe72728a59b75c18eb4e4c88c3ce7f3f923106021"
+    },
+    "theme_source\\lock\\base\\resources\\lock_wallpaper_0.jpg": {
+      "bytes": 738595,
+      "sha256": "d5c727182e790d75869edf65b95b971f76b5d1327ba09ff71e27409f3dce9f54"
+    },
+    "theme_source\\lock\\base\\resources\\unlock_wallpaper_0.jpg": {
+      "bytes": 738595,
+      "sha256": "d5c727182e790d75869edf65b95b971f76b5d1327ba09ff71e27409f3dce9f54"
+    },
+    "theme_source\\lock\\base\\script.json": {
+      "bytes": 4120,
+      "sha256": "ab59cb601b7a326e10d213f6467d03ce777adcf4d2c1580d28a1efea692b306e"
+    },
+    "theme_source\\lock\\manifest.json": {
+      "bytes": 215,
+      "sha256": "b83ba4b79f4bf88250fb62f6e20c0823029a37044dd92fa1e9b2182094ff228d"
+    },
+    "theme_source\\preview\\base\\cover.jpg": {
+      "bytes": 369690,
+      "sha256": "0e8c2e94c03c8610038e729450291b2a823960c608a689e8998da2c22cf2a07c"
+    },
+    "theme_source\\preview\\base\\cover_icons.jpg": {
+      "bytes": 11420,
+      "sha256": "dfec662020065ea85da21a79bfcfbafc818cc2ccec970a26cd11a04500ec95c0"
+    },
+    "theme_source\\preview\\base\\detail\\detail_0.jpg": {
+      "bytes": 365620,
+      "sha256": "0edf93d9272bc656eb79a24de8728c65da490f537d6306da2c5e5cad00c0e86d"
+    },
+    "theme_source\\preview\\base\\detail\\detail_1.jpg": {
+      "bytes": 518313,
+      "sha256": "b0c66c8638c09620eb23a39a17f95c668c662d4ff3b0b1ceea0281677bb1955a"
+    },
+    "work_notes.json": {
+      "bytes": 714,
+      "sha256": "9d14b222acbec6f898f0b55f7894171883930bda1c2cfa2d43e20bffaeb4ddc1"
+    },
+    "安装说明.txt": {
+      "bytes": 3034,
+      "sha256": "762b8464178ce8e773c18cae173a25f3e2253fbe133c3d9c3b8c00d243626754"
+    },
+    "曜银_Obsidian_Silver_HarmonyOS7.hwt": {
+      "bytes": 5688886,
+      "sha256": "11233e09d81c4b52dcab692b37e95e1ede65bbc2ef4e57da3db1273032c710aa"
+    },
+    "本次会话上下文.txt": {
+      "bytes": 3493,
+      "sha256": "a9d41898cbb8a78aada3aa929feea60cb4e5aaa44e5abe8c62b668d2c178edd3"
+    }
+  }
+}

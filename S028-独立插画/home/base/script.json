@@ -1,0 +1,648 @@
+{
+  "nodeName": "Wallpaper",
+  "attributes": {
+    "screenWidth": "720",
+    "frameRate": "60"
+  },
+  "childNodes": [
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "bg",
+        "src": "home_wallpaper_0.jpg",
+        "x": "0",
+        "y": "0",
+        "w": "720",
+        "h": "1560",
+        "isBackground": "true",
+        "scaleType": "center_crop"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "lightSpot",
+        "src": "spot.png",
+        "x": "430",
+        "y": "210",
+        "w": "470",
+        "h": "470",
+        "alpha": "0"
+      },
+      "childNodes": [
+        {
+          "nodeName": "AlphaAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "60",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "120",
+                "time": "4600"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "70",
+                "time": "9200"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "fogGround_0",
+        "src": "fog_ground.png",
+        "x": "0",
+        "y": "980",
+        "w": "1080",
+        "h": "300",
+        "alpha": "110"
+      },
+      "childNodes": [
+        {
+          "nodeName": "PositionAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "0",
+                "y": "980",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "-1080",
+                "y": "980",
+                "time": "42000"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "fogGround_1",
+        "src": "fog_ground.png",
+        "x": "1080",
+        "y": "980",
+        "w": "1080",
+        "h": "300",
+        "alpha": "110"
+      },
+      "childNodes": [
+        {
+          "nodeName": "PositionAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "1080",
+                "y": "980",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "0",
+                "y": "980",
+                "time": "42000"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "leafA",
+        "src": "leaf_a.png",
+        "x": "640",
+        "y": "150",
+        "w": "84",
+        "h": "114",
+        "alpha": "0"
+      },
+      "childNodes": [
+        {
+          "nodeName": "PositionAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "640",
+                "y": "150",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "380",
+                "y": "450",
+                "time": "5100"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "170",
+                "y": "710",
+                "time": "10200"
+              },
+              "childNodes": []
+            }
+          ]
+        },
+        {
+          "nodeName": "RotationAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "0",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "26",
+                "time": "5100"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "52",
+                "time": "10200"
+              },
+              "childNodes": []
+            }
+          ]
+        },
+        {
+          "nodeName": "AlphaAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "0",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "215",
+                "time": "900"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "215",
+                "time": "9000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "0",
+                "time": "10200"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "leafB",
+        "src": "leaf_b.png",
+        "x": "560",
+        "y": "90",
+        "w": "66",
+        "h": "92",
+        "alpha": "0"
+      },
+      "childNodes": [
+        {
+          "nodeName": "PositionAnimation",
+          "attributes": {
+            "delay": "1500",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "560",
+                "y": "90",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "300",
+                "y": "390",
+                "time": "5900"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "90",
+                "y": "650",
+                "time": "11800"
+              },
+              "childNodes": []
+            }
+          ]
+        },
+        {
+          "nodeName": "RotationAnimation",
+          "attributes": {
+            "delay": "1500",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "0",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "-20",
+                "time": "5900"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "-40",
+                "time": "11800"
+              },
+              "childNodes": []
+            }
+          ]
+        },
+        {
+          "nodeName": "AlphaAnimation",
+          "attributes": {
+            "delay": "1500",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "0",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "215",
+                "time": "900"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "215",
+                "time": "10600"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "0",
+                "time": "11800"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "leafC",
+        "src": "leaf_a.png",
+        "x": "700",
+        "y": "430",
+        "w": "58",
+        "h": "80",
+        "alpha": "0"
+      },
+      "childNodes": [
+        {
+          "nodeName": "PositionAnimation",
+          "attributes": {
+            "delay": "3400",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "700",
+                "y": "430",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "440",
+                "y": "730",
+                "time": "6700"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "230",
+                "y": "990",
+                "time": "13400"
+              },
+              "childNodes": []
+            }
+          ]
+        },
+        {
+          "nodeName": "RotationAnimation",
+          "attributes": {
+            "delay": "3400",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "0",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "34",
+                "time": "6700"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "68",
+                "time": "13400"
+              },
+              "childNodes": []
+            }
+          ]
+        },
+        {
+          "nodeName": "AlphaAnimation",
+          "attributes": {
+            "delay": "3400",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "0",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "215",
+                "time": "900"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "215",
+                "time": "12200"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "0",
+                "time": "13400"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "leafD",
+        "src": "leaf_b.png",
+        "x": "470",
+        "y": "560",
+        "w": "48",
+        "h": "66",
+        "alpha": "0"
+      },
+      "childNodes": [
+        {
+          "nodeName": "PositionAnimation",
+          "attributes": {
+            "delay": "6200",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "470",
+                "y": "560",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "210",
+                "y": "860",
+                "time": "6300"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "0",
+                "y": "1120",
+                "time": "12600"
+              },
+              "childNodes": []
+            }
+          ]
+        },
+        {
+          "nodeName": "RotationAnimation",
+          "attributes": {
+            "delay": "6200",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "0",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "-30",
+                "time": "6300"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "-60",
+                "time": "12600"
+              },
+              "childNodes": []
+            }
+          ]
+        },
+        {
+          "nodeName": "AlphaAnimation",
+          "attributes": {
+            "delay": "6200",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "0",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "215",
+                "time": "900"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "215",
+                "time": "11400"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "0",
+                "time": "12600"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

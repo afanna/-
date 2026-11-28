@@ -1,0 +1,44 @@
+{
+  "nodeName": "Lockscreen",
+  "attributes": {
+    "screenWidth": "540",
+    "frameRate": "60",
+    "vibrate": "false"
+  },
+  "childNodes": [
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "src": "lock_wallpaper_0.jpg",
+        "isFullScreenNode": "true",
+        "isBackground": "true",
+        "scaleType": "center_crop"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "DateTime",
+      "attributes": {
+        "format": "HH:mm",
+        "size": "104",
+        "color": "#4A3122",
+        "x": "270",
+        "y": "300",
+        "align": "center"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "DateTime",
+      "attributes": {
+        "format": "M月d日 EEEE",
+        "size": "30",
+        "color": "#3F2919",
+        "x": "270",
+        "y": "432",
+        "align": "center"
+      },
+      "childNodes": []
+    }
+  ]
+}

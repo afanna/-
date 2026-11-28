@@ -1,0 +1,274 @@
+{
+  "style": {
+    "id": "pixel-quest",
+    "route": "layered",
+    "palette": {
+      "background": "#0D142A",
+      "primary": "#4CE0B3",
+      "secondary": "#6E93E8",
+      "accent": "#FFCC44"
+    },
+    "glyph": {
+      "kind": "fill",
+      "color": "#6E93E8"
+    },
+    "background": {
+      "kind": "solid",
+      "color": "#0D142A"
+    }
+  },
+  "icons": [
+    {
+      "name": "settings",
+      "bundle": "com.huawei.hmos.settings",
+      "desc": "设置·像素齿轮",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "camera",
+      "bundle": "com.huawei.hmos.camera",
+      "desc": "相机·机身与镜头",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "photos",
+      "bundle": "com.huawei.hmos.photos",
+      "desc": "图库·相框与山",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "browser",
+      "bundle": "com.huawei.hmos.browser",
+      "desc": "浏览器·罗盘",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "clock",
+      "bundle": "com.huawei.hmos.clock",
+      "desc": "时钟·钟面指针",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "calendar",
+      "bundle": "com.huawei.hmos.calendar",
+      "desc": "日历·日历牌",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "notepad",
+      "bundle": "com.huawei.hmos.notepad",
+      "desc": "备忘录·便签与笔",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "files",
+      "bundle": "com.huawei.hmos.files",
+      "desc": "文件·文件夹",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "email",
+      "bundle": "com.huawei.hmos.email",
+      "desc": "邮件·信封",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "mms",
+      "bundle": "com.ohos.mms",
+      "desc": "信息·对话气泡",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "contacts",
+      "bundle": "com.ohos.contacts",
+      "desc": "电话·听筒",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "contact_entry",
+      "bundle": "com.ohos.contacts",
+      "desc": "联系人·像素头像",
+      "entry": "com.ohos.contacts.EntryAbility",
+      "class": "B"
+    },
+    {
+      "name": "calculator",
+      "bundle": "com.huawei.hmos.calculator",
+      "desc": "计算器·按键格",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "soundrecorder",
+      "bundle": "com.huawei.hmos.soundrecorder",
+      "desc": "录音机·麦克风",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "remotecontroller",
+      "bundle": "com.huawei.hmos.remotecontroller",
+      "desc": "遥控·遥控器",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "litegames",
+      "bundle": "com.huawei.hmsapp.litegames",
+      "desc": "小游戏·手柄",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "wallet",
+      "bundle": "com.huawei.hmos.wallet",
+      "desc": "钱包·钱夹与金币",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "vmall",
+      "bundle": "com.huawei.hmos.vmall",
+      "desc": "商城·购物袋",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "appgallery",
+      "bundle": "com.huawei.hmsapp.appgallery",
+      "desc": "应用市场·店铺",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "thememanager",
+      "bundle": "com.huawei.hmsapp.thememanager",
+      "desc": "主题·画笔",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "himovie",
+      "bundle": "com.huawei.hmsapp.himovie",
+      "desc": "视频·场记板",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "music",
+      "bundle": "com.huawei.hmsapp.music",
+      "desc": "音乐·音符",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "books",
+      "bundle": "com.huawei.hmsapp.books",
+      "desc": "阅读·书本",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "gamecenter",
+      "bundle": "com.huawei.hmsapp.gamecenter",
+      "desc": "游戏中心·摇杆",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "health",
+      "bundle": "com.huawei.hmos.health",
+      "desc": "健康·心形",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "meetime",
+      "bundle": "com.huawei.hmos.meetime",
+      "desc": "畅连·摄像机",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "ailife",
+      "bundle": "com.huawei.hmos.ailife",
+      "desc": "智慧生活·小屋",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "myhuawei",
+      "bundle": "com.huawei.hmos.myhuawei",
+      "desc": "我的华为·笑脸",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "clouddrive",
+      "bundle": "com.huawei.hmos.clouddrive",
+      "desc": "云空间·云朵",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "dataclone",
+      "bundle": "com.huawei.hmos.dataclone",
+      "desc": "手机克隆·双机",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "tips",
+      "bundle": "com.huawei.hmos.tips",
+      "desc": "玩机技巧·灯泡",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "finddevice",
+      "bundle": "com.huawei.hmos.finddevice",
+      "desc": "查找设备·定位针",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "totemweather",
+      "bundle": "com.huawei.hmsapp.totemweather",
+      "desc": "天气·太阳与云",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "compass",
+      "bundle": "com.huawei.hmsapp.compass",
+      "desc": "指南针·指针",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "simtoolkits",
+      "bundle": "com.huawei.hmos.simtoolkits",
+      "desc": "SIM 卡工具·卡",
+      "entry": "",
+      "class": "B"
+    },
+    {
+      "name": "hiskytone",
+      "bundle": "com.huawei.hmos.hiskytone",
+      "desc": "耳机·头戴耳机",
+      "entry": "",
+      "class": "B"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "src": "theme_source",
+  "forms": [
+    "home",
+    "icons",
+    "lock"
+  ],
+  "fail": 0,
+  "warn": 9,
+  "findings": [
+    {
+      "level": "WARN",
+      "check_id": "L03",
+      "path": "lock/base/script.json",
+      "message": "root.childNodes[0] 引用 #w，未发现同名 Var；若为系统变量请核对 Wiki"
+    },
+    {
+      "level": "WARN",
+      "check_id": "L03",
+      "path": "lock/base/script.json",
+      "message": "root.childNodes[0] 引用 #h，未发现同名 Var；若为系统变量请核对 Wiki"
+    },
+    {
+      "level": "WARN",
+      "check_id": "L03",
+      "path": "lock/base/script.json",
+      "message": "root.childNodes[1] 引用 #w，未发现同名 Var；若为系统变量请核对 Wiki"
+    },
+    {
+      "level": "WARN",
+      "check_id": "L03",
+      "path": "lock/base/script.json",
+      "message": "root.childNodes[1] 引用 #h，未发现同名 Var；若为系统变量请核对 Wiki"
+    },
+    {
+      "level": "WARN",
+      "check_id": "L04",
+      "path": "lock/base/resources",
+      "message": "1 个资源未被 script.json 直接引用：lock/base/resources/lock_wallpaper_1.jpg"
+    },
+    {
+      "level": "WARN",
+      "check_id": "L03",
+      "path": "home/base/script.json",
+      "message": "root.childNodes[0] 引用 #w，未发现同名 Var；若为系统变量请核对 Wiki"
+    },
+    {
+      "level": "WARN",
+      "check_id": "L03",
+      "path": "home/base/script.json",
+      "message": "root.childNodes[0] 引用 #h，未发现同名 Var；若为系统变量请核对 Wiki"
+    },
+    {
+      "level": "WARN",
+      "check_id": "L03",
+      "path": "home/base/script.json",
+      "message": "root.childNodes[1] 引用 #w，未发现同名 Var；若为系统变量请核对 Wiki"
+    },
+    {
+      "level": "WARN",
+      "check_id": "L03",
+      "path": "home/base/script.json",
+      "message": "root.childNodes[1] 引用 #h，未发现同名 Var；若为系统变量请核对 Wiki"
+    }
+  ]
+}

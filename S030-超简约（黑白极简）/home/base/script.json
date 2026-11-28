@@ -1,0 +1,69 @@
+{
+  "nodeName": "Wallpaper",
+  "attributes": {
+    "screenWidth": "720",
+    "frameRate": "60"
+  },
+  "childNodes": [
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "bg",
+        "src": "home_wallpaper_0.jpg",
+        "x": "0",
+        "y": "0",
+        "w": "720",
+        "h": "1560",
+        "isBackground": "true",
+        "scaleType": "center_crop"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "pulseRing",
+        "src": "pulse_ring.gif",
+        "x": "145",
+        "y": "195",
+        "w": "210",
+        "h": "210"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "driftDot",
+        "src": "dot_ink.png",
+        "x": "332",
+        "y": "288",
+        "w": "24",
+        "h": "24"
+      },
+      "childNodes": [
+        {
+          "nodeName": "PositionAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Position",
+              "attributes": { "x": "332", "y": "288", "time": "0" }
+            },
+            {
+              "nodeName": "Position",
+              "attributes": { "x": "332", "y": "338", "time": "4200" }
+            },
+            {
+              "nodeName": "Position",
+              "attributes": { "x": "332", "y": "288", "time": "8400" }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

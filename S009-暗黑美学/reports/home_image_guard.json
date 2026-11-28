@@ -1,0 +1,26 @@
+{
+  "status": "ok_pad",
+  "image": "D:\\down\\主题生成物\\S009-暗黑美学\\assets\\home\\20261127_193108_843_Es_generated.png",
+  "raw_image": null,
+  "asset_kind": "wallpaper",
+  "draft": false,
+  "width": 1344,
+  "height": 2912,
+  "min_width": 1400,
+  "min_height": 3000,
+  "short_edge_tolerance": 0.05,
+  "shortfall_ratio": 0.04,
+  "allow_pad": true,
+  "watermark": null,
+  "sha256": "240ba215760123a2f1aaf3ae4f49a37fcce952c754d1a1d6a63f7feebbc4749c",
+  "generated_at": "2026-11-27T19:31:08",
+  "attempts": [
+    {
+      "returncode": 0,
+      "duration_s": 17.21,
+      "output": "Generating image...\nPrompt: 参考图是锁屏的银钛金属光环。制作同一主题的手机桌面壁纸：保留...\n⚙️  生成时间可能较长，请耐心等待...\n⏳ Waiting for image generation API to complete...\n✅ 1 image(s) generated in 14.5s\n📊 本次计费: 5.5 输入1.0积分(1张) + 输出4.6积分(2K) = 5.6积分\n\nDownloading 1 image(s)...\n💾 Images Saved to: D:\\down\\主题生成物\\S009-暗黑美学\\assets\\home\\20261127_193108_843_Es_generated.png\n",
+      "image": "D:\\down\\主题生成物\\S009-暗黑美学\\assets\\home\\20261127_193108_843_Es_generated.png"
+    }
+  ],
+  "meta": "D:\\down\\主题生成物\\S009-暗黑美学\\assets\\home\\20261127_193108_843_Es_generated.png.meta.json"
+}

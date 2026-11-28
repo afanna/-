@@ -1,0 +1,51 @@
+{
+  "src": "D:\\down\\主题生成物\\S027-玻璃质感\\theme",
+  "out_dir": "D:\\down\\主题生成物\\S027-玻璃质感\\预览",
+  "width": null,
+  "height": null,
+  "fast": false,
+  "review": false,
+  "review_width": 540,
+  "forms": [
+    {
+      "form": "lock",
+      "script": "D:\\down\\主题生成物\\S027-玻璃质感\\theme\\lock\\base\\script.json",
+      "returncode": 2,
+      "lint": {
+        "script": "D:\\down\\主题生成物\\S027-玻璃质感\\theme\\lock\\base\\script.json",
+        "fail": 0,
+        "warn": 0,
+        "findings": []
+      },
+      "files": {
+        "static": "D:\\down\\主题生成物\\S027-玻璃质感\\预览\\lock.png",
+        "layout_png": "D:\\down\\主题生成物\\S027-玻璃质感\\预览\\lock_layout.png",
+        "layout_json": "D:\\down\\主题生成物\\S027-玻璃质感\\预览\\lock_layout.json",
+        "report": "D:\\down\\主题生成物\\S027-玻璃质感\\预览\\lock_report.json",
+        "gif": "D:\\down\\主题生成物\\S027-玻璃质感\\预览\\lock.gif",
+        "review": "D:\\down\\主题生成物\\S027-玻璃质感\\预览\\lock_review.jpg",
+        "review_sheet": "D:\\down\\主题生成物\\S027-玻璃质感\\预览\\lock_review_sheet.jpg"
+      }
+    },
+    {
+      "form": "home",
+      "script": "D:\\down\\主题生成物\\S027-玻璃质感\\theme\\home\\base\\script.json",
+      "returncode": 2,
+      "lint": {
+        "script": "D:\\down\\主题生成物\\S027-玻璃质感\\theme\\home\\base\\script.json",
+        "fail": 0,
+        "warn": 0,
+        "findings": []
+      },
+      "files": {
+        "static": "D:\\down\\主题生成物\\S027-玻璃质感\\预览\\home.png",
+        "layout_png": "D:\\down\\主题生成物\\S027-玻璃质感\\预览\\home_layout.png",
+        "layout_json": "D:\\down\\主题生成物\\S027-玻璃质感\\预览\\home_layout.json",
+        "report": "D:\\down\\主题生成物\\S027-玻璃质感\\预览\\home_report.json",
+        "gif": "D:\\down\\主题生成物\\S027-玻璃质感\\预览\\home.gif",
+        "review": "D:\\down\\主题生成物\\S027-玻璃质感\\预览\\home_review.jpg",
+        "review_sheet": "D:\\down\\主题生成物\\S027-玻璃质感\\预览\\home_review_sheet.jpg"
+      }
+    }
+  ]
+}

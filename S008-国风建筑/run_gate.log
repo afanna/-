@@ -1,0 +1,12 @@
+C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\xiaoyiwork\agent\workspace\skills\harmonyos-theme-lockscreen-win\scripts\quality_gate.py:261: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  px = list(g.getdata())
+C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\xiaoyiwork\agent\workspace\skills\harmonyos-theme-lockscreen-win\scripts\quality_gate.py:354: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  mean = sum(region.getdata()) / (24 * 24)
+FAIL G03  preview/base/cover_icons.jpg: 缺少必需预览图
+FAIL G04  icons_work/compose_cache.json: JSON 中含本机绝对路径
+FAIL G04  icons_work/icon_report.json: JSON 中含本机绝对路径
+FAIL G04  work/lint.json: JSON 中含本机绝对路径
+FAIL L02  home/base/resources/home_wallpaper_0.jpg: 尺寸应为 540×1170，实际 1440×3120
+FAIL L02  lock/base/resources/lock_wallpaper_0.jpg: 尺寸应为 540×1170，实际 1440×3120
+FAIL L02  lock/base/resources/unlock_wallpaper_0.jpg: 尺寸应为 540×1170，实际 1440×3120
+RESULT: FAIL=7 WARN=0；禁止打包/推包

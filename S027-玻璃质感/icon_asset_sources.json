@@ -1,0 +1,6 @@
+{
+  "glyphs": "harmonyos-theme-lockscreen-win/assets/procedural；按本主题 style.palette 着色，本地几何绘制",
+  "system_entries": "assets/procedural/index.json；电话与联系人 EntryAbility 分开制作",
+  "background": "本次任务自制的半透明磨砂玻璃底板（_glass_plate.png），非外部素材",
+  "icon_mask": "本次任务按规范生成"
+}

@@ -1,0 +1,121 @@
+{
+  "nodeName": "Lockscreen",
+  "attributes": {
+    "screenWidth": "1080",
+    "frameRate": "60",
+    "vibrate": "false"
+  },
+  "childNodes": [
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "bg",
+        "src": "lock_wallpaper_0.jpg",
+        "isFullScreenNode": "true"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "cloud_drift",
+        "src": "cloud_drift.png",
+        "x": "0",
+        "y": "156",
+        "w": "2880",
+        "h": "1092"
+      },
+      "childNodes": [
+        {
+          "nodeName": "PositionAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Position",
+              "attributes": { "x": "0", "y": "0", "time": "0" },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": { "x": "-360", "y": "0", "time": "48000" },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "light_pulse",
+        "src": "light_pulse.png",
+        "x": "216",
+        "y": "312",
+        "w": "1008",
+        "h": "936"
+      },
+      "childNodes": [
+        {
+          "nodeName": "AlphaAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Alpha",
+              "attributes": { "a": "255", "time": "0" },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": { "a": "170", "time": "4000" },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Rectangle",
+      "attributes": {
+        "name": "info_scrim",
+        "x": "140",
+        "y": "1820",
+        "w": "1200",
+        "h": "420",
+        "fillColor": "#730F233C"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "DateTime",
+      "attributes": {
+        "name": "clock",
+        "format": "HH:mm",
+        "size": "180",
+        "color": "#FFFFFF",
+        "align": "center",
+        "x": "540",
+        "y": "1900"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "DateTime",
+      "attributes": {
+        "name": "date",
+        "format": "M月d日 EEEE",
+        "size": "64",
+        "color": "#FFFFFF",
+        "align": "center",
+        "x": "540",
+        "y": "2140"
+      },
+      "childNodes": []
+    }
+  ]
+}

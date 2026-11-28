@@ -1,0 +1,86 @@
+{
+  "width": 720,
+  "height": 1560,
+  "elements": [
+    {
+      "name": "bg",
+      "type": "image",
+      "box": [
+        0,
+        0,
+        720,
+        1560
+      ]
+    },
+    {
+      "name": "lightSpot",
+      "type": "image",
+      "box": [
+        430,
+        210,
+        900,
+        680
+      ]
+    },
+    {
+      "name": "fogGround_0",
+      "type": "image",
+      "box": [
+        -102,
+        1960,
+        977,
+        2260
+      ]
+    },
+    {
+      "name": "fogGround_1",
+      "type": "image",
+      "box": [
+        2057,
+        1960,
+        3137,
+        2260
+      ]
+    },
+    {
+      "name": "leafA",
+      "type": "image",
+      "box": [
+        1076,
+        535,
+        1160,
+        649
+      ]
+    },
+    {
+      "name": "leafB",
+      "type": "image",
+      "box": [
+        1009,
+        307,
+        1075,
+        399
+      ]
+    },
+    {
+      "name": "leafC",
+      "type": "image",
+      "box": [
+        1376,
+        886,
+        1434,
+        966
+      ]
+    },
+    {
+      "name": "leafD",
+      "type": "image",
+      "box": [
+        940,
+        1120,
+        988,
+        1186
+      ]
+    }
+  ]
+}

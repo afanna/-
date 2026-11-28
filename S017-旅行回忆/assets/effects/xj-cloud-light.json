@@ -1,0 +1,28 @@
+{
+  "id": "xj-cloud-light",
+  "base": "D:/down/主题生成物/S017-旅行回忆/assets/gen/scene_1440x3120.jpg",
+  "layers": [
+    {
+      "name": "cloud_drift",
+      "crop": [0.0, 0.05, 1.0, 0.35],
+      "mask": {"kind": "horizontal", "feather": 0.30},
+      "opacity": 0.55,
+      "blur": 2.0,
+      "motion": {"axis": "x", "distance": 0.25, "duration": 48000}
+    },
+    {
+      "name": "light_pulse",
+      "crop": [0.15, 0.10, 0.7, 0.30],
+      "mask": {"kind": "horizontal", "feather": 0.35},
+      "opacity": 0.35,
+      "blur": 4.0,
+      "motion": {"axis": "alpha", "from": 255, "to": 170, "duration": 4000}
+    }
+  ],
+  "variants": [
+    {
+      "id": "default",
+      "layer_overrides": {}
+    }
+  ]
+}

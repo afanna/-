@@ -1,0 +1,44 @@
+{
+  "script": "D:\\down\\主题生成物\\S022-童年回忆\\theme\\lock\\base\\script.json",
+  "form": "Lockscreen",
+  "canvas": {
+    "width": 1080,
+    "height": 2340
+  },
+  "elements": 6,
+  "element_types": {
+    "image": 3,
+    "datetime": 2,
+    "text": 1
+  },
+  "animations": 2,
+  "infinite_animations": [
+    {
+      "target": "Image_2",
+      "type": "rotation"
+    },
+    {
+      "target": "Image_3",
+      "type": "alpha"
+    }
+  ],
+  "duration_ms": 3600,
+  "lockscreen_datetime": {
+    "required": true,
+    "date": true,
+    "time": true,
+    "ok": true
+  },
+  "issues": {
+    "unsupported_nodes": [],
+    "unresolved_expressions": [],
+    "missing_resources": [],
+    "clip_ignored": [],
+    "animation_warnings": [],
+    "lockscreen_datetime": []
+  },
+  "notes": [],
+  "coverage": 1.0,
+  "strict_ok": true,
+  "warnings": []
+}

@@ -1,0 +1,15 @@
+{
+  "icon_mask": {
+    "size": {
+      "width": 400,
+      "height": 400
+    },
+    "location": {
+      "x": 56,
+      "y": 56
+    }
+  },
+  "background": {
+    "count": 1
+  }
+}

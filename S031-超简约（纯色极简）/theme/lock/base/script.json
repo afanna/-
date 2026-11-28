@@ -1,0 +1,133 @@
+{
+  "nodeName": "Lockscreen",
+  "attributes": {
+    "screenWidth": "540",
+    "frameRate": "30",
+    "vibrate": "false"
+  },
+  "childNodes": [
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "src": "lock_wallpaper_0.jpg",
+        "isFullScreenNode": "true",
+        "isBackground": "true",
+        "scaleType": "center_crop"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "lock_glow",
+        "src": "glow_lock.png",
+        "w": "540",
+        "h": "1170",
+        "x": "0",
+        "y": "0",
+        "scaleType": "fill"
+      },
+      "childNodes": [
+        {
+          "nodeName": "AlphaAnimation",
+          "attributes": {
+            "repeat": "0",
+            "delay": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "120",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "235",
+                "time": "4000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "120",
+                "time": "8000"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "DateTime",
+      "attributes": {
+        "format": "HH:mm",
+        "size": "168",
+        "color": "#4A423A",
+        "x": "270",
+        "y": "330",
+        "align": "center"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "DateTime",
+      "attributes": {
+        "format": "M月d日 EEEE",
+        "size": "34",
+        "color": "#5A5147",
+        "x": "270",
+        "y": "546",
+        "align": "center"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Text",
+      "attributes": {
+        "text": "上滑解锁",
+        "size": "24",
+        "color": "#8B8076",
+        "x": "270",
+        "y": "1076",
+        "align": "center"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Unlocker",
+      "attributes": {
+        "name": "milky_unlock",
+        "bounceInitSpeed": "100",
+        "bounceAcceleration": "10"
+      },
+      "childNodes": [
+        {
+          "nodeName": "StartPoint",
+          "attributes": {
+            "x": "0",
+            "y": "912",
+            "w": "540",
+            "h": "257"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "EndPoint",
+          "attributes": {
+            "x": "0",
+            "y": "60",
+            "w": "540",
+            "h": "1006"
+          },
+          "childNodes": []
+        }
+      ]
+    }
+  ]
+}

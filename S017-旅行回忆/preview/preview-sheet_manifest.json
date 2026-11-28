@@ -1,0 +1,34 @@
+{
+  "sheet": "D:\\down\\主题生成物\\S017-旅行回忆\\preview\\preview-sheet.png",
+  "review_sheet": "D:\\down\\主题生成物\\S017-旅行回忆\\preview\\preview-sheet_review.jpg",
+  "recommended_reads": [
+    "D:\\down\\主题生成物\\S017-旅行回忆\\preview\\preview-sheet_review.jpg"
+  ],
+  "read_budget": 1,
+  "source_images": [
+    {
+      "path": "D:\\down\\主题生成物\\S017-旅行回忆\\preview\\home.png",
+      "width": 1440,
+      "height": 3120
+    },
+    {
+      "path": "D:\\down\\主题生成物\\S017-旅行回忆\\preview\\lock.png",
+      "width": 1440,
+      "height": 3120
+    },
+    {
+      "path": "D:\\down\\主题生成物\\S017-旅行回忆\\preview\\home_with_icons.png",
+      "width": 1440,
+      "height": 3120
+    }
+  ],
+  "cell_size": [
+    360,
+    640
+  ],
+  "review_cell_size": [
+    320,
+    700
+  ],
+  "note": "最终确认只读 recommended_reads 中的总图；不要分别读壁纸、锁屏、桌面的全尺寸原图"
+}

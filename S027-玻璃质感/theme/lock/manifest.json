@@ -1,0 +1,11 @@
+{
+  "type": "script",
+  "image": {
+    "src": "unlock_wallpaper_0.jpg"
+  },
+  "clockVisible": false,
+  "quickToolsVisible": true,
+  "quickToolsIconColor": "#4C5E70",
+  "formVisible": false,
+  "wallpaperTouchable": true
+}

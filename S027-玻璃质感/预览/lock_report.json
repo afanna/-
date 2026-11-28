@@ -1,0 +1,69 @@
+{
+  "script": "theme/lock/base/script.json",
+  "form": "Lockscreen",
+  "canvas": {
+    "width": 1080,
+    "height": 2340
+  },
+  "elements": 10,
+  "element_types": {
+    "image": 2,
+    "text": 3,
+    "datetime": 2,
+    "unlocker": 1,
+    "startpoint": 1,
+    "endpoint": 1
+  },
+  "animations": 1,
+  "infinite_animations": [
+    {
+      "target": "glass_ambient",
+      "type": "sources"
+    }
+  ],
+  "duration_ms": 12000,
+  "lockscreen_datetime": {
+    "required": true,
+    "date": true,
+    "time": true,
+    "ok": true
+  },
+  "issues": {
+    "unsupported_nodes": [
+      {
+        "name": "glass_unlock",
+        "type": "unlocker"
+      },
+      {
+        "name": "StartPoint_9",
+        "type": "startpoint"
+      },
+      {
+        "name": "EndPoint_10",
+        "type": "endpoint"
+      },
+      {
+        "warning": "未完整支持节点 Unlocker[name=glass_unlock]，预览中跳过"
+      },
+      {
+        "warning": "未完整支持节点 StartPoint[name=StartPoint_9]，预览中跳过"
+      },
+      {
+        "warning": "未完整支持节点 EndPoint[name=EndPoint_10]，预览中跳过"
+      }
+    ],
+    "unresolved_expressions": [],
+    "missing_resources": [],
+    "clip_ignored": [],
+    "animation_warnings": [],
+    "lockscreen_datetime": []
+  },
+  "notes": [],
+  "coverage": 0.4,
+  "strict_ok": false,
+  "warnings": [
+    "未完整支持节点 Unlocker[name=glass_unlock]，预览中跳过",
+    "未完整支持节点 StartPoint[name=StartPoint_9]，预览中跳过",
+    "未完整支持节点 EndPoint[name=EndPoint_10]，预览中跳过"
+  ]
+}

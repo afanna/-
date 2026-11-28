@@ -1,0 +1,96 @@
+{
+  "width": 1080,
+  "height": 2340,
+  "elements": [
+    {
+      "name": "Image_1",
+      "type": "image",
+      "box": [
+        0,
+        0,
+        1440,
+        3120
+      ]
+    },
+    {
+      "name": "glass_ambient",
+      "type": "image",
+      "box": [
+        0,
+        0,
+        1080,
+        2340
+      ]
+    },
+    {
+      "name": "Text_3",
+      "type": "text",
+      "box": [
+        500,
+        330,
+        580,
+        350
+      ]
+    },
+    {
+      "name": "DateTime_4",
+      "type": "datetime",
+      "box": [
+        302,
+        376,
+        778,
+        519
+      ]
+    },
+    {
+      "name": "DateTime_5",
+      "type": "datetime",
+      "box": [
+        379,
+        614,
+        701,
+        654
+      ]
+    },
+    {
+      "name": "Text_6",
+      "type": "text",
+      "box": [
+        464,
+        690,
+        616,
+        715
+      ]
+    },
+    {
+      "name": "Text_7",
+      "type": "text",
+      "box": [
+        480,
+        2124,
+        600,
+        2153
+      ]
+    },
+    {
+      "name": "StartPoint_9",
+      "type": "startpoint",
+      "box": [
+        0,
+        1830,
+        1080,
+        2340
+      ]
+    },
+    {
+      "name": "EndPoint_10",
+      "type": "endpoint",
+      "box": [
+        0,
+        120,
+        1080,
+        1830
+      ]
+    }
+  ]
+}

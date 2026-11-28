@@ -1,0 +1,40 @@
+{
+  "task": "S024-儿童主题-恐龙探险乐园",
+  "target": {
+    "rom": "HarmonyOS 7.0",
+    "deviceType": "直板机通用",
+    "specVersion": "7.0",
+    "apiVersion": 5,
+    "wallpaper": "1440x3120",
+    "screenWidth": 1080
+  },
+  "delivery": "D:\\down\\主题生成物\\S024-儿童主题",
+  "scope": [
+    "动态锁屏",
+    "静态锁屏兜底",
+    "静态桌面壁纸",
+    "动态桌面壁纸(GIF)",
+    "36个系统图标+other_icons",
+    "HWT",
+    "会话上下文TXT"
+  ],
+  "decisions": [
+    "壁纸底图 Seedream 5.0 Flash 生成，角色一致性用参考图生图",
+    "动效全部用 DSL 属性动画（Position/Rotation/Alpha，repeat=0 循环），未用 Video",
+    "图标统一白色圆润粗线符号 + 每应用一种明快底色，恐龙不作角标以保证识别度",
+    "仅保留上滑解锁交互"
+  ],
+  "checks": {
+    "dsl_lint": "FAIL=0 WARN=0",
+    "quality_gate_prepack": "FAIL=0 WARN=0",
+    "build": "OK 3806629 bytes, aigc_ok=91"
+  },
+  "artifacts": {
+    "hwt": "恐龙探险乐园_S024.hwt",
+    "theme": "theme/",
+    "previews": "预览/",
+    "static": "静态背景/",
+    "dynamic": "动态背景/"
+  },
+  "pending": "真机部署与效果验证未做（用户未要求）；如需 mp4 视频级动效可另出"
+}

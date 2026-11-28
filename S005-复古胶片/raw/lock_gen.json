@@ -1,0 +1,11 @@
+{
+  "status": "generator_failed",
+  "attempts": [
+    {
+      "returncode": 2,
+      "duration_s": 0.28,
+      "output": "\nusage: generate_seedream.py [-h] [--prompt PROMPT] [--image IMAGE]\n                            [--size {1K,1.5K,2K}] [--output-path OUTPUT_PATH]\n                            [--watermark | --no-watermark]\n                            [--model {Flash,5.5}]\ngenerate_seedream.py: error: unrecognized arguments: --optimize-prompt-mode standard\n",
+      "image": null
+    }
+  ]
+}

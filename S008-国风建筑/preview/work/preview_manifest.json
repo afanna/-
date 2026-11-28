@@ -1,0 +1,47 @@
+{
+  "src": "D:\\down\\主题生成物\\S008-国风建筑",
+  "out_dir": "D:\\down\\主题生成物\\S008-国风建筑\\preview\\work",
+  "width": 540,
+  "height": 1170,
+  "fast": false,
+  "review": false,
+  "review_width": 0,
+  "forms": [
+    {
+      "form": "lock",
+      "script": "D:\\down\\主题生成物\\S008-国风建筑\\lock\\base\\script.json",
+      "returncode": 0,
+      "lint": {
+        "script": "D:\\down\\主题生成物\\S008-国风建筑\\lock\\base\\script.json",
+        "fail": 0,
+        "warn": 0,
+        "findings": []
+      },
+      "files": {
+        "static": "D:\\down\\主题生成物\\S008-国风建筑\\preview\\work\\lock.png",
+        "layout_png": "D:\\down\\主题生成物\\S008-国风建筑\\preview\\work\\lock_layout.png",
+        "layout_json": "D:\\down\\主题生成物\\S008-国风建筑\\preview\\work\\lock_layout.json",
+        "report": "D:\\down\\主题生成物\\S008-国风建筑\\preview\\work\\lock_report.json",
+        "gif": "D:\\down\\主题生成物\\S008-国风建筑\\preview\\work\\lock.gif"
+      }
+    },
+    {
+      "form": "home",
+      "script": "D:\\down\\主题生成物\\S008-国风建筑\\home\\base\\script.json",
+      "returncode": 0,
+      "lint": {
+        "script": "D:\\down\\主题生成物\\S008-国风建筑\\home\\base\\script.json",
+        "fail": 0,
+        "warn": 0,
+        "findings": []
+      },
+      "files": {
+        "static": "D:\\down\\主题生成物\\S008-国风建筑\\preview\\work\\home.png",
+        "layout_png": "D:\\down\\主题生成物\\S008-国风建筑\\preview\\work\\home_layout.png",
+        "layout_json": "D:\\down\\主题生成物\\S008-国风建筑\\preview\\work\\home_layout.json",
+        "report": "D:\\down\\主题生成物\\S008-国风建筑\\preview\\work\\home_report.json",
+        "gif": "D:\\down\\主题生成物\\S008-国风建筑\\preview\\work\\home.gif"
+      }
+    }
+  ]
+}

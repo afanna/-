@@ -1,0 +1,5 @@
+{
+  "glyphs": "harmonyos-theme-lockscreen-win/assets/procedural；按本主题 style.palette 着色，本地几何绘制",
+  "system_entries": "harmonyos-theme-lockscreen-win/assets/procedural/index.json；电话与联系人 EntryAbility 分开制作",
+  "icon_mask": "本次任务按规范生成，无外部图片、字体或应用商店图标"
+}

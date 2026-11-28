@@ -1,0 +1,66 @@
+{
+  "width": 540,
+  "height": 1170,
+  "elements": [
+    {
+      "name": "eaveGlow",
+      "type": "image",
+      "box": [
+        -46,
+        356,
+        494,
+        486
+      ]
+    },
+    {
+      "name": "haloA",
+      "type": "image",
+      "box": [
+        236,
+        34,
+        536,
+        334
+      ]
+    },
+    {
+      "name": "haloB",
+      "type": "image",
+      "box": [
+        300,
+        196,
+        520,
+        416
+      ]
+    },
+    {
+      "name": "DateTime_5",
+      "type": "datetime",
+      "box": [
+        239,
+        132,
+        486,
+        207
+      ]
+    },
+    {
+      "name": "DateTime_6",
+      "type": "datetime",
+      "box": [
+        288,
+        262,
+        486,
+        287
+      ]
+    },
+    {
+      "name": "Rectangle_7",
+      "type": "rect",
+      "box": [
+        330,
+        318,
+        486,
+        320
+      ]
+    }
+  ]
+}

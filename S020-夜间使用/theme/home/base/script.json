@@ -1,0 +1,231 @@
+{
+  "nodeName": "Wallpaper",
+  "attributes": {
+    "screenWidth": "1080",
+    "frameRate": "8"
+  },
+  "childNodes": [
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "src": "home_wallpaper_0.jpg",
+        "scaleType": "center_crop",
+        "isBackground": "true"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "night_ambient",
+        "src": "ambient/night_00.gif",
+        "w": "1080",
+        "h": "2340",
+        "scaleType": "fill"
+      },
+      "childNodes": [
+        {
+          "nodeName": "SourcesAnimation",
+          "attributes": {
+            "repeat": "0",
+            "delay": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_00.gif",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_01.gif",
+                "time": "500"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_02.gif",
+                "time": "1000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_03.gif",
+                "time": "1500"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_04.gif",
+                "time": "2000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_05.gif",
+                "time": "2500"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_06.gif",
+                "time": "3000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_07.gif",
+                "time": "3500"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_08.gif",
+                "time": "4000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_09.gif",
+                "time": "4500"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_10.gif",
+                "time": "5000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_11.gif",
+                "time": "5500"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_12.gif",
+                "time": "6000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_13.gif",
+                "time": "6500"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_14.gif",
+                "time": "7000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_15.gif",
+                "time": "7500"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_16.gif",
+                "time": "8000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_17.gif",
+                "time": "8500"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_18.gif",
+                "time": "9000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_19.gif",
+                "time": "9500"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_20.gif",
+                "time": "10000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_21.gif",
+                "time": "10500"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_22.gif",
+                "time": "11000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Source",
+              "attributes": {
+                "src": "ambient/night_23.gif",
+                "time": "11500"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "sheet": "D:\\down\\主题生成物\\S020-夜间使用\\预览\\暮蓝静夜_三图总览.png",
+  "review_sheet": "D:\\down\\主题生成物\\S020-夜间使用\\预览\\暮蓝静夜_三图总览_review.jpg",
+  "recommended_reads": [
+    "D:\\down\\主题生成物\\S020-夜间使用\\预览\\暮蓝静夜_三图总览_review.jpg"
+  ],
+  "read_budget": 1,
+  "source_images": [
+    {
+      "path": "D:\\down\\主题生成物\\S020-夜间使用\\preview_work\\home.png",
+      "width": 1440,
+      "height": 3120
+    },
+    {
+      "path": "D:\\down\\主题生成物\\S020-夜间使用\\preview_work\\lock.png",
+      "width": 1440,
+      "height": 3120
+    },
+    {
+      "path": "D:\\down\\主题生成物\\S020-夜间使用\\预览\\带图标桌面.png",
+      "width": 1440,
+      "height": 3120
+    }
+  ],
+  "cell_size": [
+    360,
+    640
+  ],
+  "review_cell_size": [
+    320,
+    700
+  ],
+  "note": "最终确认只读 recommended_reads 中的总图；不要分别读壁纸、锁屏、桌面的全尺寸原图"
+}

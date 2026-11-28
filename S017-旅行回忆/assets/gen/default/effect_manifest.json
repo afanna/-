@@ -1,0 +1,145 @@
+{
+  "base": "D:\\down\\主题生成物\\S017-旅行回忆\\assets\\gen\\scene_1440x3120.jpg",
+  "variant": "default",
+  "layers": [
+    {
+      "name": "cloud_drift",
+      "file": "cloud_drift.png",
+      "x": 0,
+      "y": 156,
+      "w": 2880,
+      "h": 1092,
+      "source_crop": [
+        0,
+        156,
+        1440,
+        1092
+      ],
+      "source": null,
+      "mirror_tile": "none",
+      "motion": {
+        "axis": "x",
+        "distance_px": 360,
+        "duration_ms": 48000
+      },
+      "alpha_bbox": [
+        0,
+        2,
+        2880,
+        1090
+      ],
+      "dsl": {
+        "nodeName": "Image",
+        "attributes": {
+          "name": "cloud_drift",
+          "src": "cloud_drift.png",
+          "x": "0",
+          "y": "156",
+          "w": "2880",
+          "h": "1092"
+        },
+        "childNodes": [
+          {
+            "nodeName": "PositionAnimation",
+            "attributes": {
+              "delay": "0",
+              "repeat": "0"
+            },
+            "childNodes": [
+              {
+                "nodeName": "Position",
+                "attributes": {
+                  "x": "0",
+                  "y": "0",
+                  "time": "0"
+                },
+                "childNodes": []
+              },
+              {
+                "nodeName": "Position",
+                "attributes": {
+                  "x": "-360",
+                  "y": "0",
+                  "time": "48000"
+                },
+                "childNodes": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "light_pulse",
+      "file": "light_pulse.png",
+      "x": 216,
+      "y": 312,
+      "w": 1008,
+      "h": 936,
+      "source_crop": [
+        216,
+        312,
+        1008,
+        936
+      ],
+      "source": null,
+      "mirror_tile": "none",
+      "motion": {
+        "axis": "alpha",
+        "distance_px": 0,
+        "duration_ms": 4000,
+        "from_alpha": 255,
+        "to_alpha": 170
+      },
+      "alpha_bbox": [
+        0,
+        4,
+        1008,
+        932
+      ],
+      "dsl": {
+        "nodeName": "Image",
+        "attributes": {
+          "name": "light_pulse",
+          "src": "light_pulse.png",
+          "x": "216",
+          "y": "312",
+          "w": "1008",
+          "h": "936"
+        },
+        "childNodes": [
+          {
+            "nodeName": "AlphaAnimation",
+            "attributes": {
+              "delay": "0",
+              "repeat": "0"
+            },
+            "childNodes": [
+              {
+                "nodeName": "Alpha",
+                "attributes": {
+                  "a": "255",
+                  "time": "0"
+                },
+                "childNodes": []
+              },
+              {
+                "nodeName": "Alpha",
+                "attributes": {
+                  "a": "170",
+                  "time": "4000"
+                },
+                "childNodes": []
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "animation_intents": {
+    "cloud_drift": "loop",
+    "light_pulse": "loop"
+  },
+  "preview": null
+}

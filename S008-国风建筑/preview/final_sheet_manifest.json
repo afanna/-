@@ -1,0 +1,34 @@
+{
+  "sheet": "D:\\down\\主题生成物\\S008-国风建筑\\preview\\final_sheet.png",
+  "review_sheet": "D:\\down\\主题生成物\\S008-国风建筑\\preview\\final_sheet_review.jpg",
+  "recommended_reads": [
+    "D:\\down\\主题生成物\\S008-国风建筑\\preview\\final_sheet_review.jpg"
+  ],
+  "read_budget": 1,
+  "source_images": [
+    {
+      "path": "D:\\down\\主题生成物\\S008-国风建筑\\home\\base\\resources\\home_wallpaper_0.jpg",
+      "width": 1440,
+      "height": 3120
+    },
+    {
+      "path": "D:\\down\\主题生成物\\S008-国风建筑\\preview\\work\\lock.png",
+      "width": 540,
+      "height": 1170
+    },
+    {
+      "path": "D:\\down\\主题生成物\\S008-国风建筑\\preview\\work\\home_icons.png",
+      "width": 540,
+      "height": 1170
+    }
+  ],
+  "cell_size": [
+    360,
+    640
+  ],
+  "review_cell_size": [
+    400,
+    800
+  ],
+  "note": "最终确认只读 recommended_reads 中的总图；不要分别读壁纸、锁屏、桌面的全尺寸原图"
+}

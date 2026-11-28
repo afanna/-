@@ -1,0 +1,197 @@
+================================================================
+S008-国风建筑 主题制作 · 本次会话上下文记录
+================================================================
+记录时间：2026-11-27 18:52
+主题编号/名称：S008-国风建筑（故宫红墙·金色屋檐）
+目标系统：HarmonyOS 7.0（specVersion=7.0，apiVersion=5）
+设备形态：直板机通用规格（screenWidth=540 虚拟宽度，资源 1440×3120）
+交付目录：D:\down\主题生成物\S008-国风建筑
+
+----------------------------------------------------------------
+一、用户原始需求（原话要点）
+----------------------------------------------------------------
+1. 想要一套故宫红墙、金色屋檐风格的手机主题，有古典韵味。
+2. 内容覆盖：锁屏、背景（桌面壁纸）、图标等。
+3. 产物要求：静态背景和动态背景最好都要有。
+4. 交付要求：产物 + 本次会话上下文生成的 txt 文件，存放到
+   D:\down\主题生成物\S008-国风建筑。
+5. 系统版本：鸿蒙 7.0。
+
+----------------------------------------------------------------
+二、需求落地结论（brief.md 摘要）
+----------------------------------------------------------------
+整体感觉
+  以紫禁城宫墙与琉璃瓦屋檐为核心意象。主色宫墙红（#8C1F1C 深、
+  #A8302A 亮），辅色琉璃金（#C9A227、#E8C766）、暖米金（#F3E4C2），
+  暗部深朱（#4E120F）。强调对称、秩序与纵深：红墙铺满中下部，
+  金色琉璃瓦檐横贯画面，檐下有描金斗拱与彩画纹样，远处层叠殿脊
+  与脊兽剪影。清晨低角度暖光，金瓦高光成线，墙面有颗粒与斑驳。
+
+锁屏
+  满屏宫墙：上 1/3 深色天幕 + 殿脊剪影；中部金色瓦檐横贯，檐口高光
+  清晰；中下部大面积红墙；底部须弥座与石阶暗色基座。
+  时间 HH:mm 大号描金（#E8C766）竖排偏右上，日期 M月d日 EEEE 小号
+  暖米金（#F3E4C2）在其下方，中间一条金色细线呼应檐线。
+  交互：仅上滑解锁，无点击换图。
+
+锁屏动效（亮屏 resume 触发，循环氛围）
+  a) 檐口金色流光：柔光横带在瓦檐上左右往复，周期约 9 秒，幅度克制。
+  b) 光斑缓浮：时间区后方两枚极淡金色光晕上下呼吸，周期约 6 秒。
+  c) 灭屏（pause）时全部动画 stop，重置到 time=0，避免后台耗电。
+
+桌面壁纸
+  与锁屏同场景同配色，构图上移、整体压暗一档：瓦檐线位于画面上部
+  约 22%，其下较暗红墙作为图标排布安静区。静态壁纸，不响应触摸。
+
+应用图标
+  分层路线：共享圆角矩形底板 + 每应用一枚 glyph，共 35 个应用目录
+  （含联系人 EntryAbility 等）。
+  底板：宫墙红渐变圆角矩形，圆角半径约占边长 22%，四角透明。
+  glyph：金色单色线描 #E8C766，线宽统一，几何化、对称、带描金器物
+  古意；不使用文字、数字、汉字。未覆盖应用用通用符号兜底。
+
+不含：百变卡片、充电动效、一镜到底、锁屏点击换壁纸、折叠屏/平板适配。
+
+----------------------------------------------------------------
+三、执行过程与关键决策
+----------------------------------------------------------------
+阶段 1 需求与可行性
+  - 用户已明确范围（锁屏+壁纸+图标+动态）与系统版本 7.0，未重复弹窗
+    采集范围与版本，直接复用原话信息。
+  - 按 Wiki 核验：锁屏 ExternalCommands 监听 resume/pause、Command
+    控制 animation 的 play/stop（d_extern_cmd.txt、d_cmd.txt），
+    PositionAnimation / AlphaAnimation 属性动画在 7.0 直板机可用。
+
+阶段 2-3 设计与资源
+  - 壁纸由 AI 生成底图（assets/gen/lock_raw*.png、home_raw*.png），
+    本地裁切调色为 1440×3120 JPEG，锁屏与桌面各一套，另存解锁过渡图。
+  - 特效层：eave_glow.png（540×130 横向柔光带）、halo_0.png（300×300）、
+    halo_1.png（220×220），RGBA 透明叠加。
+  - 图标由程序化几何绘制（assets/procedural/*.json 定义 + icons_work
+    组装），输出 background.png / foreground.png 各 256×256。
+
+阶段 4 实现与自检
+  - 由 make_script.py 一次性生成正式 lock/base/script.json、
+    home/base/script.json、两个 manifest.json、description.json、
+    i18n/zh.json、i18n/en.json、animation_intents.json。
+  - 关键修正：pause 触发器里原先写的 Command value="pause" 不符合
+    Wiki（value 仅支持 play/stop），改为 "stop"，DSL 预检 WARN 清零。
+  - dsl_lint：lock FAIL=0 WARN=0，home FAIL=0 WARN=0。
+  - quality_gate --stage prepack：FAIL=0 WARN=0。
+
+阶段 5 最终预览与用户确认
+  - preview_suite 输出锁屏静态图 540×1170、锁屏 GIF（120 帧、
+    75ms/帧、540×1170、总时长 9s）、桌面静态图。
+  - make_home_icons_preview 合成带图标桌面（4 列 × 6 行，图标 73px，
+    13.5% 屏宽，落位 20 个）。
+  - make_preview_sheet 拼一行三列总图（壁纸｜锁屏｜带图标桌面）。
+  - 补 preview/base/cover.jpg（540×1170 锁屏封面）与
+    cover_icons.jpg（158×158 设置图标合成图），满足 G03 必需预览图。
+  - 用户看图后确认："确认，可以打包"。
+
+阶段 6 打包
+  - build_package.py 组装 + 质检 + pack_hwt，产出 S008-国风建筑.hwt，
+    3,799,765 字节，copied_files=93，gate rc=0。
+
+----------------------------------------------------------------
+四、产物清单（绝对路径）
+----------------------------------------------------------------
+主题包
+  D:\down\主题生成物\S008-国风建筑\build\S008-国风建筑.hwt
+  （3.8 MB，含 lock/ home/ icons/ description.json i18n/ preview/base/）
+
+预览
+  D:\down\主题生成物\S008-国风建筑\preview\final_sheet.png
+      最终三图总图（壁纸｜锁屏｜带图标桌面），1144×704
+  D:\down\主题生成物\S008-国风建筑\preview\final_sheet_review.jpg
+      总图审阅版（每列 400×800）
+  D:\down\主题生成物\S008-国风建筑\preview\work\lock.gif
+      锁屏动态预览，540×1170，120 帧，9 秒
+  D:\down\主题生成物\S008-国风建筑\preview\work\lock.png
+      锁屏静态预览，540×1170
+  D:\down\主题生成物\S008-国风建筑\preview\work\home.png
+      桌面壁纸静态预览，540×1170
+  D:\down\主题生成物\S008-国风建筑\preview\work\home_icons.png
+      带图标桌面合成，540×1170
+  D:\down\主题生成物\S008-国风建筑\preview\work\lock_layout.png
+      锁屏布局标注图
+
+静态资源
+  lock/base/resources/lock_wallpaper_0.jpg      1440×3120
+  lock/base/resources/unlock_wallpaper_0.jpg    1440×3120
+  home/base/resources/home_wallpaper_0.jpg      1440×3120
+  lock/base/resources/eave_glow.png             540×130 RGBA
+  lock/base/resources/halo_0.png                300×300 RGBA
+  lock/base/resources/halo_1.png                220×220 RGBA
+
+配置与脚本
+  lock/base/script.json、lock/manifest.json
+  home/base/script.json、home/manifest.json
+  description.json、i18n/zh.json、i18n/en.json、animation_intents.json
+  icons.json、icons/（35 个应用目录，每个 background.png+foreground.png）
+  make_script.py、make_wallpapers.py、make_glow.py、make_icon_bg.py、
+  make_icons_manifest.py
+
+质检报告
+  build\S008-国风建筑_gate.json（FAIL=0 WARN=0）
+  build\S008-国风建筑_gate.log
+  build\S008-国风建筑_build_report.json
+  work\lint.json、work\gate.json、preview\work\preview_manifest.json
+
+需求文档
+  D:\down\主题生成物\S008-国风建筑\brief.md
+
+----------------------------------------------------------------
+五、锁屏 DSL 结构说明（便于后续改动）
+----------------------------------------------------------------
+Lockscreen（screenWidth=540, frameRate=60）
+├─ ExternalCommands
+│   ├─ Trigger action=resume → Command play eaveGlow/haloA/haloB.animation
+│   └─ Trigger action=pause  → Command stop eaveGlow/haloA/haloB.animation
+├─ Image  lock_wallpaper_0.jpg（全屏、背景、center_crop）
+├─ Image  eaveGlow（x=0,y=356,w=540,h=130,alpha=150）
+│   └─ PositionAnimation repeat=0：x -46 → 46(4500ms) → -46(9000ms)
+├─ Image  haloA（x=236,y=34,w=300,h=300,alpha=90）
+│   └─ AlphaAnimation repeat=0：90 → 150(3000) → 90(6000)
+├─ Image  haloB（x=300,y=196,w=220,h=220,alpha=70）
+│   └─ AlphaAnimation delay=1200 repeat=0：110 → 55(3000) → 110(6000)
+├─ DateTime HH:mm    size=96  color=#E8C766  x=486 y=132  align=right
+├─ DateTime M月d日 EEEE size=26 color=#F3E4C2 x=486 y=262 align=right
+└─ Rectangle x=330 y=318 w=156 h=2 fillColor=#C9A227（呼应檐线）
+
+桌面：Wallpaper → Image home_wallpaper_0.jpg（全屏背景 center_crop），
+      无动画、wallpaperTouchable=false。
+
+----------------------------------------------------------------
+六、复现命令（Python 用托管环境）
+----------------------------------------------------------------
+PY=C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\skill-deps\py-venv\Scripts\python.exe
+SK=C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\xiaoyiwork\agent\workspace\skills\harmonyos-theme-lockscreen-win\scripts
+
+# 重新生成配置
+%PY% make_script.py
+
+# DSL 预检
+%PY% %SK%\dsl_lint.py --src . --intents animation_intents.json --json work\lint.json
+
+# 预览（锁屏静态+GIF、桌面静态）
+%PY% %SK%\preview_suite.py --src . --out-dir preview\work --width 540 --height 1170 --gif-width 540 --duration 9000 --fps 15
+
+# 带图标桌面
+%PY% %SK%\make_home_icons_preview.py --wallpaper preview\work\home.png --icons icons --manifest icons.json --out preview\work\home_icons.png --cols 4 --rows 6 --top-ratio 0.16
+
+# 三图总图
+%PY% %SK%\make_preview_sheet.py --inputs home\base\resources\home_wallpaper_0.jpg preview\work\lock.png preview\work\home_icons.png --out preview\final_sheet.png --review
+
+# 组装+质检+打包
+%PY% %SK%\build_package.py --src . --name "S008-国风建筑" --skip-aigc --width 1440 --height 3120 --overwrite
+
+----------------------------------------------------------------
+七、边界与待验证项
+----------------------------------------------------------------
+- 未在真机验证：檐口流光与光晕的属性动画节奏、金色文字在真实壁纸
+  高光区的对比度、图标在真机桌面上的视觉大小与描金线粗细。
+- 未含 AIGC 标识（本次打包使用 --skip-aigc）。
+- 未部署到真机（用户本次未要求推送）。
+- 不含百变卡片、充电动效、一镜到底；不支持折叠屏与平板。
+================================================================

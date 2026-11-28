@@ -1,0 +1,15 @@
+{
+  "decisions": [
+    "HarmonyOS 7.0 / specVersion 7.0 / apiVersion 5",
+    "直板机1440×3120，DSL虚拟宽1080",
+    "深蓝低亮暮蓝静夜；主题内动态为无声12秒、24帧GIF循环，独立MP4为8fps",
+    "图标使用本地程序化绘制，遮罩自行生成",
+    "不自动部署"
+  ],
+  "theme": "D:\\down\\主题生成物\\S020-夜间使用\\theme",
+  "pending": null,
+  "preview_confirmed": true,
+  "hwt": "D:\\down\\主题生成物\\S020-夜间使用\\theme\\build\\暮蓝静夜.hwt",
+  "gate": "FAIL=0 WARN=0",
+  "verification": "HWT ZIP完整性通过；36个系统入口+other_icons；MP4可完整解码；未真机验证"
+}

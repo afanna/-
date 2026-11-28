@@ -1,0 +1,221 @@
+{
+  "groups": [
+    {
+      "group": "设置",
+      "name": "settings",
+      "bundle": "com.huawei.hmos.settings",
+      "entry": null
+    },
+    {
+      "group": "相机",
+      "name": "camera",
+      "bundle": "com.huawei.hmos.camera",
+      "entry": null
+    },
+    {
+      "group": "图库",
+      "name": "photos",
+      "bundle": "com.huawei.hmos.photos",
+      "entry": null
+    },
+    {
+      "group": "浏览器",
+      "name": "browser",
+      "bundle": "com.huawei.hmos.browser",
+      "entry": null
+    },
+    {
+      "group": "时钟",
+      "name": "clock",
+      "bundle": "com.huawei.hmos.clock",
+      "entry": null
+    },
+    {
+      "group": "日历",
+      "name": "calendar",
+      "bundle": "com.huawei.hmos.calendar",
+      "entry": null
+    },
+    {
+      "group": "备忘录",
+      "name": "notepad",
+      "bundle": "com.huawei.hmos.notepad",
+      "entry": null
+    },
+    {
+      "group": "文件管理",
+      "name": "files",
+      "bundle": "com.huawei.hmos.files",
+      "entry": null
+    },
+    {
+      "group": "电子邮件",
+      "name": "email",
+      "bundle": "com.huawei.hmos.email",
+      "entry": null
+    },
+    {
+      "group": "信息",
+      "name": "mms",
+      "bundle": "com.ohos.mms",
+      "entry": null
+    },
+    {
+      "group": "电话",
+      "name": "contacts",
+      "bundle": "com.ohos.contacts",
+      "entry": null
+    },
+    {
+      "group": "联系人",
+      "name": "contact_entry",
+      "bundle": "com.ohos.contacts",
+      "entry": "com.ohos.contacts.EntryAbility"
+    },
+    {
+      "group": "计算器",
+      "name": "calculator",
+      "bundle": "com.huawei.hmos.calculator",
+      "entry": null
+    },
+    {
+      "group": "录音机",
+      "name": "soundrecorder",
+      "bundle": "com.huawei.hmos.soundrecorder",
+      "entry": null
+    },
+    {
+      "group": "智能遥控",
+      "name": "remotecontroller",
+      "bundle": "com.huawei.hmos.remotecontroller",
+      "entry": null
+    },
+    {
+      "group": "小游戏",
+      "name": "litegames",
+      "bundle": "com.huawei.hmsapp.litegames",
+      "entry": null
+    },
+    {
+      "group": "钱包",
+      "name": "wallet",
+      "bundle": "com.huawei.hmos.wallet",
+      "entry": null
+    },
+    {
+      "group": "华为商城",
+      "name": "vmall",
+      "bundle": "com.huawei.hmos.vmall",
+      "entry": null
+    },
+    {
+      "group": "应用市场",
+      "name": "appgallery",
+      "bundle": "com.huawei.hmsapp.appgallery",
+      "entry": null
+    },
+    {
+      "group": "主题",
+      "name": "thememanager",
+      "bundle": "com.huawei.hmsapp.thememanager",
+      "entry": null
+    },
+    {
+      "group": "华为视频",
+      "name": "himovie",
+      "bundle": "com.huawei.hmsapp.himovie",
+      "entry": null
+    },
+    {
+      "group": "音乐",
+      "name": "music",
+      "bundle": "com.huawei.hmsapp.music",
+      "entry": null
+    },
+    {
+      "group": "阅读",
+      "name": "books",
+      "bundle": "com.huawei.hmsapp.books",
+      "entry": null
+    },
+    {
+      "group": "游戏中心",
+      "name": "gamecenter",
+      "bundle": "com.huawei.hmsapp.gamecenter",
+      "entry": null
+    },
+    {
+      "group": "运动健康",
+      "name": "health",
+      "bundle": "com.huawei.hmos.health",
+      "entry": null
+    },
+    {
+      "group": "畅连",
+      "name": "meetime",
+      "bundle": "com.huawei.hmos.meetime",
+      "entry": null
+    },
+    {
+      "group": "智慧生活",
+      "name": "ailife",
+      "bundle": "com.huawei.hmos.ailife",
+      "entry": null
+    },
+    {
+      "group": "我的华为",
+      "name": "myhuawei",
+      "bundle": "com.huawei.hmos.myhuawei",
+      "entry": null
+    },
+    {
+      "group": "云空间",
+      "name": "clouddrive",
+      "bundle": "com.huawei.hmos.clouddrive",
+      "entry": null
+    },
+    {
+      "group": "数据克隆",
+      "name": "dataclone",
+      "bundle": "com.huawei.hmos.dataclone",
+      "entry": null
+    },
+    {
+      "group": "玩机技巧",
+      "name": "tips",
+      "bundle": "com.huawei.hmos.tips",
+      "entry": null
+    },
+    {
+      "group": "查找设备",
+      "name": "finddevice",
+      "bundle": "com.huawei.hmos.finddevice",
+      "entry": null
+    },
+    {
+      "group": "天气",
+      "name": "totemweather",
+      "bundle": "com.huawei.hmsapp.totemweather",
+      "entry": null
+    },
+    {
+      "group": "指南针",
+      "name": "compass",
+      "bundle": "com.huawei.hmsapp.compass",
+      "entry": null
+    },
+    {
+      "group": "SIM卡应用",
+      "name": "simtoolkits",
+      "bundle": "com.huawei.hmos.simtoolkits",
+      "entry": null
+    },
+    {
+      "group": "天际通",
+      "name": "hiskytone",
+      "bundle": "com.huawei.hmos.hiskytone",
+      "entry": null
+    }
+  ],
+  "other_icons": "theme/icons/other_icons"
+}

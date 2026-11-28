@@ -1,0 +1,335 @@
+{
+  "nodeName": "Lockscreen",
+  "attributes": {
+    "screenWidth": "540",
+    "frameRate": "60",
+    "vibrate": "false"
+  },
+  "childNodes": [
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "lockFallback",
+        "src": "lock_wallpaper_0.jpg",
+        "isFullScreenNode": "true",
+        "isBackground": "true",
+        "scaleType": "center_crop"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "lockMotion",
+        "src": "lock_dynamic.gif",
+        "loop": "true",
+        "x": "0",
+        "y": "0",
+        "w": "540",
+        "h": "1170",
+        "scaleType": "center_crop"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Rectangle",
+      "attributes": {
+        "name": "lockBar",
+        "x": "40",
+        "y": "296",
+        "w": "3",
+        "h": "34",
+        "fillColor": "#16222E",
+        "alpha": "255"
+      },
+      "childNodes": [
+        {
+          "nodeName": "AlphaAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "1"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "0",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "255",
+                "time": "500"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "DateTime",
+      "attributes": {
+        "name": "lockTime",
+        "format": "HH:mm",
+        "size": "66",
+        "color": "#16222E",
+        "x": "40",
+        "y": "344",
+        "align": "left",
+        "alignV": "top"
+      },
+      "childNodes": [
+        {
+          "nodeName": "AlphaAnimation",
+          "attributes": {
+            "delay": "60",
+            "repeat": "1"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "0",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "255",
+                "time": "700"
+              },
+              "childNodes": []
+            }
+          ]
+        },
+        {
+          "nodeName": "PositionAnimation",
+          "attributes": {
+            "delay": "60",
+            "repeat": "1"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "0",
+                "y": "10",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "0",
+                "y": "0",
+                "time": "800"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "DateTime",
+      "attributes": {
+        "name": "lockDate",
+        "format": "M月d日 EEEE",
+        "size": "16",
+        "color": "#333F4A",
+        "x": "40",
+        "y": "434",
+        "align": "left",
+        "alignV": "top"
+      },
+      "childNodes": [
+        {
+          "nodeName": "AlphaAnimation",
+          "attributes": {
+            "delay": "180",
+            "repeat": "1"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "0",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "255",
+                "time": "700"
+              },
+              "childNodes": []
+            }
+          ]
+        },
+        {
+          "nodeName": "PositionAnimation",
+          "attributes": {
+            "delay": "180",
+            "repeat": "1"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "0",
+                "y": "10",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "0",
+                "y": "0",
+                "time": "800"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Rectangle",
+      "attributes": {
+        "name": "lockRule",
+        "x": "40",
+        "y": "470",
+        "w": "110",
+        "h": "2",
+        "fillColor": "#C9D2DA",
+        "alpha": "255"
+      },
+      "childNodes": [
+        {
+          "nodeName": "SizeAnimation",
+          "attributes": {
+            "delay": "360",
+            "repeat": "1"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Size",
+              "attributes": {
+                "w": "0",
+                "h": "2",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Size",
+              "attributes": {
+                "w": "110",
+                "h": "2",
+                "time": "620"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "ExternalCommands",
+      "attributes": {},
+      "childNodes": [
+        {
+          "nodeName": "Trigger",
+          "attributes": {
+            "action": "resume"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Command",
+              "attributes": {
+                "target": "lockBar.animation",
+                "value": "play"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Command",
+              "attributes": {
+                "target": "lockTime.animation",
+                "value": "play"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Command",
+              "attributes": {
+                "target": "lockDate.animation",
+                "value": "play"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Command",
+              "attributes": {
+                "target": "lockRule.animation",
+                "value": "play"
+              },
+              "childNodes": []
+            }
+          ]
+        },
+        {
+          "nodeName": "Trigger",
+          "attributes": {
+            "action": "pause"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Command",
+              "attributes": {
+                "target": "lockBar.animation",
+                "value": "stop"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Command",
+              "attributes": {
+                "target": "lockTime.animation",
+                "value": "stop"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Command",
+              "attributes": {
+                "target": "lockDate.animation",
+                "value": "stop"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Command",
+              "attributes": {
+                "target": "lockRule.animation",
+                "value": "stop"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

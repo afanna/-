@@ -1,0 +1,34 @@
+{
+  "sheet": "D:\\down\\主题生成物\\S024-儿童主题\\预览\\预览总图.png",
+  "review_sheet": "D:\\down\\主题生成物\\S024-儿童主题\\预览\\预览总图_review.jpg",
+  "recommended_reads": [
+    "D:\\down\\主题生成物\\S024-儿童主题\\预览\\预览总图_review.jpg"
+  ],
+  "read_budget": 1,
+  "source_images": [
+    {
+      "path": "D:\\down\\主题生成物\\S024-儿童主题\\预览\\壁纸_静态.png",
+      "width": 720,
+      "height": 1560
+    },
+    {
+      "path": "D:\\down\\主题生成物\\S024-儿童主题\\预览\\锁屏_静态.png",
+      "width": 720,
+      "height": 1560
+    },
+    {
+      "path": "D:\\down\\主题生成物\\S024-儿童主题\\预览\\桌面_图标.png",
+      "width": 720,
+      "height": 1560
+    }
+  ],
+  "cell_size": [
+    360,
+    640
+  ],
+  "review_cell_size": [
+    320,
+    700
+  ],
+  "note": "最终确认只读 recommended_reads 中的总图；不要分别读壁纸、锁屏、桌面的全尺寸原图"
+}

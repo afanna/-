@@ -1,0 +1,34 @@
+{
+  "sheet": "D:\\down\\主题生成物\\S009-暗黑美学\\preview\\theme_overview.png",
+  "review_sheet": "D:\\down\\主题生成物\\S009-暗黑美学\\preview\\theme_overview_review.jpg",
+  "recommended_reads": [
+    "D:\\down\\主题生成物\\S009-暗黑美学\\preview\\theme_overview_review.jpg"
+  ],
+  "read_budget": 1,
+  "source_images": [
+    {
+      "path": "D:\\down\\主题生成物\\S009-暗黑美学\\assets\\home_static.png",
+      "width": 1440,
+      "height": 3120
+    },
+    {
+      "path": "D:\\down\\主题生成物\\S009-暗黑美学\\preview\\lock_preview.png",
+      "width": 720,
+      "height": 1560
+    },
+    {
+      "path": "D:\\down\\主题生成物\\S009-暗黑美学\\preview\\home_with_icons.png",
+      "width": 1440,
+      "height": 3120
+    }
+  ],
+  "cell_size": [
+    360,
+    640
+  ],
+  "review_cell_size": [
+    540,
+    1170
+  ],
+  "note": "最终确认只读 recommended_reads 中的总图；不要分别读壁纸、锁屏、桌面的全尺寸原图"
+}

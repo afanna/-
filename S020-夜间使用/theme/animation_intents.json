@@ -1,0 +1,19 @@
+{
+  "night_ambient": "loop",
+  "lock": {
+    "node": "night_ambient",
+    "type": "sources_gif",
+    "loop": true,
+    "sound": false,
+    "duration_seconds": 12,
+    "fps": 2
+  },
+  "home": {
+    "node": "night_ambient",
+    "type": "sources_gif",
+    "loop": true,
+    "sound": false,
+    "duration_seconds": 12,
+    "fps": 2
+  }
+}

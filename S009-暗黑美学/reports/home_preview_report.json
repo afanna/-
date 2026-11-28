@@ -1,0 +1,34 @@
+{
+  "script": "D:/down/主题生成物/S009-暗黑美学/theme_source/home/base/script.json",
+  "form": "Wallpaper",
+  "canvas": {
+    "width": 1080,
+    "height": 2340
+  },
+  "elements": 2,
+  "element_types": {
+    "image": 1,
+    "video": 1
+  },
+  "animations": 0,
+  "infinite_animations": [],
+  "duration_ms": 2000,
+  "lockscreen_datetime": {
+    "required": false,
+    "date": false,
+    "time": false,
+    "ok": true
+  },
+  "issues": {
+    "unsupported_nodes": [],
+    "unresolved_expressions": [],
+    "missing_resources": [],
+    "clip_ignored": [],
+    "animation_warnings": [],
+    "lockscreen_datetime": []
+  },
+  "notes": [],
+  "coverage": 1.0,
+  "strict_ok": true,
+  "warnings": []
+}

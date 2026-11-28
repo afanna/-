@@ -1,0 +1,121 @@
+{
+  "nodeName": "Lockscreen",
+  "attributes": {
+    "screenWidth": "720",
+    "frameRate": "60",
+    "vibrate": "false"
+  },
+  "childNodes": [
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "bg",
+        "src": "lock_wallpaper_0.jpg",
+        "x": "0",
+        "y": "0",
+        "w": "720",
+        "h": "1560",
+        "isBackground": "true",
+        "scaleType": "center_crop"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "orbitRing",
+        "src": "orbit_ring.gif",
+        "x": "284",
+        "y": "70",
+        "w": "560",
+        "h": "560",
+        "pivotX": "280",
+        "pivotY": "280"
+      },
+      "childNodes": [
+        {
+          "nodeName": "RotationAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Rotation",
+              "attributes": { "angle": "0", "time": "0" }
+            },
+            {
+              "nodeName": "Rotation",
+              "attributes": { "angle": "360", "time": "48000" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "DateTime",
+      "attributes": {
+        "name": "clockText",
+        "format": "HH:mm",
+        "size": "160",
+        "color": "#141416",
+        "x": "52",
+        "y": "700",
+        "align": "left",
+        "alignV": "top"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "DateTime",
+      "attributes": {
+        "name": "dateText",
+        "format": "M月d日 EEEE",
+        "size": "26",
+        "color": "#43433E",
+        "x": "54",
+        "y": "980",
+        "align": "left",
+        "alignV": "top"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Text",
+      "attributes": {
+        "name": "hintText",
+        "text": "上滑或轻点解锁",
+        "size": "17",
+        "color": "#A3A39F",
+        "x": "360",
+        "y": "1450",
+        "align": "center",
+        "alignV": "top",
+        "textalign": "center"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Button",
+      "attributes": {
+        "name": "unlockZone",
+        "x": "0",
+        "y": "1280",
+        "w": "720",
+        "h": "280"
+      },
+      "childNodes": [
+        {
+          "nodeName": "Trigger",
+          "attributes": { "action": "click" },
+          "childNodes": [
+            {
+              "nodeName": "ExternCommand",
+              "attributes": { "command": "unlock" }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

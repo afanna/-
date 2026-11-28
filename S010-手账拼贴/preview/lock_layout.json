@@ -1,0 +1,126 @@
+{
+  "width": 1080,
+  "height": 2340,
+  "elements": [
+    {
+      "name": "lockFallback",
+      "type": "image",
+      "box": [
+        0,
+        0,
+        1080,
+        2340
+      ]
+    },
+    {
+      "name": "lockMotion",
+      "type": "video",
+      "box": [
+        0,
+        0,
+        1080,
+        2340
+      ]
+    },
+    {
+      "name": "Rectangle_3",
+      "type": "rect",
+      "box": [
+        96,
+        196,
+        101,
+        292
+      ]
+    },
+    {
+      "name": "mainTime",
+      "type": "datetime",
+      "box": [
+        286,
+        322,
+        793,
+        477
+      ]
+    },
+    {
+      "name": "mainDate",
+      "type": "datetime",
+      "box": [
+        371,
+        566,
+        708,
+        608
+      ]
+    },
+    {
+      "name": "Line_6",
+      "type": "line",
+      "box": [
+        0,
+        0,
+        728,
+        666
+      ]
+    },
+    {
+      "name": "Text_7",
+      "type": "text",
+      "box": [
+        407,
+        880,
+        673,
+        917
+      ]
+    },
+    {
+      "name": "Line_8",
+      "type": "line",
+      "box": [
+        0,
+        0,
+        870,
+        2056
+      ]
+    },
+    {
+      "name": "Text_9",
+      "type": "text",
+      "box": [
+        480,
+        2112,
+        600,
+        2141
+      ]
+    },
+    {
+      "name": "Arc_10",
+      "type": "arc",
+      "box": [
+        540,
+        2186,
+        574,
+        2206
+      ]
+    },
+    {
+      "name": "StartPoint_12",
+      "type": "startpoint",
+      "box": [
+        0,
+        2000,
+        1080,
+        2340
+      ]
+    },
+    {
+      "name": "EndPoint_13",
+      "type": "endpoint",
+      "box": [
+        0,
+        0,
+        1080,
+        1900
+      ]
+    }
+  ]
+}

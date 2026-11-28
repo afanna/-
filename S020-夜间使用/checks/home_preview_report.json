@@ -1,0 +1,38 @@
+{
+  "script": "D:\\down\\主题生成物\\S020-夜间使用\\theme\\home\\base\\script.json",
+  "form": "Wallpaper",
+  "canvas": {
+    "width": 1080,
+    "height": 2340
+  },
+  "elements": 2,
+  "element_types": {
+    "image": 2
+  },
+  "animations": 1,
+  "infinite_animations": [
+    {
+      "target": "night_ambient",
+      "type": "sources"
+    }
+  ],
+  "duration_ms": 12000,
+  "lockscreen_datetime": {
+    "required": false,
+    "date": false,
+    "time": false,
+    "ok": true
+  },
+  "issues": {
+    "unsupported_nodes": [],
+    "unresolved_expressions": [],
+    "missing_resources": [],
+    "clip_ignored": [],
+    "animation_warnings": [],
+    "lockscreen_datetime": []
+  },
+  "notes": [],
+  "coverage": 1.0,
+  "strict_ok": true,
+  "warnings": []
+}

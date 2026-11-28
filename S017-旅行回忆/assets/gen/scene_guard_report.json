@@ -1,0 +1,26 @@
+{
+  "status": "size_mismatch",
+  "image": "D:\\down\\主题生成物\\S017-旅行回忆\\assets\\gen\\20261127_195850_524_au_generated.jpg",
+  "raw_image": null,
+  "asset_kind": "wallpaper",
+  "draft": false,
+  "width": 1584,
+  "height": 2816,
+  "min_width": 1400,
+  "min_height": 3000,
+  "short_edge_tolerance": 0.0,
+  "shortfall_ratio": 0.0613,
+  "allow_pad": false,
+  "watermark": null,
+  "sha256": "3289546faa34d49b2cfb6c17ef1b785a26f12827b8d2ee7d837e4f959dc3644c",
+  "generated_at": "2026-11-27T19:58:50",
+  "attempts": [
+    {
+      "returncode": 0,
+      "duration_s": 15.5,
+      "output": "Generating image...\nPrompt: 9:16竖版超宽风景摄影，新疆天山雪山草原，辽阔自由感。画面...\n⚙️  生成时间可能较长，请耐心等待...\n⏳ Waiting for image generation API to complete...\n✅ 1 image(s) generated in 14.8s\n📊 本次计费: 5.0 Flash 1张 × 2.5积分/张 = 2.5积分\n\nDownloading 1 image(s)...\n💾 Images Saved to: D:\\down\\主题生成物\\S017-旅行回忆\\assets\\gen\\20261127_195850_524_au_generated.jpg\n",
+      "image": "D:\\down\\主题生成物\\S017-旅行回忆\\assets\\gen\\20261127_195850_524_au_generated.jpg"
+    }
+  ],
+  "meta": "D:\\down\\主题生成物\\S017-旅行回忆\\assets\\gen\\20261127_195850_524_au_generated.jpg.meta.json"
+}

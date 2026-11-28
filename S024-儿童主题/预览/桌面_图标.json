@@ -1,0 +1,13 @@
+{
+  "out": "预览\\桌面_图标.png",
+  "canvas": [
+    720,
+    1560
+  ],
+  "icon_px": 98,
+  "icon_ratio": 0.1361111111111111,
+  "cols": 4,
+  "placed": 20,
+  "missing": [],
+  "labels": true
+}

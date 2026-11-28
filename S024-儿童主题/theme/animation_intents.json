@@ -1,0 +1,37 @@
+{
+  "cloud_a": "loop",
+  "cloud_b": "loop",
+  "leaf_a": "loop",
+  "leaf_b": "loop",
+  "leaf_c": "loop",
+  "spark_a": "loop",
+  "spark_b": "loop",
+  "lock": {
+    "nodes": [
+      "cloud_a",
+      "cloud_b",
+      "leaf_a",
+      "leaf_b",
+      "leaf_c",
+      "spark_a",
+      "spark_b"
+    ],
+    "type": "dsl_attribute_animation",
+    "loop": true,
+    "sound": false
+  },
+  "home": {
+    "nodes": [
+      "cloud_a",
+      "cloud_b",
+      "leaf_a",
+      "leaf_b",
+      "leaf_c",
+      "spark_a",
+      "spark_b"
+    ],
+    "type": "dsl_attribute_animation",
+    "loop": true,
+    "sound": false
+  }
+}

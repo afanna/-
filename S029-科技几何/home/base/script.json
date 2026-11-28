@@ -1,0 +1,119 @@
+{
+  "nodeName": "Wallpaper",
+  "attributes": {
+    "screenWidth": "720",
+    "frameRate": "60"
+  },
+  "childNodes": [
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "bg",
+        "src": "home_wallpaper_0.jpg",
+        "x": "0",
+        "y": "0",
+        "w": "720",
+        "h": "1560",
+        "isBackground": "true",
+        "scaleType": "center_crop"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "homePulse",
+        "src": "home_pulse.gif",
+        "x": "78",
+        "y": "218",
+        "w": "204",
+        "h": "204"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "hexFrame",
+        "src": "hex_outline.png",
+        "x": "448",
+        "y": "898",
+        "w": "504",
+        "h": "504",
+        "pivotX": "252",
+        "pivotY": "252"
+      },
+      "childNodes": [
+        {
+          "nodeName": "RotationAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "0",
+                "time": "0"
+              }
+            },
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "360",
+                "time": "80000"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "driftDot",
+        "src": "dot_cyan.png",
+        "x": "348",
+        "y": "252",
+        "w": "24",
+        "h": "24"
+      },
+      "childNodes": [
+        {
+          "nodeName": "PositionAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "348",
+                "y": "252",
+                "time": "0"
+              }
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "348",
+                "y": "336",
+                "time": "4500"
+              }
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "348",
+                "y": "252",
+                "time": "9000"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

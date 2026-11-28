@@ -1,0 +1,268 @@
+{
+  "style": {
+    "id": "plush-cozy-v1",
+    "route": "layered",
+    "palette": {
+      "background": "#FBF3EA",
+      "primary": "#8C6A52",
+      "secondary": "#C9A98F",
+      "accent": "#F3C9C4",
+      "highlight": "#FFF7EE",
+      "info": "#A9856C",
+      "success": "#A8C4A2",
+      "surface": "#FBF3EA",
+      "porcelain": "#8C6A52",
+      "porcelain_dark": "#BFA48D"
+    },
+    "glyph": {
+      "kind": "fill",
+      "color": "#8C6A52",
+      "fill": 0.62,
+      "fill_tolerance": 0.3,
+      "palette_tolerance": 150
+    },
+    "background": {
+      "kind": "solid",
+      "color": "#FBF3EA"
+    },
+    "negative": [
+      "文字",
+      "汉字",
+      "字母",
+      "数字",
+      "标签",
+      "水印",
+      "边框",
+      "硬边锐角",
+      "金属",
+      "玻璃",
+      "写实照片"
+    ],
+    "prompt": "毛绒玩具质感的手机应用图标符号：{desc}。软乎乎的蓬松绒布造型，轮廓圆钝、没有锐角，边缘带细密短绒毛，羊毛毡与刺绣质感，厚度饱满有回弹感；主色浅可可棕与奶油白，可带一点奶粉或浅薄荷点缀，柔和漫射光、无硬阴影无高光斑点，主体居中、占画布约 62%、端正无透视，纯白色背景，无底板、无边框。"
+  },
+  "icons": [
+    {
+      "name": "settings",
+      "bundle": "com.huawei.hmos.settings",
+      "desc": "设置·齿轮",
+      "class": "B"
+    },
+    {
+      "name": "camera",
+      "bundle": "com.huawei.hmos.camera",
+      "desc": "相机·机身与镜头",
+      "class": "B"
+    },
+    {
+      "name": "photos",
+      "bundle": "com.huawei.hmos.photos",
+      "desc": "图库·风景相册",
+      "class": "B"
+    },
+    {
+      "name": "browser",
+      "bundle": "com.huawei.hmos.browser",
+      "desc": "浏览器·极光罗盘",
+      "class": "B"
+    },
+    {
+      "name": "clock",
+      "bundle": "com.huawei.hmos.clock",
+      "desc": "时钟·刻度和指针",
+      "class": "B"
+    },
+    {
+      "name": "calendar",
+      "bundle": "com.huawei.hmos.calendar",
+      "desc": "日历·日期点阵",
+      "class": "B"
+    },
+    {
+      "name": "notepad",
+      "bundle": "com.huawei.hmos.notepad",
+      "desc": "备忘录·便签和笔",
+      "class": "B"
+    },
+    {
+      "name": "files",
+      "bundle": "com.huawei.hmos.files",
+      "desc": "文件管理·文件夹",
+      "class": "B"
+    },
+    {
+      "name": "email",
+      "bundle": "com.huawei.hmos.email",
+      "desc": "电子邮件·信封",
+      "class": "B"
+    },
+    {
+      "name": "mms",
+      "bundle": "com.ohos.mms",
+      "desc": "信息·对话气泡",
+      "class": "B"
+    },
+    {
+      "name": "contacts",
+      "bundle": "com.ohos.contacts",
+      "desc": "电话·极光听筒",
+      "class": "B"
+    },
+    {
+      "name": "contact_entry",
+      "bundle": "com.ohos.contacts",
+      "desc": "联系人·人形轮廓",
+      "class": "B",
+      "entry": "com.ohos.contacts.EntryAbility"
+    },
+    {
+      "name": "calculator",
+      "bundle": "com.huawei.hmos.calculator",
+      "desc": "计算器·按键矩阵",
+      "class": "B"
+    },
+    {
+      "name": "soundrecorder",
+      "bundle": "com.huawei.hmos.soundrecorder",
+      "desc": "录音机·无文字麦克风",
+      "class": "B"
+    },
+    {
+      "name": "remotecontroller",
+      "bundle": "com.huawei.hmos.remotecontroller",
+      "desc": "智能遥控·无文字遥控器",
+      "class": "B"
+    },
+    {
+      "name": "litegames",
+      "bundle": "com.huawei.hmsapp.litegames",
+      "desc": "小游戏·无文字手柄",
+      "class": "B"
+    },
+    {
+      "name": "wallet",
+      "bundle": "com.huawei.hmos.wallet",
+      "desc": "钱包·卡包",
+      "class": "B"
+    },
+    {
+      "name": "vmall",
+      "bundle": "com.huawei.hmos.vmall",
+      "desc": "华为商城·购物袋",
+      "class": "B"
+    },
+    {
+      "name": "appgallery",
+      "bundle": "com.huawei.hmsapp.appgallery",
+      "desc": "应用市场·下载箭头",
+      "class": "B"
+    },
+    {
+      "name": "thememanager",
+      "bundle": "com.huawei.hmsapp.thememanager",
+      "desc": "主题·调色画刷",
+      "class": "B"
+    },
+    {
+      "name": "himovie",
+      "bundle": "com.huawei.hmsapp.himovie",
+      "desc": "华为视频·播放键",
+      "class": "B"
+    },
+    {
+      "name": "music",
+      "bundle": "com.huawei.hmsapp.music",
+      "desc": "音乐·双音符",
+      "class": "B"
+    },
+    {
+      "name": "books",
+      "bundle": "com.huawei.hmsapp.books",
+      "desc": "阅读·翻开的书",
+      "class": "B"
+    },
+    {
+      "name": "gamecenter",
+      "bundle": "com.huawei.hmsapp.gamecenter",
+      "desc": "游戏中心·手柄和播放键",
+      "class": "B"
+    },
+    {
+      "name": "health",
+      "bundle": "com.huawei.hmos.health",
+      "desc": "运动健康·心率线",
+      "class": "B"
+    },
+    {
+      "name": "meetime",
+      "bundle": "com.huawei.hmos.meetime",
+      "desc": "畅连·通话气泡",
+      "class": "B"
+    },
+    {
+      "name": "ailife",
+      "bundle": "com.huawei.hmos.ailife",
+      "desc": "智慧生活·房子和信号",
+      "class": "B"
+    },
+    {
+      "name": "myhuawei",
+      "bundle": "com.huawei.hmos.myhuawei",
+      "desc": "我的华为·星芒花标",
+      "class": "B"
+    },
+    {
+      "name": "clouddrive",
+      "bundle": "com.huawei.hmos.clouddrive",
+      "desc": "云空间·上传云朵",
+      "class": "B"
+    },
+    {
+      "name": "dataclone",
+      "bundle": "com.huawei.hmos.dataclone",
+      "desc": "手机克隆·双机箭头",
+      "class": "B"
+    },
+    {
+      "name": "tips",
+      "bundle": "com.huawei.hmos.tips",
+      "desc": "玩机技巧·灯泡",
+      "class": "B"
+    },
+    {
+      "name": "finddevice",
+      "bundle": "com.huawei.hmos.finddevice",
+      "desc": "查找设备·雷达定位",
+      "class": "B"
+    },
+    {
+      "name": "totemweather",
+      "bundle": "com.huawei.hmsapp.totemweather",
+      "desc": "天气·太阳和云",
+      "class": "B"
+    },
+    {
+      "name": "compass",
+      "bundle": "com.huawei.hmsapp.compass",
+      "desc": "指南针·罗盘指针",
+      "class": "B"
+    },
+    {
+      "name": "simtoolkits",
+      "bundle": "com.huawei.hmos.simtoolkits",
+      "desc": "SIM 卡工具包·芯片",
+      "class": "B"
+    },
+    {
+      "name": "hiskytone",
+      "bundle": "com.huawei.hmos.hiskytone",
+      "desc": "天际通·轨道地球",
+      "class": "B"
+    },
+    {
+      "name": "other_icons",
+      "bundle": "other_icons",
+      "desc": "第三方回退·极光星球",
+      "class": "B"
+    }
+  ]
+}

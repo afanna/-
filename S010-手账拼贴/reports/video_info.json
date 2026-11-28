@@ -1,0 +1,28 @@
+{
+  "lock": {
+    "size": [
+      720,
+      1560
+    ],
+    "fps": 24.0,
+    "duration": 8.0,
+    "decoded_frames": 192,
+    "codec": "h264",
+    "bytes": 602467,
+    "mean_pixel_delta_frame1_to2": 2.5801,
+    "gif_frames": 96
+  },
+  "home": {
+    "size": [
+      720,
+      1560
+    ],
+    "fps": 24.0,
+    "duration": 8.0,
+    "decoded_frames": 192,
+    "codec": "h264",
+    "bytes": 425747,
+    "mean_pixel_delta_frame1_to2": 2.5021,
+    "gif_frames": 96
+  }
+}

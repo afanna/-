@@ -1,0 +1,31 @@
+{
+  "script": "D:\\down\\主题生成物\\S002-中式水墨\\home\\base\\script.json",
+  "form": "Wallpaper",
+  "canvas": {
+    "width": 540,
+    "height": 1170
+  },
+  "elements": 0,
+  "element_types": {},
+  "animations": 0,
+  "infinite_animations": [],
+  "duration_ms": 2000,
+  "lockscreen_datetime": {
+    "required": false,
+    "date": false,
+    "time": false,
+    "ok": true
+  },
+  "issues": {
+    "unsupported_nodes": [],
+    "unresolved_expressions": [],
+    "missing_resources": [],
+    "clip_ignored": [],
+    "animation_warnings": [],
+    "lockscreen_datetime": []
+  },
+  "notes": [],
+  "coverage": 1.0,
+  "strict_ok": true,
+  "warnings": []
+}

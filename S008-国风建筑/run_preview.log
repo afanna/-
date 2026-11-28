@@ -1,0 +1,14 @@
+saved preview report -> D:\down\主题生成物\S008-国风建筑\preview\work\lock_report.json
+saved static preview -> D:\down\主题生成物\S008-国风建筑\preview\work\lock.png ((540, 1170))
+saved layout -> D:\down\主题生成物\S008-国风建筑\preview\work\lock_layout.png / D:\down\主题生成物\S008-国风建筑\preview\work\lock_layout.json
+saved animated GIF -> D:\down\主题生成物\S008-国风建筑\preview\work\lock.gif (120 frames, 75ms/frame)
+saved preview report -> D:\down\主题生成物\S008-国风建筑\preview\work\home_report.json
+saved static preview -> D:\down\主题生成物\S008-国风建筑\preview\work\home.png ((540, 1170))
+saved layout -> D:\down\主题生成物\S008-国风建筑\preview\work\home_layout.png / D:\down\主题生成物\S008-国风建筑\preview\work\home_layout.json
+no animations; skipped GIF/keyframes
+DSL_LINT lock: FAIL=0 WARN=0
+RUN C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\skill-deps\py-venv\Scripts\python.exe C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\xiaoyiwork\agent\workspace\skills\harmonyos-theme-lockscreen-win\scripts\make_preview.py --script D:\down\主题生成物\S008-国风建筑\lock\base\script.json --out-dir D:\down\主题生成物\S008-国风建筑\preview\work --all --name lock --fps 15 --max-frames 120 --gif-width 540 --width 540 --height 1170 --duration 9000
+DSL_LINT home: FAIL=0 WARN=0
+RUN C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\skill-deps\py-venv\Scripts\python.exe C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\xiaoyiwork\agent\workspace\skills\harmonyos-theme-lockscreen-win\scripts\make_preview.py --script D:\down\主题生成物\S008-国风建筑\home\base\script.json --out-dir D:\down\主题生成物\S008-国风建筑\preview\work --all --name home --fps 15 --max-frames 120 --gif-width 540 --width 540 --height 1170 --duration 9000
+PREVIEW_MANIFEST preview\work\preview_manifest.json
+PREVIEW_SUITE OK forms=2

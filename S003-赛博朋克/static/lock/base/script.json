@@ -1,0 +1,55 @@
+{
+  "nodeName": "Lockscreen",
+  "attributes": {
+    "screenWidth": "540",
+    "frameRate": "60",
+    "vibrate": "false"
+  },
+  "childNodes": [
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "src": "lock_wallpaper_0.jpg",
+        "isFullScreenNode": "true",
+        "isBackground": "true",
+        "scaleType": "center_crop"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "DateTime",
+      "attributes": {
+        "format": "HH:mm",
+        "size": "128",
+        "color": "#00E0FF",
+        "x": "270",
+        "y": "452",
+        "align": "center"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "DateTime",
+      "attributes": {
+        "format": "M月d日 EEEE",
+        "size": "28",
+        "color": "#DCE6F0",
+        "x": "270",
+        "y": "596",
+        "align": "center"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Rectangle",
+      "attributes": {
+        "x": "210",
+        "y": "662",
+        "w": "120",
+        "h": "2",
+        "fillColor": "#FF2E97"
+      },
+      "childNodes": []
+    }
+  ]
+}

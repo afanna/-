@@ -1,0 +1,10 @@
+{
+  "id": "childhood.courtyard.s022.local",
+  "origin": "online",
+  "title": "$t:common_description_title",
+  "description": "$t:common_description_description",
+  "specVersion": "7.0",
+  "version": 1,
+  "apiVersion": 5,
+  "interactive": ["lock", "home"]
+}

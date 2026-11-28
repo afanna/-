@@ -1,0 +1,11 @@
+{
+  "theme": "曜银 · Obsidian Silver",
+  "os": "HarmonyOS 7.0",
+  "device_scope": "直板机通用规格",
+  "output_dir": "D:/down/主题生成物/S009-暗黑美学",
+  "scope": ["lockscreen_static_and_dynamic", "home_static_and_dynamic", "icons", "hwt", "context_txt"],
+  "style": "纯黑、石墨黑、银灰、冷白；银钛光环；无彩色霓虹；高对比清晰图标",
+  "capability_basis": ["d_lockscreen.txt: Lockscreen/screenWidth", "d_wallpaper.txt: Wallpaper/screenWidth", "d_video.txt: Video适用于Lockscreen和Wallpaper且ROM全版本", "spec.txt: 2.10 icons与other_icons"],
+  "status": "awaiting_brief_confirmation",
+  "next": "确认后读取锁屏与图标阶段规范并制作资源"
+}

@@ -1,0 +1,80 @@
+{
+  "unit": "fraction",
+  "shapes": [
+    {
+      "type": "circle",
+      "cx": 0.5,
+      "cy": 0.4,
+      "r": 0.25,
+      "color": "$primary",
+      "width": 0.04,
+      "fill": false
+    },
+    {
+      "type": "arc",
+      "cx": 0.5,
+      "cy": 0.4,
+      "r": 0.16,
+      "start": 200,
+      "end": 340,
+      "color": "$secondary",
+      "width": 0.025
+    },
+    {
+      "type": "line",
+      "x1": 0.41,
+      "y1": 0.61,
+      "x2": 0.41,
+      "y2": 0.71,
+      "color": "$highlight",
+      "width": 0.045
+    },
+    {
+      "type": "line",
+      "x1": 0.59,
+      "y1": 0.61,
+      "x2": 0.59,
+      "y2": 0.71,
+      "color": "$highlight",
+      "width": 0.045
+    },
+    {
+      "type": "rrect",
+      "x": 0.39,
+      "y": 0.71,
+      "w": 0.22,
+      "h": 0.1,
+      "radius": 0.025,
+      "color": "$primary",
+      "width": 0.035,
+      "fill": false
+    },
+    {
+      "type": "line",
+      "x1": 0.5,
+      "y1": 0.08,
+      "x2": 0.5,
+      "y2": 0.15,
+      "color": "$accent",
+      "width": 0.035
+    },
+    {
+      "type": "line",
+      "x1": 0.18,
+      "y1": 0.22,
+      "x2": 0.24,
+      "y2": 0.28,
+      "color": "$accent",
+      "width": 0.03
+    },
+    {
+      "type": "line",
+      "x1": 0.82,
+      "y1": 0.22,
+      "x2": 0.76,
+      "y2": 0.28,
+      "color": "$accent",
+      "width": 0.03
+    }
+  ]
+}

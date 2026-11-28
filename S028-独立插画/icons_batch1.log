@@ -1,0 +1,15 @@
+REUSE camera: work
+GEN   browser  14.5s  browser_04.jpg
+GEN   clock  15.5s  clock_05.jpg
+GEN   photos  16.7s  photos_03.jpg
+GEN   calendar  16.4s  calendar_06.jpg
+GEN   files  15.0s  files_08.jpg
+GEN   notepad  17.1s  notepad_07.jpg
+GEN   email  13.7s  email_09.jpg
+GEN   mms  13.4s  mms_10.jpg
+GEN   contacts  14.4s  contacts_11.jpg
+GEN   calculator  14.9s  calculator_13.jpg
+GEN   contact_entry  16.2s  contact_entry_12.jpg
+CONTACT_SHEET icons_work\contact_sheet.jpg
+REPORT D:\down\主题生成物\S028-独立插画\icons_work\icon_report.json
+ICON_PIPELINE OK icons=12 generated=11 reused=1 failed=0 skipped=0 unchanged=0 color_mix=0 color_classes=0 ocr_hits=0

@@ -1,0 +1,158 @@
+{
+  "nodeName": "Lockscreen",
+  "attributes": {
+    "screenWidth": "720",
+    "frameRate": "60",
+    "vibrate": "false"
+  },
+  "childNodes": [
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "bg",
+        "src": "lock_wallpaper_0.jpg",
+        "x": "0",
+        "y": "0",
+        "w": "720",
+        "h": "1560",
+        "isBackground": "true",
+        "scaleType": "center_crop"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "orbitRing",
+        "src": "orbit_ring.gif",
+        "x": "188",
+        "y": "140",
+        "w": "560",
+        "h": "560",
+        "pivotX": "280",
+        "pivotY": "280"
+      },
+      "childNodes": [
+        {
+          "nodeName": "RotationAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "0",
+                "time": "0"
+              }
+            },
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "360",
+                "time": "60000"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "coreGlow",
+        "src": "core_glow.gif",
+        "x": "348",
+        "y": "300",
+        "w": "240",
+        "h": "240"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "DateTime",
+      "attributes": {
+        "name": "clockText",
+        "format": "HH:mm",
+        "size": "168",
+        "color": "#E8FFFB",
+        "x": "56",
+        "y": "752",
+        "align": "left",
+        "alignV": "top"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "DateTime",
+      "attributes": {
+        "name": "dateText",
+        "format": "M月d日 EEEE",
+        "size": "28",
+        "color": "#3CF0D4",
+        "x": "58",
+        "y": "1004",
+        "align": "left",
+        "alignV": "top"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Text",
+      "attributes": {
+        "name": "metaText",
+        "text": "SECTOR 07 / ONLINE",
+        "size": "18",
+        "color": "#6E7CFF",
+        "x": "58",
+        "y": "1052",
+        "align": "left",
+        "alignV": "top",
+        "textalign": "left"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Text",
+      "attributes": {
+        "name": "hintText",
+        "text": "上滑或轻点解锁",
+        "size": "17",
+        "color": "#7FB8B2",
+        "x": "360",
+        "y": "1448",
+        "align": "center",
+        "alignV": "top",
+        "textalign": "center"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Button",
+      "attributes": {
+        "name": "unlockZone",
+        "x": "0",
+        "y": "1280",
+        "w": "720",
+        "h": "280"
+      },
+      "childNodes": [
+        {
+          "nodeName": "Trigger",
+          "attributes": {
+            "action": "click"
+          },
+          "childNodes": [
+            {
+              "nodeName": "ExternCommand",
+              "attributes": {
+                "command": "unlock"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

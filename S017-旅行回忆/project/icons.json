@@ -1,0 +1,64 @@
+{
+  "style": {
+    "id": "xj-travel-memory-v1",
+    "route": "layered",
+    "palette": {
+      "background": "#E8F1F8",
+      "primary": "#1E6FB8",
+      "secondary": "#3FAE7A",
+      "accent": "#F5B041"
+    },
+    "glyph": {
+      "kind": "solid",
+      "color": "#1E6FB8",
+      "fill": 0.6,
+      "line_ratio": 0.06,
+      "line_max_cover": 0.55,
+      "palette_tolerance": 80,
+      "fill_tolerance": 0.18
+    },
+    "background": {
+      "kind": "solid",
+      "color": "#E8F1F8"
+    },
+    "negative": ["文字", "汉字", "字母", "数字", "标签", "水印", "阴影", "边框"],
+    "prompt": "雪山草原自由主题风格，实心彩色图标，圆润轮廓，统一光照，配色雪山白/天空蓝/草原绿/阳光金，简洁识别清晰"
+  },
+  "icons": [
+    { "name": "settings", "bundle": "com.huawei.hmos.settings", "desc": "齿轮", "class": "B" },
+    { "name": "camera", "bundle": "com.huawei.hmos.camera", "desc": "相机镜头，圆形镜片与快门轮廓", "class": "B" },
+    { "name": "phone", "bundle": "com.ohos.contacts", "desc": "电话听筒剪影", "class": "B" },
+    { "name": "contact_entry", "bundle": "com.ohos.contacts", "entry": "com.ohos.contacts.EntryAbility", "desc": "人形头像剪影", "class": "B" },
+    { "name": "messages", "bundle": "com.huawei.hmos.mms", "desc": "信封气泡", "class": "B" },
+    { "name": "browser", "bundle": "com.huawei.hmos.browser", "desc": "地球球体与罗盘", "class": "B" },
+    { "name": "email", "bundle": "com.huawei.hmos.email", "desc": "信封", "class": "B" },
+    { "name": "calendar", "bundle": "com.huawei.hmos.calendar", "desc": "日历翻页", "class": "B" },
+    { "name": "clock", "bundle": "com.huawei.hmos.deskclock", "desc": "挂钟表盘指针", "class": "B" },
+    { "name": "weather", "bundle": "com.huawei.hmos.weather", "desc": "太阳与云朵", "class": "B" },
+    { "name": "gallery", "bundle": "com.huawei.hmos.photos", "desc": "相册花朵", "class": "B" },
+    { "name": "music", "bundle": "com.huawei.hmos.music", "desc": "音符", "class": "B" },
+    { "name": "video", "bundle": "com.huawei.hmos.videoplayer", "desc": "播放三角幕布", "class": "B" },
+    { "name": "soundrecorder", "bundle": "com.huawei.hmos.soundrecorder", "desc": "立式麦克风，胶囊形拾音头加支架底座", "class": "B" },
+    { "name": "files", "bundle": "com.huawei.hmos.filemanager", "desc": "文件夹", "class": "B" },
+    { "name": "calculator", "bundle": "com.huawei.hmos.calculator", "desc": "计算器按键盘", "class": "B" },
+    { "name": "notes", "bundle": "com.huawei.hmos.notepad", "desc": "便签本", "class": "B" },
+    { "name": "map", "bundle": "com.huawei.hmos.maps.app", "desc": "地图定位针", "class": "B" },
+    { "name": "store", "bundle": "com.huawei.hmos.appgallery", "desc": "购物袋", "class": "B" },
+    { "name": "wallet", "bundle": "com.huawei.hmos.wallet", "desc": "钱包卡片", "class": "B" },
+    { "name": "health", "bundle": "com.huawei.hmos.health", "desc": "心形心率", "class": "B" },
+    { "name": "compass", "bundle": "com.huawei.hmos.compass", "desc": "指南针圆盘指针", "class": "B" },
+    { "name": "torch", "bundle": "com.huawei.hmos.torch", "desc": "手电筒光束", "class": "B" },
+    { "name": "downloads", "bundle": "com.huawei.hmos.downloadmanager", "desc": "下载箭头向下", "class": "B" },
+    { "name": "bluetooth", "bundle": "com.huawei.hmos.bluetooth", "desc": "蓝牙信号波纹", "class": "B" },
+    { "name": "wifi", "bundle": "com.huawei.hmos.wifipro", "desc": "WiFi扇形信号", "class": "B" },
+    { "name": "remote", "bundle": "com.huawei.hmos.remotecontroller", "desc": "遥控器按键", "class": "B" },
+    { "name": "voice", "bundle": "com.huawei.hmos.voiceassistant", "desc": "麦克风语音波", "class": "B" },
+    { "name": "translate", "bundle": "com.huawei.hmos.translate", "desc": "翻译对话气泡", "class": "B" },
+    { "name": "scan", "bundle": "com.huawei.hmos.scanner", "desc": "扫描框线", "class": "B" },
+    { "name": "theme", "bundle": "com.huawei.hmos.themestore", "desc": "主题调色板", "class": "B" },
+    { "name": "clouddrive", "bundle": "com.huawei.hmos.clouddrive", "desc": "云朵与上箭头", "class": "B" },
+    { "name": "share", "bundle": "com.huawei.hmos.sharesheet", "desc": "分享节点连接", "class": "B" },
+    { "name": "assistant", "bundle": "com.huawei.hmos.intelligentassistant", "desc": "智能助手星形", "class": "B" },
+    { "name": "settings_backup", "bundle": "com.huawei.hmos.backup", "desc": "备份云朵", "class": "B" }
+  ]
+}

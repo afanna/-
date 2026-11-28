@@ -1,0 +1,49 @@
+{
+  "src": "D:\\down\\主题生成物\\S002-中式水墨",
+  "out_dir": "D:\\down\\主题生成物\\S002-中式水墨\\work\\pv",
+  "width": 1440,
+  "height": 3120,
+  "fast": true,
+  "review": true,
+  "review_width": 540,
+  "forms": [
+    {
+      "form": "lock",
+      "script": "D:\\down\\主题生成物\\S002-中式水墨\\lock\\base\\script.json",
+      "returncode": 0,
+      "lint": {
+        "script": "D:\\down\\主题生成物\\S002-中式水墨\\lock\\base\\script.json",
+        "fail": 0,
+        "warn": 0,
+        "findings": []
+      },
+      "files": {
+        "static": "D:\\down\\主题生成物\\S002-中式水墨\\work\\pv\\lock.png",
+        "layout_png": "D:\\down\\主题生成物\\S002-中式水墨\\work\\pv\\lock_layout.png",
+        "layout_json": "D:\\down\\主题生成物\\S002-中式水墨\\work\\pv\\lock_layout.json",
+        "report": "D:\\down\\主题生成物\\S002-中式水墨\\work\\pv\\lock_report.json",
+        "review": "D:\\down\\主题生成物\\S002-中式水墨\\work\\pv\\lock_review.jpg",
+        "review_sheet": "D:\\down\\主题生成物\\S002-中式水墨\\work\\pv\\lock_review_sheet.jpg"
+      }
+    },
+    {
+      "form": "home",
+      "script": "D:\\down\\主题生成物\\S002-中式水墨\\home\\base\\script.json",
+      "returncode": 0,
+      "lint": {
+        "script": "D:\\down\\主题生成物\\S002-中式水墨\\home\\base\\script.json",
+        "fail": 0,
+        "warn": 0,
+        "findings": []
+      },
+      "files": {
+        "static": "D:\\down\\主题生成物\\S002-中式水墨\\work\\pv\\home.png",
+        "layout_png": "D:\\down\\主题生成物\\S002-中式水墨\\work\\pv\\home_layout.png",
+        "layout_json": "D:\\down\\主题生成物\\S002-中式水墨\\work\\pv\\home_layout.json",
+        "report": "D:\\down\\主题生成物\\S002-中式水墨\\work\\pv\\home_report.json",
+        "review": "D:\\down\\主题生成物\\S002-中式水墨\\work\\pv\\home_review.jpg",
+        "review_sheet": "D:\\down\\主题生成物\\S002-中式水墨\\work\\pv\\home_review_sheet.jpg"
+      }
+    }
+  ]
+}

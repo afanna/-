@@ -1,0 +1,66 @@
+{
+  "width": 1080,
+  "height": 2340,
+  "elements": [
+    {
+      "name": "Image_1",
+      "type": "image",
+      "box": [
+        0,
+        0,
+        1080,
+        2340
+      ]
+    },
+    {
+      "name": "Image_2",
+      "type": "image",
+      "box": [
+        393,
+        1066,
+        671,
+        1344
+      ]
+    },
+    {
+      "name": "Image_3",
+      "type": "image",
+      "box": [
+        0,
+        0,
+        1080,
+        2340
+      ]
+    },
+    {
+      "name": "DateTime_4",
+      "type": "datetime",
+      "box": [
+        96,
+        318,
+        572,
+        461
+      ]
+    },
+    {
+      "name": "DateTime_5",
+      "type": "datetime",
+      "box": [
+        106,
+        532,
+        458,
+        576
+      ]
+    },
+    {
+      "name": "Text_6",
+      "type": "text",
+      "box": [
+        108,
+        616,
+        369,
+        644
+      ]
+    }
+  ]
+}

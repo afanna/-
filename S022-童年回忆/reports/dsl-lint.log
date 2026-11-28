@@ -1,0 +1,7 @@
+WARN R10 root.childNodes[1].childNodes[0]: [] repeat=0 是无限循环；若这是持续氛围动画，请在 animation_intents.json 声明 loop
+WARN R10 root.childNodes[2].childNodes[0]: [] repeat=0 是无限循环；若这是持续氛围动画，请在 animation_intents.json 声明 loop
+DSL_LINT D:\down\主题生成物\S022-童年回忆\theme\lock\base\script.json: FAIL=0 WARN=2
+WARN R10 root.childNodes[1].childNodes[0]: [] repeat=0 是无限循环；若这是持续氛围动画，请在 animation_intents.json 声明 loop
+WARN R10 root.childNodes[2].childNodes[0]: [] repeat=0 是无限循环；若这是持续氛围动画，请在 animation_intents.json 声明 loop
+DSL_LINT D:\down\主题生成物\S022-童年回忆\theme\home\base\script.json: FAIL=0 WARN=2
+RESULT: FAIL=0 WARN=4；DSL 自动检查通过

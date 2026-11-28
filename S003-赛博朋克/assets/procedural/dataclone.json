@@ -1,0 +1,101 @@
+{
+  "unit": "fraction",
+  "shapes": [
+    {
+      "type": "rrect",
+      "x": 0.12,
+      "y": 0.18,
+      "w": 0.3,
+      "h": 0.64,
+      "radius": 0.07,
+      "color": "$primary",
+      "width": 0.04,
+      "fill": false
+    },
+    {
+      "type": "line",
+      "x1": 0.24,
+      "y1": 0.7300000000000001,
+      "x2": 0.3,
+      "y2": 0.7300000000000001,
+      "color": "$primary",
+      "width": 0.025
+    },
+    {
+      "type": "rrect",
+      "x": 0.58,
+      "y": 0.18,
+      "w": 0.3,
+      "h": 0.64,
+      "radius": 0.07,
+      "color": "$secondary",
+      "width": 0.04,
+      "fill": false
+    },
+    {
+      "type": "line",
+      "x1": 0.7,
+      "y1": 0.7300000000000001,
+      "x2": 0.7599999999999999,
+      "y2": 0.7300000000000001,
+      "color": "$secondary",
+      "width": 0.025
+    },
+    {
+      "type": "line",
+      "x1": 0.4,
+      "y1": 0.43,
+      "x2": 0.61,
+      "y2": 0.43,
+      "color": "$highlight",
+      "width": 0.04
+    },
+    {
+      "type": "polyline",
+      "points": [
+        [
+          0.53,
+          0.35
+        ],
+        [
+          0.62,
+          0.43
+        ],
+        [
+          0.53,
+          0.51
+        ]
+      ],
+      "color": "$highlight",
+      "width": 0.035
+    },
+    {
+      "type": "line",
+      "x1": 0.6,
+      "y1": 0.62,
+      "x2": 0.39,
+      "y2": 0.62,
+      "color": "$accent",
+      "width": 0.035
+    },
+    {
+      "type": "polyline",
+      "points": [
+        [
+          0.47,
+          0.54
+        ],
+        [
+          0.38,
+          0.62
+        ],
+        [
+          0.47,
+          0.7
+        ]
+      ],
+      "color": "$accent",
+      "width": 0.035
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "script": "D:\\down\\主题生成物\\S010-手账拼贴\\theme_source\\lock\\base\\script.json",
+  "form": "Lockscreen",
+  "canvas": {
+    "width": 1080,
+    "height": 2340
+  },
+  "elements": 13,
+  "element_types": {
+    "image": 1,
+    "video": 1,
+    "rect": 1,
+    "datetime": 2,
+    "line": 2,
+    "text": 2,
+    "arc": 1,
+    "unlocker": 1,
+    "startpoint": 1,
+    "endpoint": 1
+  },
+  "animations": 1,
+  "infinite_animations": [],
+  "duration_ms": 8000,
+  "lockscreen_datetime": {
+    "required": true,
+    "date": true,
+    "time": true,
+    "ok": true
+  },
+  "issues": {
+    "unsupported_nodes": [
+      {
+        "name": "Arc_10",
+        "type": "arc"
+      },
+      {
+        "name": "swipeUnlock",
+        "type": "unlocker"
+      },
+      {
+        "name": "StartPoint_12",
+        "type": "startpoint"
+      },
+      {
+        "name": "EndPoint_13",
+        "type": "endpoint"
+      },
+      {
+        "warning": "未完整支持节点 Arc[name=Arc_10]，预览中跳过"
+      },
+      {
+        "warning": "未完整支持节点 Unlocker[name=swipeUnlock]，预览中跳过"
+      },
+      {
+        "warning": "未完整支持节点 StartPoint[name=StartPoint_12]，预览中跳过"
+      },
+      {
+        "warning": "未完整支持节点 EndPoint[name=EndPoint_13]，预览中跳过"
+      }
+    ],
+    "unresolved_expressions": [],
+    "missing_resources": [],
+    "clip_ignored": [],
+    "animation_warnings": [],
+    "lockscreen_datetime": []
+  },
+  "notes": [],
+  "coverage": 0.385,
+  "strict_ok": false,
+  "warnings": [
+    "未完整支持节点 Arc[name=Arc_10]，预览中跳过",
+    "未完整支持节点 Unlocker[name=swipeUnlock]，预览中跳过",
+    "未完整支持节点 StartPoint[name=StartPoint_12]，预览中跳过",
+    "未完整支持节点 EndPoint[name=EndPoint_13]，预览中跳过"
+  ]
+}

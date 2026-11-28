@@ -1,0 +1,7 @@
+BUILD_PACKAGE plan: description.json, i18n, lock, home, icons, preview/base
+BUILD_PACKAGE build_dir=D:\down\主题生成物\S008-国风建筑\build\S008-国风建筑
+BUILD_PACKAGE out=D:\down\主题生成物\S008-国风建筑\build\S008-国风建筑.hwt
+GATE C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\skill-deps\py-venv\Scripts\python.exe C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\xiaoyiwork\agent\workspace\skills\harmonyos-theme-lockscreen-win\scripts\quality_gate.py --src D:\down\主题生成物\S008-国风建筑\build\S008-国风建筑 --stage prepack --json D:\down\主题生成物\S008-国风建筑\build\S008-国风建筑_gate.json --width 1440 --height 3120 --intents animation_intents.json
+  RESULT: FAIL=0 WARN=0；自动检查通过
+BUILD_REPORT D:\down\主题生成物\S008-国风建筑\build\S008-国风建筑_build_report.json
+BUILD_PACKAGE OK (pack 已跳过；build_dir=D:\down\主题生成物\S008-国风建筑\build\S008-国风建筑)

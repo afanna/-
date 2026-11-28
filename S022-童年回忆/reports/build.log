@@ -1,0 +1,18 @@
+BUILD_PACKAGE plan: description.json, i18n, lock, home, icons, preview/base
+BUILD_PACKAGE build_dir=D:\down\主题生成物\S022-童年回忆\theme\build\蝉鸣夏日
+BUILD_PACKAGE out=D:\down\主题生成物\S022-童年回忆\蝉鸣夏日.hwt
+AIGC_PROGRESS 50/88
+AIGC ok=88 failed=0 total=88
+GATE C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\skill-deps\py-venv\Scripts\python.exe C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\xiaoyiwork\agent\workspace\skills\harmonyos-theme-lockscreen-win\scripts\quality_gate.py --src D:\down\主题生成物\S022-童年回忆\theme\build\蝉鸣夏日 --stage prepack --json D:\down\主题生成物\S022-童年回忆\theme\build\蝉鸣夏日_gate.json --expected-icons 36 --width 1080 --height 2340 --intents D:\down\主题生成物\S022-童年回忆\theme\animation_intents.json
+  RESULT: FAIL=0 WARN=0；自动检查通过
+PACK C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\skill-deps\py-venv\Scripts\python.exe C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\xiaoyiwork\agent\workspace\skills\harmonyos-theme-lockscreen-win\scripts\pack_hwt.py --src D:\down\主题生成物\S022-童年回忆\theme\build\蝉鸣夏日 --out D:\down\主题生成物\S022-童年回忆\蝉鸣夏日.hwt
+    lock/base/resources/courtyard_no_blades.jpg   1203276
+    lock/base/resources/fan_blades.png            110430
+    lock/base/resources/lock_wallpaper_0.jpg      1277904
+    lock/base/resources/sun_motes.png             23360
+    lock/base/resources/unlock_wallpaper_0.jpg    1277904
+    preview/base/cover.jpg                        344158
+    preview/base/cover_icons.jpg                  8783
+    preview/base/detail/detail_0.jpg              353172
+BUILD_REPORT D:\down\主题生成物\S022-童年回忆\theme\build\蝉鸣夏日_build_report.json
+BUILD_PACKAGE OK out=D:\down\主题生成物\S022-童年回忆\蝉鸣夏日.hwt size=7738457 copied=96 aigc_ok=88 aigc_failed=0 duration=16.36s

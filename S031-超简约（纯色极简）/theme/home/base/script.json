@@ -1,0 +1,66 @@
+{
+  "nodeName": "Wallpaper",
+  "attributes": {
+    "screenWidth": "540",
+    "frameRate": "30"
+  },
+  "childNodes": [
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "src": "home_wallpaper_0.jpg",
+        "isFullScreenNode": "true",
+        "isBackground": "true",
+        "scaleType": "center_crop"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "home_glow",
+        "src": "glow_home.png",
+        "w": "540",
+        "h": "1170",
+        "x": "0",
+        "y": "0",
+        "scaleType": "fill"
+      },
+      "childNodes": [
+        {
+          "nodeName": "AlphaAnimation",
+          "attributes": {
+            "repeat": "0",
+            "delay": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "140",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "225",
+                "time": "5000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "140",
+                "time": "10000"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

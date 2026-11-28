@@ -1,0 +1,469 @@
+{
+  "style": {
+    "id": "diary-paper-v1",
+    "route": "layered",
+    "palette": {
+      "background": "#FBF3E9",
+      "primary": "#5E443C",
+      "secondary": "#8A6A60",
+      "accent": "#E8A9C0"
+    },
+    "glyph": {
+      "kind": "line",
+      "color": "#5E443C",
+      "fill": 0.62,
+      "line_ratio": 0.052,
+      "line_max_cover": 0.62
+    },
+    "background": {
+      "kind": "solid",
+      "color": "#FBF3E9"
+    },
+    "negative": [
+      "文字",
+      "汉字",
+      "字母",
+      "数字",
+      "标签",
+      "水印",
+      "深色底板",
+      "霓虹"
+    ],
+    "prompt": "手绘墨线符号，深棕色粗笔触，奶油纸片圆角底板"
+  },
+  "icons": [
+    {
+      "name": "settings",
+      "label": "设置",
+      "bundle": "com.huawei.hmos.settings",
+      "desc": "设置的手绘墨线符号",
+      "class": "A",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\settings.png"
+    },
+    {
+      "name": "camera",
+      "label": "相机",
+      "bundle": "com.huawei.hmos.camera",
+      "desc": "相机的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\camera.png"
+    },
+    {
+      "name": "photos",
+      "label": "图库",
+      "bundle": "com.huawei.hmos.photos",
+      "desc": "图库的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\photos.png"
+    },
+    {
+      "name": "browser",
+      "label": "浏览器",
+      "bundle": "com.huawei.hmos.browser",
+      "desc": "浏览器的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\browser.png"
+    },
+    {
+      "name": "clock",
+      "label": "时钟",
+      "bundle": "com.huawei.hmos.clock",
+      "desc": "时钟的手绘墨线符号",
+      "class": "A",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\clock.png"
+    },
+    {
+      "name": "calendar",
+      "label": "日历",
+      "bundle": "com.huawei.hmos.calendar",
+      "desc": "日历的手绘墨线符号",
+      "class": "A",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\calendar.png"
+    },
+    {
+      "name": "notepad",
+      "label": "备忘录",
+      "bundle": "com.huawei.hmos.notepad",
+      "desc": "备忘录的手绘墨线符号",
+      "class": "A",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\notepad.png"
+    },
+    {
+      "name": "files",
+      "label": "文件管理",
+      "bundle": "com.huawei.hmos.files",
+      "desc": "文件管理的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\files.png"
+    },
+    {
+      "name": "email",
+      "label": "电子邮件",
+      "bundle": "com.huawei.hmos.email",
+      "desc": "电子邮件的手绘墨线符号",
+      "class": "A",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\email.png"
+    },
+    {
+      "name": "mms",
+      "label": "信息",
+      "bundle": "com.ohos.mms",
+      "desc": "信息的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\mms.png"
+    },
+    {
+      "name": "phone",
+      "label": "电话",
+      "bundle": "com.ohos.contacts",
+      "desc": "电话的手绘墨线符号",
+      "class": "A",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\phone.png"
+    },
+    {
+      "name": "contact_entry",
+      "label": "联系人",
+      "bundle": "com.ohos.contacts",
+      "desc": "联系人的手绘墨线符号",
+      "class": "A",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\contact_entry.png",
+      "entry": "com.ohos.contacts.EntryAbility"
+    },
+    {
+      "name": "calculator",
+      "label": "计算器",
+      "bundle": "com.huawei.hmos.calculator",
+      "desc": "计算器的手绘墨线符号",
+      "class": "A",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\calculator.png"
+    },
+    {
+      "name": "soundrecorder",
+      "label": "录音机",
+      "bundle": "com.huawei.hmos.soundrecorder",
+      "desc": "录音机的手绘墨线符号",
+      "class": "C",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\soundrecorder.png"
+    },
+    {
+      "name": "remotecontroller",
+      "label": "智能遥控",
+      "bundle": "com.huawei.hmos.remotecontroller",
+      "desc": "智能遥控的手绘墨线符号",
+      "class": "C",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\remotecontroller.png"
+    },
+    {
+      "name": "litegames",
+      "label": "小游戏",
+      "bundle": "com.huawei.hmsapp.litegames",
+      "desc": "小游戏的手绘墨线符号",
+      "class": "C",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\litegames.png"
+    },
+    {
+      "name": "wallet",
+      "label": "钱包",
+      "bundle": "com.huawei.hmos.wallet",
+      "desc": "钱包的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\wallet.png"
+    },
+    {
+      "name": "vmall",
+      "label": "华为商城",
+      "bundle": "com.huawei.hmos.vmall",
+      "desc": "华为商城的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\vmall.png"
+    },
+    {
+      "name": "appgallery",
+      "label": "应用市场",
+      "bundle": "com.huawei.hmsapp.appgallery",
+      "desc": "应用市场的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\appgallery.png"
+    },
+    {
+      "name": "thememanager",
+      "label": "主题",
+      "bundle": "com.huawei.hmsapp.thememanager",
+      "desc": "主题的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\thememanager.png"
+    },
+    {
+      "name": "himovie",
+      "label": "华为视频",
+      "bundle": "com.huawei.hmsapp.himovie",
+      "desc": "华为视频的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\himovie.png"
+    },
+    {
+      "name": "music",
+      "label": "音乐",
+      "bundle": "com.huawei.hmsapp.music",
+      "desc": "音乐的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\music.png"
+    },
+    {
+      "name": "books",
+      "label": "阅读",
+      "bundle": "com.huawei.hmsapp.books",
+      "desc": "阅读的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\books.png"
+    },
+    {
+      "name": "gamecenter",
+      "label": "游戏中心",
+      "bundle": "com.huawei.hmsapp.gamecenter",
+      "desc": "游戏中心的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\gamecenter.png"
+    },
+    {
+      "name": "health",
+      "label": "运动健康",
+      "bundle": "com.huawei.hmos.health",
+      "desc": "运动健康的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\health.png"
+    },
+    {
+      "name": "meetime",
+      "label": "畅连",
+      "bundle": "com.huawei.hmos.meetime",
+      "desc": "畅连的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\meetime.png"
+    },
+    {
+      "name": "ailife",
+      "label": "智慧生活",
+      "bundle": "com.huawei.hmos.ailife",
+      "desc": "智慧生活的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\ailife.png"
+    },
+    {
+      "name": "myhuawei",
+      "label": "我的华为",
+      "bundle": "com.huawei.hmos.myhuawei",
+      "desc": "我的华为的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\myhuawei.png"
+    },
+    {
+      "name": "clouddrive",
+      "label": "云空间",
+      "bundle": "com.huawei.hmos.clouddrive",
+      "desc": "云空间的手绘墨线符号",
+      "class": "A",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\clouddrive.png"
+    },
+    {
+      "name": "dataclone",
+      "label": "手机克隆",
+      "bundle": "com.huawei.hmos.dataclone",
+      "desc": "手机克隆的手绘墨线符号",
+      "class": "A",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\dataclone.png"
+    },
+    {
+      "name": "tips",
+      "label": "玩机技巧",
+      "bundle": "com.huawei.hmos.tips",
+      "desc": "玩机技巧的手绘墨线符号",
+      "class": "A",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\tips.png"
+    },
+    {
+      "name": "finddevice",
+      "label": "查找设备",
+      "bundle": "com.huawei.hmos.finddevice",
+      "desc": "查找设备的手绘墨线符号",
+      "class": "A",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\finddevice.png"
+    },
+    {
+      "name": "totemweather",
+      "label": "天气",
+      "bundle": "com.huawei.hmsapp.totemweather",
+      "desc": "天气的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\totemweather.png"
+    },
+    {
+      "name": "compass",
+      "label": "指南针",
+      "bundle": "com.huawei.hmsapp.compass",
+      "desc": "指南针的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\compass.png"
+    },
+    {
+      "name": "simtoolkits",
+      "label": "SIM卡工具包",
+      "bundle": "com.huawei.hmos.simtoolkits",
+      "desc": "SIM卡工具包的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\simtoolkits.png"
+    },
+    {
+      "name": "hiskytone",
+      "label": "天际通",
+      "bundle": "com.huawei.hmos.hiskytone",
+      "desc": "天际通的手绘墨线符号",
+      "class": "A",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\hiskytone.png"
+    },
+    {
+      "name": "wechat",
+      "label": "微信",
+      "bundle": "com.tencent.mm",
+      "desc": "微信的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\wechat.png"
+    },
+    {
+      "name": "qq",
+      "label": "QQ",
+      "bundle": "com.tencent.mobileqq",
+      "desc": "QQ的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\qq.png"
+    },
+    {
+      "name": "alipay",
+      "label": "支付宝",
+      "bundle": "com.eg.android.AlipayGphone",
+      "desc": "支付宝的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\alipay.png"
+    },
+    {
+      "name": "taobao",
+      "label": "淘宝",
+      "bundle": "com.taobao.taobao",
+      "desc": "淘宝的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\taobao.png"
+    },
+    {
+      "name": "jd",
+      "label": "京东",
+      "bundle": "com.jingdong.app.mall",
+      "desc": "京东的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\jd.png"
+    },
+    {
+      "name": "douyin",
+      "label": "抖音",
+      "bundle": "com.ss.android.ugc.aweme",
+      "desc": "抖音的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\douyin.png"
+    },
+    {
+      "name": "bilibili",
+      "label": "哔哩哔哩",
+      "bundle": "tv.danmaku.bili",
+      "desc": "哔哩哔哩的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\bilibili.png"
+    },
+    {
+      "name": "xhs",
+      "label": "小红书",
+      "bundle": "com.xingin.xhs",
+      "desc": "小红书的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\xhs.png"
+    },
+    {
+      "name": "weibo",
+      "label": "微博",
+      "bundle": "com.sina.weibo",
+      "desc": "微博的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\weibo.png"
+    },
+    {
+      "name": "netease",
+      "label": "网易云音乐",
+      "bundle": "com.netease.cloudmusic",
+      "desc": "网易云音乐的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\netease.png"
+    },
+    {
+      "name": "qqmusic",
+      "label": "QQ音乐",
+      "bundle": "com.tencent.qqmusic",
+      "desc": "QQ音乐的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\qqmusic.png"
+    },
+    {
+      "name": "baidumap",
+      "label": "百度地图",
+      "bundle": "com.baidu.BaiduMap",
+      "desc": "百度地图的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\baidumap.png"
+    },
+    {
+      "name": "amap",
+      "label": "高德地图",
+      "bundle": "com.autonavi.minimap",
+      "desc": "高德地图的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\amap.png"
+    },
+    {
+      "name": "meituan",
+      "label": "美团",
+      "bundle": "com.sankuai.meituan",
+      "desc": "美团的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\meituan.png"
+    },
+    {
+      "name": "didi",
+      "label": "滴滴出行",
+      "bundle": "com.sdu.didi.psnger",
+      "desc": "滴滴出行的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\didi.png"
+    },
+    {
+      "name": "zhihu",
+      "label": "知乎",
+      "bundle": "com.zhihu.android",
+      "desc": "知乎的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\zhihu.png"
+    },
+    {
+      "name": "dingtalk",
+      "label": "钉钉",
+      "bundle": "com.alibaba.android.rimet",
+      "desc": "钉钉的手绘墨线符号",
+      "class": "B",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\dingtalk.png"
+    },
+    {
+      "name": "wps",
+      "label": "WPS Office",
+      "bundle": "cn.wps.moffice_eng",
+      "desc": "WPS Office的手绘墨线符号",
+      "class": "A",
+      "source": "D:\\down\\主题生成物\\S010-手账拼贴\\icons_work\\glyphs\\wps.png"
+    }
+  ]
+}

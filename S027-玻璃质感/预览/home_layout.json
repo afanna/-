@@ -1,0 +1,26 @@
+{
+  "width": 1080,
+  "height": 2340,
+  "elements": [
+    {
+      "name": "Image_1",
+      "type": "image",
+      "box": [
+        0,
+        0,
+        1440,
+        3120
+      ]
+    },
+    {
+      "name": "glass_ambient",
+      "type": "image",
+      "box": [
+        0,
+        0,
+        1080,
+        2340
+      ]
+    }
+  ]
+}

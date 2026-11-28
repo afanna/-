@@ -1,0 +1,17 @@
+{
+  "status": "size_mismatch",
+  "image": "D:\\down\\主题生成物\\S017-旅行回忆\\assets\\gen\\20261127_195850_524_au_generated.jpg",
+  "raw_image": null,
+  "asset_kind": "wallpaper",
+  "draft": false,
+  "width": 1584,
+  "height": 2816,
+  "min_width": 1400,
+  "min_height": 3000,
+  "short_edge_tolerance": 0.0,
+  "shortfall_ratio": 0.0613,
+  "allow_pad": false,
+  "watermark": null,
+  "sha256": "3289546faa34d49b2cfb6c17ef1b785a26f12827b8d2ee7d837e4f959dc3644c",
+  "generated_at": "2026-11-27T19:58:50"
+}

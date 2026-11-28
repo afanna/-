@@ -1,0 +1,9 @@
+{
+  "src": ".",
+  "forms": [
+    "icons"
+  ],
+  "fail": 0,
+  "warn": 0,
+  "findings": []
+}

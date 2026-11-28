@@ -1,0 +1,48 @@
+{
+  "script": "D:\\down\\主题生成物\\S008-国风建筑\\lock\\base\\script.json",
+  "form": "Lockscreen",
+  "canvas": {
+    "width": 540,
+    "height": 1170
+  },
+  "elements": 6,
+  "element_types": {
+    "image": 3,
+    "datetime": 2,
+    "rect": 1
+  },
+  "animations": 3,
+  "infinite_animations": [
+    {
+      "target": "eaveGlow",
+      "type": "position"
+    },
+    {
+      "target": "haloA",
+      "type": "alpha"
+    },
+    {
+      "target": "haloB",
+      "type": "alpha"
+    }
+  ],
+  "duration_ms": 9000,
+  "lockscreen_datetime": {
+    "required": true,
+    "date": true,
+    "time": true,
+    "ok": true
+  },
+  "issues": {
+    "unsupported_nodes": [],
+    "unresolved_expressions": [],
+    "missing_resources": [],
+    "clip_ignored": [],
+    "animation_warnings": [],
+    "lockscreen_datetime": []
+  },
+  "notes": [],
+  "coverage": 1.0,
+  "strict_ok": true,
+  "warnings": []
+}

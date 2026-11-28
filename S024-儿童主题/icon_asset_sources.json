@@ -1,0 +1,6 @@
+{
+  "glyphs": "harmonyos-theme-lockscreen-win/assets/procedural 程序化几何绘制，按本主题 style 着色，白色粗线条",
+  "system_entries": "harmonyos-theme-lockscreen-win/assets/procedural/index.json；电话(com.ohos.contacts)与联系人 EntryAbility 分别制作",
+  "icon_mask": "本次任务本地生成 icons/icon_mask.svg 与 other_icons/icon_mask.png，无外部素材",
+  "wallpapers": "Seedream 5.0 Flash 生成底图（已写入 AIGC 隐式元数据），装饰图层由 scripts/build_theme.py 程序化绘制"
+}

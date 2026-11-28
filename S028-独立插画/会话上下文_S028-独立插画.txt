@@ -1,0 +1,123 @@
+S028-独立插画 · 本次会话上下文记录
+========================================
+生成时间：2026-11-28 10:22 ~ 10:45
+产物目录：D:\down\主题生成物\S028-独立插画
+
+一、用户原始需求
+----------------------------------------
+"每个应用图标都设计成一幅小小的森林插画，而且能看出是什么应用。锁屏、背景、图标等
+产物（静态动态背景最好都要有）和本次会话上下文生成txt文件 存放到
+D:\down\主题生成物\S028-独立插画，鸿蒙是7.0版本，其他的你来决定"
+
+二、关键决策（Agent 自主决定的部分）
+----------------------------------------
+1. 主题范围：锁屏（含动态）+ 桌面壁纸（含动态）+ 应用图标（36 个入口，含电话与联系人）。
+2. 目标系统：HarmonyOS 7.0，直板机通用规格；specVersion=7.0、apiVersion=5。
+3. 视觉风格：扁平矢量绘本插画 + 深林绿/苔绿/暖金晨光配色，锁屏与桌面同一片森林。
+4. 图标路线：整图路线（class=full）。每个图标是一幅完整方形小森林插画，
+   主体是该应用的语义符号但被"种"进森林（如相机=苔藓木质老相机，镜头里是林间水洼）。
+   底板由流水线本地绘制圆角矩形，整幅插画放 foreground。
+5. 动态实现：DSL 属性动画（Position / Alpha / Rotation）+ 本地生成的透明 PNG 分层素材，
+   不使用视频与序列帧，保证包体小、真机流畅。
+6. 不推真机（用户未要求），交付 .hwt 与全套预览。
+
+三、技术实现要点
+----------------------------------------
+虚拟坐标系：screenWidth=720，虚拟高 1560；壁纸资源落盘 1440×3120（SCALE=2）。
+
+锁屏（lock/base/script.json）
+  - 背景 lock_wallpaper_0.jpg（静态兜底），unlock_wallpaper_0.jpg 解锁过渡。
+  - 三条雾带（fog_far / fog_mid / fog_near）各用两条同图错位铺满，各自左移一个
+    无缝周期（1080 虚拟单位）循环：76s / 48s / 30s 一圈，速度差形成视差。
+  - 12 颗萤火（firefly.png）各自上浮 92 单位 + Alpha 明暗呼吸，周期 5.4~7.2s，
+    起始延迟错开，长时间停留不重复。
+  - 左上斜射光带 beam.png 做 10.4s 亮度起伏（Alpha 70→128→78）。
+  - 自绘时钟 HH:mm（176 号 #1C3B2C）+ 日期 M月d日 EEEE（30 号 #24483A），左对齐；
+    manifest 里 clockVisible=false 隐藏系统时钟，避免重叠。
+  - 底部「上滑解锁」提示 + 下方整块 Button 热区 click → ExternCommand unlock。
+
+桌面（home/base/script.json）
+  - 背景 home_wallpaper_0.jpg（林间天光，中部大面积雾绿留白给图标）。
+  - 地面雾带 fog_ground 两条错位横移，42s 一圈。
+  - 4 片落叶（leaf_a 绿 / leaf_b 黄）从右上飘到左下，位移 + 旋转 + 首尾 Alpha 淡入淡出，
+    周期 10.2~13.4s，起始延迟错开。
+  - 林隙光斑 spot.png 做 9.2s 亮度呼吸。
+
+图标（icons/，36 个入口）
+  - 尺寸 256×256，RGBA 分层：background.png（圆角矩形底板，圆角 0.22）+ foreground.png。
+  - 生成方式：icon_pipeline.py 整图路线，Seedream 5.0 Flash，2K 出图后统一后处理。
+  - 统一 style 契约 id=forest-illustration-v1，公共提示词约束：扁平矢量绘本插画、
+    深林绿+苔绿+暖金、主体居中约七成、四周留森林小景、禁止任何文字/字母/数字/logo/水印/边框。
+  - 36 个入口：设置、相机、图库、浏览器、时钟、日历、备忘录、文件管理、邮件、信息、
+    电话(com.ohos.contacts)、联系人(com.ohos.contacts.EntryAbility)、计算器、录音机、遥控、
+    小游戏、钱包、商城、应用市场、主题、视频、音乐、阅读、游戏中心、运动健康、畅连、
+    智慧生活、我的华为、云空间、手机克隆、玩机技巧、查找设备、天气、指南针、SIM 工具、天际通。
+  - 第三方兜底 other_icons/：本地绘制的森林底板（512×512，远景树影+苔藓地面+蕨叶+暖金光斑），
+    foreground 全透明，pattern.json 按 512 全幅 mask 填写。
+  - icon_mask.svg 与 other_icons/icon_mask.png 取自技能内置原生资源
+    （HarmonyOS 6.0/FHD 直板机模板，见 skills/harmonyos-theme-lockscreen-win/assets/native/manifest.json）。
+
+四、生成与校验结果
+----------------------------------------
+- dsl_lint.py：lock FAIL=0 WARN=0；home FAIL=0 WARN=0。
+- quality_gate.py（prepack，包根 = build/S028-独立插画-森林）：FAIL=0 WARN=0。
+- 图标结构闸门（--form icons --icons-only --expected-icons 36）：FAIL=0 WARN=0。
+- 预览：preview_suite 720×1560 出静态图与 40 帧 GIF；image_metrics 确认
+  锁屏/桌面 GIF 均 40 帧、4000ms、loop=0。
+- 打包：build_package.py 一键完成组装 + 闸门 + AIGC 隐式标识（92 张图全部成功）+ 打包，
+  .hwt 12.1 MB。
+
+五、产物清单
+----------------------------------------
+主题包
+  S028-独立插画-森林.hwt                  最终主题包（同 build/S028-独立插画-森林.hwt）
+  build/S028-独立插画-森林/               组装后的包根（description/i18n/lock/home/icons/preview）
+  build/*_gate.json / *_build_report.json 闸门与构建报告
+
+静态背景
+  static/锁屏_森林晨雾.png                 1440×3120 锁屏壁纸
+  static/桌面_林间天光.png                 1440×3120 桌面壁纸
+  lock/base/resources/lock_wallpaper_0.jpg
+  lock/base/resources/unlock_wallpaper_0.jpg
+  home/base/resources/home_wallpaper_0.jpg
+
+动态背景 / 动效
+  motion/锁屏_森林晨雾_动态.gif            40 帧 4s 循环
+  motion/桌面_林间天光_动态.gif            40 帧 4s 循环
+  lock/base/resources/fog_far|mid|near.png 三层雾带（横向无缝）
+  lock/base/resources/beam.png             斜射光带
+  lock/base/resources/firefly.png          萤火微光
+  home/base/resources/fog_ground.png       地面雾带
+  home/base/resources/leaf_a.png / leaf_b.png  落叶
+  home/base/resources/spot.png             林隙光斑
+
+图标
+  icons/                                  36 个 bundle 目录 + icon_mask.svg + other_icons/
+  icons.json                              风格契约 + 36 条清单（含每个图标的森林插画描述）
+  preview/图标总览-36个森林插画.jpg        底板+前景合成总览
+  icons_work/contact_sheet.jpg             同上（工作副本）
+
+预览
+  preview/总图-壁纸-锁屏-带图标桌面.png    最终三图总图（一行三列）
+  preview/总图-..._review.jpg              审阅用小图（发给用户确认的那张）
+  preview/桌面-带图标.png                  带图标桌面合成
+  preview/base/cover.jpg / cover_icons.jpg / detail/detail_0..1.jpg   商店预览
+
+脚本与配置
+  assets/build_art.py       壁纸裁切、雾带/萤火/落叶/光斑/光带生成
+  assets/build_scripts.py   锁屏与桌面 script.json、manifest 生成
+  assets/gen_icons.py       icons.json（36 条清单 + style 契约）生成
+  assets/gen_other_icons.py other_icons 森林底板生成
+  assets/build_meta.py      description.json / i18n / 商店预览图生成
+  animation_intents.json    31 个动画元素全部声明 loop
+  brief.md                  需求效果文档（用户已确认）
+  icons_batch1..3.log       图标分批生成日志
+
+六、边界与后续
+----------------------------------------
+- 本轮未推真机、未申请 Theme Studio 授权。
+- 动态效果为 DSL 属性动画 + 透明分层素材，真机表现需后续实机复核。
+- 暂不做折叠屏/平板适配。
+- 电话与联系人按 spec 默认路径：icons/com.ohos.contacts/ 与
+  icons/com.ohos.contacts/com.ohos.contacts.EntryAbility/。
+- 第三方应用统一走 other_icons 森林底板兜底，未做逐应用三方图标。

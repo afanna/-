@@ -1,0 +1,13 @@
+{
+  "id": "local.mulan.glass.s027",
+  "origin": "online",
+  "title": "$t:common_description_title",
+  "description": "$t:common_description_description",
+  "specVersion": "7.0",
+  "apiVersion": 5,
+  "version": 1,
+  "interactive": [
+    "lock",
+    "home"
+  ]
+}

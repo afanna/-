@@ -1,0 +1,40 @@
+{
+  "nodeName": "Wallpaper",
+  "attributes": {"screenWidth": "1080"},
+  "childNodes": [
+    {
+      "nodeName": "Image",
+      "attributes": {"x": "0", "y": "0", "w": "1080", "h": "2340", "src": "courtyard_no_blades.jpg"},
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {"x": "393", "y": "1066", "w": "278", "h": "278", "src": "fan_blades.png", "pivotX": "139", "pivotY": "139"},
+      "childNodes": [
+        {
+          "nodeName": "RotationAnimation",
+          "attributes": {"repeat": "0"},
+          "childNodes": [
+            {"nodeName": "Rotation", "attributes": {"angle": "0", "time": "0"}, "childNodes": []},
+            {"nodeName": "Rotation", "attributes": {"angle": "360", "time": "2400"}, "childNodes": []}
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {"x": "0", "y": "0", "w": "1080", "h": "2340", "src": "sun_motes.png"},
+      "childNodes": [
+        {
+          "nodeName": "AlphaAnimation",
+          "attributes": {"repeat": "0"},
+          "childNodes": [
+            {"nodeName": "Alpha", "attributes": {"a": "100", "time": "0"}, "childNodes": []},
+            {"nodeName": "Alpha", "attributes": {"a": "210", "time": "1800"}, "childNodes": []},
+            {"nodeName": "Alpha", "attributes": {"a": "100", "time": "3600"}, "childNodes": []}
+          ]
+        }
+      ]
+    }
+  ]
+}

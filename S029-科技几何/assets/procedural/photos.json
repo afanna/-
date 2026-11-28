@@ -1,0 +1,61 @@
+{
+  "unit": "fraction",
+  "shapes": [
+    {
+      "type": "rrect",
+      "x": 0.13,
+      "y": 0.17,
+      "w": 0.74,
+      "h": 0.66,
+      "radius": 0.07,
+      "color": "$primary",
+      "width": 0.04,
+      "fill": false
+    },
+    {
+      "type": "circle",
+      "cx": 0.7,
+      "cy": 0.32,
+      "r": 0.055,
+      "color": "$secondary",
+      "width": 0.04,
+      "fill": true
+    },
+    {
+      "type": "polyline",
+      "points": [
+        [
+          0.2,
+          0.7
+        ],
+        [
+          0.38,
+          0.47
+        ],
+        [
+          0.49,
+          0.59
+        ],
+        [
+          0.61,
+          0.42
+        ],
+        [
+          0.8,
+          0.7
+        ]
+      ],
+      "color": "$highlight",
+      "width": 0.04
+    },
+    {
+      "type": "line",
+      "x1": 0.2,
+      "y1": 0.7,
+      "x2": 0.8,
+      "y2": 0.7,
+      "color": "$primary",
+      "width": 0.04
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "src": ".",
+  "forms": [
+    "home",
+    "icons",
+    "lock"
+  ],
+  "fail": 7,
+  "warn": 0,
+  "findings": [
+    {
+      "level": "FAIL",
+      "check_id": "G03",
+      "path": "preview/base/cover_icons.jpg",
+      "message": "缺少必需预览图"
+    },
+    {
+      "level": "FAIL",
+      "check_id": "G04",
+      "path": "icons_work/compose_cache.json",
+      "message": "JSON 中含本机绝对路径"
+    },
+    {
+      "level": "FAIL",
+      "check_id": "G04",
+      "path": "icons_work/icon_report.json",
+      "message": "JSON 中含本机绝对路径"
+    },
+    {
+      "level": "FAIL",
+      "check_id": "G04",
+      "path": "work/lint.json",
+      "message": "JSON 中含本机绝对路径"
+    },
+    {
+      "level": "FAIL",
+      "check_id": "L02",
+      "path": "home/base/resources/home_wallpaper_0.jpg",
+      "message": "尺寸应为 540×1170，实际 1440×3120"
+    },
+    {
+      "level": "FAIL",
+      "check_id": "L02",
+      "path": "lock/base/resources/lock_wallpaper_0.jpg",
+      "message": "尺寸应为 540×1170，实际 1440×3120"
+    },
+    {
+      "level": "FAIL",
+      "check_id": "L02",
+      "path": "lock/base/resources/unlock_wallpaper_0.jpg",
+      "message": "尺寸应为 540×1170，实际 1440×3120"
+    }
+  ]
+}

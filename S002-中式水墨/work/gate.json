@@ -1,0 +1,18 @@
+{
+  "src": ".",
+  "forms": [
+    "home",
+    "icons",
+    "lock"
+  ],
+  "fail": 1,
+  "warn": 0,
+  "findings": [
+    {
+      "level": "FAIL",
+      "check_id": "G04",
+      "path": "work/preview-sheet_manifest.json",
+      "message": "JSON 中含本机绝对路径"
+    }
+  ]
+}

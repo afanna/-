@@ -1,0 +1,130 @@
+S030-超简约（黑白极简）· 会话上下文
+====================================
+生成方式：技能 harmonyos-theme-lockscreen（HarmonyOS 主题制作）
+目标 ROM：HarmonyOS 7.0（specVersion 7.0 / apiVersion 5）
+设备形态：直板机通用规格，1440×3120（screenWidth 虚拟宽 720，虚拟高 1560）
+生成日期：2026-11-28
+真机部署：本轮不做（未申请 AT、未调用 theme_upload）
+
+一、需求
+--------
+用户原话：想把手机换成黑白极简的，就用简单几何图形拼一拼，别太花；锁屏、背景、图标等产物（静态动态背景最好都要有）与本次会话上下文 txt 一起放到
+D:\down\主题生成物\S030-超简约（黑白极简）；鸿蒙 7.0，其余由制作方决定。
+
+范围（三件套全做）：
+  - 锁屏：静态 + 动态（虚线轨道缓慢自转 + 轨道 GIF 呼吸）
+  - 桌面背景：静态 + 动态（细圆呼吸 + 墨点漂移）
+  - 应用图标：36 个系统应用，程序化黑白线描
+风格裁定：
+  - 配色：纸白 #F4F4F1 / 墨黑 #141416 / 中灰 #8B8B87 / 发丝线 #D6D6D1
+  - 造型：实心圆、细线、小方块三种基本形，出血裁切构图，大面积留白
+  - 禁忌：彩色、渐变、阴影、文字（图标内）、复杂插画
+交付边界：主题包 hwt + 静态壁纸 + 动态预览 GIF + 三图总图 + 需求文档 + 本上下文；
+          不做折叠屏/平板适配，不做三方图标回退（other_icons），不推真机。
+
+二、产物清单
+------------
+主题包
+  S030-超简约（黑白极简）.hwt            809,052 字节（zip，正斜杠条目，包内含
+                                        description.json / i18n / lock / home / icons / preview）
+  build\S030-超简约-黑白极简\            解包后的包根（打包脚本自动组装）
+  build\S030-超简约-黑白极简.hwt         同一份包（构建器输出）
+  build\S030-超简约-黑白极简_gate.json   质量闸门报告：FAIL=0 WARN=0
+  build\S030-超简约-黑白极简_build_report.json
+
+锁屏（lock/）
+  lock\manifest.json                     type=script、clockVisible=false、wallpaperTouchable=true
+  lock\base\script.json                  Lockscreen 根，screenWidth=720；Image 背景 + 轨道 GIF（RotationAnimation
+                                         repeat=0 声明 loop）+ DateTime 时间/日期 + 提示文字 + 点击解锁 Button
+  lock\base\resources\lock_wallpaper_0.jpg     静态兜底壁纸 1440×3120
+  lock\base\resources\unlock_wallpaper_0.jpg   解锁过渡壁纸 1440×3120
+  lock\base\resources\orbit_ring.gif           动态虚线轨道 960×960，18 帧，2.86s 循环，90KB
+
+桌面（home/）
+  home\manifest.json                     type=script、image.src=home_wallpaper_0.jpg、wallpaperTouchable=false
+  home\base\script.json                  Wallpaper 根，screenWidth=720；Image 背景 + 呼吸圆 GIF + 漂移墨点
+                                        （PositionAnimation repeat=0 声明 loop）
+  home\base\resources\home_wallpaper_0.jpg     静态壁纸 1440×3120
+  home\base\resources\pulse_ring.gif           呼吸细圆 420×420，22 帧，2.88s 循环，33KB
+  home\base\resources\dot_ink.png              墨点 48×48
+
+图标（icons/）
+  36 个应用目录（background.png + foreground.png，均 256×256）+ icon_mask.svg
+  com.ohos.contacts 下另有 com.ohos.contacts.EntryAbility（联系人）子入口
+  icons.json                             清单：style 契约（mono-geometry-v1）+ 36 条 name/bundle/desc/procedural
+  assets\procedural\*.json               36 份程序化 glyph 规格（本地 Pillow 绘制，未调用生图模型）
+
+预览与效果图
+  preview\总图-壁纸-锁屏-带图标桌面.png   最终三图总图（壁纸/锁屏/带图标桌面，一行三列）
+  preview\桌面-带图标.png                 桌面合成图（4 列、图标 13.6% 屏宽、无文字标签）
+  preview\anim\锁屏动态预览.gif           480×1040，120 帧，48s（轨道一整圈）
+  preview\anim\桌面动态预览.gif           480×1040，101 帧，8.4s（漂移一来回）
+  preview\base\cover.jpg / cover_icons.jpg / detail\detail_0..2.jpg
+  preview_work\                          内部预览与报告（lock.png/home.png/*_report.json/layout.json）
+
+文档
+  brief.md                               效果描述（已按“全部通过”处理，无二次确认）
+  animation_intents.json                 {"orbitRing":"loop","driftDot":"loop"}（无限循环动画的 loop 声明）
+  会话上下文_S030-超简约（黑白极简）.txt 本文件
+
+生成脚本
+  assets\build_art.py                    壁纸 + 两个动态 GIF + 墨点（Pillow 程序化绘制）
+  assets\gen_icons.py                    读技能 procedural 规格库生成 icons.json（黑白色板）
+  assets\patch_scripts.py                script.json 微调（背景 w/h 显式化、日期颜色压深）
+
+三、复现
+--------
+环境：Windows + Python 3.12，Pillow 11.3.0、numpy 2.2.6；playwright 缺失（refresh_wiki.py 不执行）。
+技能脚本目录（下称 SK）：
+  C:\Users\afan\AppData\Roaming\QwenWorkCN\Cache\agent-runtime\native-skill-scopes\
+  v1\f3d988e9556763b5467a3f112b294930f5d935d64570abea69456ccdefe0bd7f\skills\harmonyos-theme-lockscreen\scripts
+
+1) 静态/动态素材
+   cd D:\down\主题生成物\S030-超简约（黑白极简）
+   python assets\build_art.py
+2) 图标
+   python assets\gen_icons.py
+   python "%SK%\icon_pipeline.py" --manifest icons.json --out icons --work-dir icons_work ^
+          --allow-unlocked --workers 4 --icon-size 256 --background-radius 0.22
+3) 内部预览（锁屏 + 桌面，出 PNG/GIF/布局/报告）
+   python "%SK%\preview_suite.py" --src . --out-dir preview_work --width 1440 --height 3120 --gif-width 480
+4) 桌面合成图与三图总图
+   python "%SK%\make_home_icons_preview.py" --wallpaper preview_work\home.png --icons icons ^
+          --manifest icons.json --out preview_work\home_icons.png --no-labels
+   python "%SK%\make_preview_sheet.py" --inputs preview_work\home.png preview_work\lock.png ^
+          preview_work\home_icons.png --out preview_work\preview-sheet.png --review
+5) 闸门 + 打包（一条命令完成组装/检查/打包）
+   set PYTHONIOENCODING=utf-8   （否则中文路径输出会触发 GBK 编码异常）
+   python "%SK%\build_package.py" --src . --overwrite --name "S030-超简约-黑白极简" ^
+          --width 1440 --height 3120 --expected-icons 36 --skip-aigc
+6) 结构验收
+   python D:\down\主题生成物\_batch\verify_theme.py --root D:\down\主题生成物 --id S030
+
+关键参数与依据
+  - screenWidth=720（虚拟），虚拟高 1560 = 720×3120/1440；锁屏与桌面一致。
+  - 壁纸 1440×3120：design-spec §10（直板机 Lock 互动壁纸 1440×3120，UX 约束）。
+  - 锁屏必须自带日期与时间：DateTime "HH:mm" 与 "M月d日 EEEE"，clockVisible=false 防叠字。
+  - 无限循环动画（repeat=0）在 animation_intents.json 声明 loop，dsl_lint R10 通过。
+  - 点击解锁：Button(全宽底部) → Trigger action=click → ExternCommand command=unlock。
+
+四、质量闸门与检查结果
+----------------------
+  dsl_lint lock: FAIL=0 WARN=0
+  dsl_lint home: FAIL=0 WARN=0
+  quality_gate --stage prepack（--width 1440 --height 3120 --expected-icons 36）: FAIL=0 WARN=0
+  preview_suite: PREVIEW_SUITE OK forms=2（无 ERROR/WARN，datetime 校验通过）
+  icon_pipeline: ICON_PIPELINE OK icons=36 generated=0 failed=0（全 procedural，color_mix=2、color_classes=3 仅提示）
+
+五、遇到的坑与未做到的部分
+--------------------------
+1) 控制台 GBK 编码：build_package 打印闸门输出时 UnicodeEncodeError；解法是设 $env:PYTHONIOENCODING=utf-8 后重跑。
+2) quality_gate 的 --src 必须指向包根（build/<name>），指向项目根会把 icons_work / preview_work 里的
+   绝对路径 JSON 判成 G04 FAIL；已改为构建器内部闸门 + 包根复检。
+3) 锁屏日期原用中灰 #8B8B87，被 L07 判为“文字与背景同亮”对比度告警；压深到 #43433E 后清零。
+4) 预览中背景 w/h 原来写 "#w"/"#h"，L03 报“未发现同名 Var”WARN；改成显式 720/1560 后清零。
+5) verify_theme.py 的严格动态口径只认 .mp4/.gif 资源：本主题动态锁屏由 DSL 旋转 + GIF 共同实现，
+   两个 GIF 已放进 lock/home 的 resources，满足该口径。
+6) 未做（明确边界）：真机推送/验证（本轮不做）；折叠屏与平板适配；三方应用回退 other_icons
+   （无 pattern.json 权威字段可查，spec 快照被截断，故不启用，避免 I04 失败）；图标“形状记忆点”
+   沿用技能 procedural 规格库的几何造型，未逐个手绘原创。
+7) 图标 glyph 有 2 个（thememanager、myhuawei）使用双色，report 标 color_mix；在黑白三阶内仍属单色系，未返工。

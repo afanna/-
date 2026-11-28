@@ -1,0 +1,34 @@
+{
+  "sheet": "D:\\down\\主题生成物\\S006-商务办公\\preview\\总图-壁纸-锁屏-带图标桌面.png",
+  "review_sheet": "D:\\down\\主题生成物\\S006-商务办公\\preview\\总图-壁纸-锁屏-带图标桌面_review.jpg",
+  "recommended_reads": [
+    "D:\\down\\主题生成物\\S006-商务办公\\preview\\总图-壁纸-锁屏-带图标桌面_review.jpg"
+  ],
+  "read_budget": 1,
+  "source_images": [
+    {
+      "path": "D:\\down\\主题生成物\\S006-商务办公\\assets\\静态背景\\锁屏_墨蓝.jpg",
+      "width": 1440,
+      "height": 3120
+    },
+    {
+      "path": "D:\\down\\主题生成物\\S006-商务办公\\preview_work\\lock.png",
+      "width": 720,
+      "height": 1560
+    },
+    {
+      "path": "D:\\down\\主题生成物\\S006-商务办公\\preview_work\\home_icons.png",
+      "width": 720,
+      "height": 1560
+    }
+  ],
+  "cell_size": [
+    360,
+    640
+  ],
+  "review_cell_size": [
+    320,
+    700
+  ],
+  "note": "最终确认只读 recommended_reads 中的总图；不要分别读壁纸、锁屏、桌面的全尺寸原图"
+}

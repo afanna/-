@@ -1,0 +1,407 @@
+{
+  "nodeName": "Wallpaper",
+  "attributes": {
+    "screenWidth": "1080",
+    "frameRate": "30"
+  },
+  "childNodes": [
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "src": "home_wallpaper_0.jpg",
+        "scaleType": "center_crop",
+        "isBackground": "true"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "cloud_a",
+        "src": "deco_cloud_a.png",
+        "x": "60",
+        "y": "210",
+        "w": "300",
+        "h": "150",
+        "scaleType": "fill"
+      },
+      "childNodes": [
+        {
+          "nodeName": "PositionAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "60",
+                "y": "210",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "130",
+                "y": "210",
+                "time": "7000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "60",
+                "y": "210",
+                "time": "14000"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "cloud_b",
+        "src": "deco_cloud_b.png",
+        "x": "660",
+        "y": "360",
+        "w": "230",
+        "h": "116",
+        "scaleType": "fill"
+      },
+      "childNodes": [
+        {
+          "nodeName": "PositionAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "660",
+                "y": "360",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "590",
+                "y": "360",
+                "time": "8000"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "660",
+                "y": "360",
+                "time": "16000"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "leaf_a",
+        "src": "deco_leaf_a.png",
+        "x": "120",
+        "y": "760",
+        "w": "58",
+        "h": "92",
+        "scaleType": "fill",
+        "pivotX": "29",
+        "pivotY": "0"
+      },
+      "childNodes": [
+        {
+          "nodeName": "RotationAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "0",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "10",
+                "time": "2600"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "0",
+                "time": "5200"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "-10",
+                "time": "7800"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "0",
+                "time": "10400"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "leaf_b",
+        "src": "deco_leaf_b.png",
+        "x": "900",
+        "y": "820",
+        "w": "46",
+        "h": "72",
+        "scaleType": "fill",
+        "pivotX": "23",
+        "pivotY": "0"
+      },
+      "childNodes": [
+        {
+          "nodeName": "RotationAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "0",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "-12",
+                "time": "2600"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "0",
+                "time": "5200"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "12",
+                "time": "7800"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "0",
+                "time": "10400"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "leaf_c",
+        "src": "deco_leaf_a.png",
+        "x": "760",
+        "y": "1010",
+        "w": "46",
+        "h": "72",
+        "scaleType": "fill",
+        "pivotX": "23",
+        "pivotY": "0"
+      },
+      "childNodes": [
+        {
+          "nodeName": "RotationAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "0",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "8",
+                "time": "2600"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "0",
+                "time": "5200"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "-8",
+                "time": "7800"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Rotation",
+              "attributes": {
+                "angle": "0",
+                "time": "10400"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "spark_a",
+        "src": "deco_sparkle_a.png",
+        "x": "300",
+        "y": "620",
+        "w": "46",
+        "h": "46",
+        "scaleType": "fill"
+      },
+      "childNodes": [
+        {
+          "nodeName": "AlphaAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "70",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "255",
+                "time": "1400"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "70",
+                "time": "2800"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "spark_b",
+        "src": "deco_sparkle_a.png",
+        "x": "830",
+        "y": "740",
+        "w": "34",
+        "h": "34",
+        "scaleType": "fill"
+      },
+      "childNodes": [
+        {
+          "nodeName": "AlphaAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "70",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "255",
+                "time": "1400"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Alpha",
+              "attributes": {
+                "a": "70",
+                "time": "2800"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

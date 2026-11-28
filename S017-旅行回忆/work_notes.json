@@ -1,0 +1,16 @@
+{
+  "task": "S017-旅行回忆 鸿蒙7.0主题 雪山草原自由",
+  "os": "HarmonyOS 7.0, specVersion 7.0, apiVersion 5 (design-spec.md §2 映射)",
+  "dir": "D:\\down\\主题生成物\\S017-旅行回忆",
+  "project_root": "D:\\down\\主题生成物\\S017-旅行回忆\\project",
+  "brief_confirmed": true, "brief_path": "D:\\down\\主题生成物\\S017-旅行回忆\\brief.md",
+  "range": "锁屏(动态)+桌面壁纸(静态+动态)+图标",
+  "lockscreen": "动态, 属性动画(云朵x漂移+光斑alpha脉冲), DateTime HH:mm + M月d日 EEEE, screenWidth 1080, 资源1440x3120(spec.txt:1401 直板机Lock)",
+  "home": "静态 home_wallpaper_0.jpg + 动态 script.json(script type, 同场景属性动画), home_wallpaper_0.jpg 必填",
+  "dynamic_route": "属性动画优先(经验§1.1 背景氛围云/光→单图+循环属性动画), repeat=0 + animation_intents.json 声明 loop; 不用视频(避免seedance每次生成需确认,与harmonyos技能2次效果确认规则冲突)",
+  "wiki_verified": "Video节点支持Lockscreen+Wallpaper, 适配ROM版本[x]以上覆盖7.0(d_video.txt); 但选属性动画路线",
+  "icons": "35系统应用最小档(C2), layered路线, style契约填好, icon_pipeline --icon-size 256, background层本地绘制圆角矩形0.22",
+  "aigc_marker": "C:\\Users\\afan\\AppData\\Roaming\\xiaoyiWorkDebug\\users\\0da15bd2dffe198c\\xiaoyiwork\\agent\\workspace\\skills\\aigc-marker-win\\scripts/main.py",
+  "seedream": "Flash默认(rule4 简单风景非人像/编辑/信息可视化/多语种/高密度多目标), 2K, --prefer-standard --extra-arg=--size --extra-arg=2K, min 1400x3000(theme-assets§3 lock模板)",
+  "next": "gen scene image 2K via generate_image_guard -> effect_layers(--base scene)出cloud/light层+effect_manifest.json -> 写lock/home script.json+manifests+description/i18n -> icons.json+icon_pipeline -> dsl_lint+quality_gate(--width/--height按实际出图) -> make_preview_sheet --review -> user确认(第2次) -> build_package --src project --overwrite --aigc-marker --require-aigc -> txt上下文 -> send_file_to_user"
+}

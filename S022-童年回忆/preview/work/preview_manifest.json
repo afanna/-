@@ -1,0 +1,77 @@
+{
+  "src": "D:\\down\\主题生成物\\S022-童年回忆\\theme",
+  "out_dir": "D:\\down\\主题生成物\\S022-童年回忆\\preview\\work",
+  "width": 1080,
+  "height": 2340,
+  "fast": false,
+  "review": false,
+  "review_width": 0,
+  "forms": [
+    {
+      "form": "lock",
+      "script": "D:\\down\\主题生成物\\S022-童年回忆\\theme\\lock\\base\\script.json",
+      "returncode": 0,
+      "lint": {
+        "script": "D:\\down\\主题生成物\\S022-童年回忆\\theme\\lock\\base\\script.json",
+        "fail": 0,
+        "warn": 2,
+        "findings": [
+          {
+            "level": "WARN",
+            "rule": "R10",
+            "path": "root.childNodes[1].childNodes[0]",
+            "target": "",
+            "message": "repeat=0 是无限循环；若这是持续氛围动画，请在 animation_intents.json 声明 loop"
+          },
+          {
+            "level": "WARN",
+            "rule": "R10",
+            "path": "root.childNodes[2].childNodes[0]",
+            "target": "",
+            "message": "repeat=0 是无限循环；若这是持续氛围动画，请在 animation_intents.json 声明 loop"
+          }
+        ]
+      },
+      "files": {
+        "static": "D:\\down\\主题生成物\\S022-童年回忆\\preview\\work\\lock.png",
+        "layout_png": "D:\\down\\主题生成物\\S022-童年回忆\\preview\\work\\lock_layout.png",
+        "layout_json": "D:\\down\\主题生成物\\S022-童年回忆\\preview\\work\\lock_layout.json",
+        "report": "D:\\down\\主题生成物\\S022-童年回忆\\preview\\work\\lock_report.json",
+        "gif": "D:\\down\\主题生成物\\S022-童年回忆\\preview\\work\\lock.gif"
+      }
+    },
+    {
+      "form": "home",
+      "script": "D:\\down\\主题生成物\\S022-童年回忆\\theme\\home\\base\\script.json",
+      "returncode": 0,
+      "lint": {
+        "script": "D:\\down\\主题生成物\\S022-童年回忆\\theme\\home\\base\\script.json",
+        "fail": 0,
+        "warn": 2,
+        "findings": [
+          {
+            "level": "WARN",
+            "rule": "R10",
+            "path": "root.childNodes[1].childNodes[0]",
+            "target": "",
+            "message": "repeat=0 是无限循环；若这是持续氛围动画，请在 animation_intents.json 声明 loop"
+          },
+          {
+            "level": "WARN",
+            "rule": "R10",
+            "path": "root.childNodes[2].childNodes[0]",
+            "target": "",
+            "message": "repeat=0 是无限循环；若这是持续氛围动画，请在 animation_intents.json 声明 loop"
+          }
+        ]
+      },
+      "files": {
+        "static": "D:\\down\\主题生成物\\S022-童年回忆\\preview\\work\\home.png",
+        "layout_png": "D:\\down\\主题生成物\\S022-童年回忆\\preview\\work\\home_layout.png",
+        "layout_json": "D:\\down\\主题生成物\\S022-童年回忆\\preview\\work\\home_layout.json",
+        "report": "D:\\down\\主题生成物\\S022-童年回忆\\preview\\work\\home_report.json",
+        "gif": "D:\\down\\主题生成物\\S022-童年回忆\\preview\\work\\home.gif"
+      }
+    }
+  ]
+}

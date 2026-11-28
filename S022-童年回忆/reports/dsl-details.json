@@ -1,0 +1,18 @@
+{
+  "fail": 0,
+  "warn": 0,
+  "scripts": [
+    {
+      "script": "D:\\down\\主题生成物\\S022-童年回忆\\theme\\lock\\base\\script.json",
+      "fail": 0,
+      "warn": 0,
+      "findings": []
+    },
+    {
+      "script": "D:\\down\\主题生成物\\S022-童年回忆\\theme\\home\\base\\script.json",
+      "fail": 0,
+      "warn": 0,
+      "findings": []
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+WARN R14 root.childNodes[0].childNodes[0].childNodes[0]: [eaveGlow] resume 启动 eaveGlow.animation 的无限循环，但没有对应 pause/stop；建议灭屏时停止动画
+WARN R14 root.childNodes[0].childNodes[0].childNodes[1]: [haloA] resume 启动 haloA.animation 的无限循环，但没有对应 pause/stop；建议灭屏时停止动画
+WARN R14 root.childNodes[0].childNodes[0].childNodes[2]: [haloB] resume 启动 haloB.animation 的无限循环，但没有对应 pause/stop；建议灭屏时停止动画
+DSL_LINT D:\down\主题生成物\S008-国风建筑\lock\base\script.json: FAIL=0 WARN=3
+DSL_LINT D:\down\主题生成物\S008-国风建筑\home\base\script.json: FAIL=0 WARN=0
+RESULT: FAIL=0 WARN=3；DSL 自动检查通过
+DSL_LINT_JSON work\lint.json

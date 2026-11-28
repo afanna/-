@@ -1,0 +1,158 @@
+{
+  "unit": "fraction",
+  "shapes": [
+    {
+      "type": "circle",
+      "cx": 0.5,
+      "cy": 0.5,
+      "r": 0.35,
+      "color": "$primary",
+      "width": 0.04,
+      "fill": false
+    },
+    {
+      "type": "circle",
+      "cx": 0.5,
+      "cy": 0.5,
+      "r": 0.29,
+      "color": "$secondary",
+      "width": 0.022,
+      "fill": false
+    },
+    {
+      "type": "line",
+      "x1": 0.8,
+      "y1": 0.5,
+      "x2": 0.84,
+      "y2": 0.5,
+      "color": "$success",
+      "width": 0.022
+    },
+    {
+      "type": "line",
+      "x1": 0.7598,
+      "y1": 0.65,
+      "x2": 0.7944,
+      "y2": 0.67,
+      "color": "$highlight",
+      "width": 0.022
+    },
+    {
+      "type": "line",
+      "x1": 0.65,
+      "y1": 0.7598,
+      "x2": 0.67,
+      "y2": 0.7944,
+      "color": "$highlight",
+      "width": 0.022
+    },
+    {
+      "type": "line",
+      "x1": 0.5,
+      "y1": 0.8,
+      "x2": 0.5,
+      "y2": 0.84,
+      "color": "$accent",
+      "width": 0.022
+    },
+    {
+      "type": "line",
+      "x1": 0.35,
+      "y1": 0.7598,
+      "x2": 0.33,
+      "y2": 0.7944,
+      "color": "$highlight",
+      "width": 0.022
+    },
+    {
+      "type": "line",
+      "x1": 0.2402,
+      "y1": 0.65,
+      "x2": 0.2056,
+      "y2": 0.67,
+      "color": "$success",
+      "width": 0.022
+    },
+    {
+      "type": "line",
+      "x1": 0.2,
+      "y1": 0.5,
+      "x2": 0.16,
+      "y2": 0.5,
+      "color": "$highlight",
+      "width": 0.022
+    },
+    {
+      "type": "line",
+      "x1": 0.2402,
+      "y1": 0.35,
+      "x2": 0.2056,
+      "y2": 0.33,
+      "color": "$accent",
+      "width": 0.022
+    },
+    {
+      "type": "line",
+      "x1": 0.35,
+      "y1": 0.2402,
+      "x2": 0.33,
+      "y2": 0.2056,
+      "color": "$highlight",
+      "width": 0.022
+    },
+    {
+      "type": "line",
+      "x1": 0.5,
+      "y1": 0.2,
+      "x2": 0.5,
+      "y2": 0.16,
+      "color": "$highlight",
+      "width": 0.022
+    },
+    {
+      "type": "line",
+      "x1": 0.65,
+      "y1": 0.2402,
+      "x2": 0.67,
+      "y2": 0.2056,
+      "color": "$success",
+      "width": 0.022
+    },
+    {
+      "type": "line",
+      "x1": 0.7598,
+      "y1": 0.35,
+      "x2": 0.7944,
+      "y2": 0.33,
+      "color": "$accent",
+      "width": 0.022
+    },
+    {
+      "type": "line",
+      "x1": 0.5,
+      "y1": 0.5,
+      "x2": 0.5,
+      "y2": 0.27,
+      "color": "$highlight",
+      "width": 0.045
+    },
+    {
+      "type": "line",
+      "x1": 0.5,
+      "y1": 0.5,
+      "x2": 0.68,
+      "y2": 0.6,
+      "color": "$primary",
+      "width": 0.04
+    },
+    {
+      "type": "circle",
+      "cx": 0.5,
+      "cy": 0.5,
+      "r": 0.035,
+      "color": "$accent",
+      "width": 0.04,
+      "fill": true
+    }
+  ]
+}

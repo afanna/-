@@ -1,0 +1,36 @@
+{
+  "width": 1080,
+  "height": 2340,
+  "elements": [
+    {
+      "name": "Image_1",
+      "type": "image",
+      "box": [
+        0,
+        0,
+        1080,
+        2340
+      ]
+    },
+    {
+      "name": "Image_2",
+      "type": "image",
+      "box": [
+        393,
+        1066,
+        671,
+        1344
+      ]
+    },
+    {
+      "name": "Image_3",
+      "type": "image",
+      "box": [
+        0,
+        0,
+        1080,
+        2340
+      ]
+    }
+  ]
+}

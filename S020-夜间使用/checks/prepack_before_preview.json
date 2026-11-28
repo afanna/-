@@ -1,0 +1,11 @@
+{
+  "src": "D:\\down\\主题生成物\\S020-夜间使用\\theme",
+  "forms": [
+    "home",
+    "icons",
+    "lock"
+  ],
+  "fail": 0,
+  "warn": 0,
+  "findings": []
+}

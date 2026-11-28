@@ -1,0 +1,66 @@
+{
+  "src": "D:\\down\\主题生成物\\S009-暗黑美学\\build\\package_root",
+  "forms": [
+    "home",
+    "icons",
+    "lock"
+  ],
+  "fail": 0,
+  "warn": 9,
+  "findings": [
+    {
+      "level": "WARN",
+      "check_id": "L03",
+      "path": "lock/base/script.json",
+      "message": "root.childNodes[0] 引用 #w，未发现同名 Var；若为系统变量请核对 Wiki"
+    },
+    {
+      "level": "WARN",
+      "check_id": "L03",
+      "path": "lock/base/script.json",
+      "message": "root.childNodes[0] 引用 #h，未发现同名 Var；若为系统变量请核对 Wiki"
+    },
+    {
+      "level": "WARN",
+      "check_id": "L03",
+      "path": "lock/base/script.json",
+      "message": "root.childNodes[1] 引用 #w，未发现同名 Var；若为系统变量请核对 Wiki"
+    },
+    {
+      "level": "WARN",
+      "check_id": "L03",
+      "path": "lock/base/script.json",
+      "message": "root.childNodes[1] 引用 #h，未发现同名 Var；若为系统变量请核对 Wiki"
+    },
+    {
+      "level": "WARN",
+      "check_id": "L07",
+      "path": "lock/base/resources/lock_wallpaper_0.jpg",
+      "message": "锁屏存在连续 23% 高度的无内容空白带（阈值 18%）；请让主体铺满画面，不要用「渐暗收口」解释大片纯黑；当前为动态背景，仅核对静态兜底图"
+    },
+    {
+      "level": "WARN",
+      "check_id": "L03",
+      "path": "home/base/script.json",
+      "message": "root.childNodes[0] 引用 #w，未发现同名 Var；若为系统变量请核对 Wiki"
+    },
+    {
+      "level": "WARN",
+      "check_id": "L03",
+      "path": "home/base/script.json",
+      "message": "root.childNodes[0] 引用 #h，未发现同名 Var；若为系统变量请核对 Wiki"
+    },
+    {
+      "level": "WARN",
+      "check_id": "L03",
+      "path": "home/base/script.json",
+      "message": "root.childNodes[1] 引用 #w，未发现同名 Var；若为系统变量请核对 Wiki"
+    },
+    {
+      "level": "WARN",
+      "check_id": "L03",
+      "path": "home/base/script.json",
+      "message": "root.childNodes[1] 引用 #h，未发现同名 Var；若为系统变量请核对 Wiki"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "unit": "fraction",
+  "shapes": [
+    {
+      "type": "arc",
+      "cx": 0.329,
+      "cy": 0.508,
+      "r": 0.1615,
+      "start": 65,
+      "end": 265,
+      "color": "$primary",
+      "width": 0.04
+    },
+    {
+      "type": "arc",
+      "cx": 0.519,
+      "cy": 0.38449999999999995,
+      "r": 0.2185,
+      "start": 180,
+      "end": 350,
+      "color": "$primary",
+      "width": 0.04
+    },
+    {
+      "type": "arc",
+      "cx": 0.709,
+      "cy": 0.5175,
+      "r": 0.1425,
+      "start": 265,
+      "end": 85,
+      "color": "$primary",
+      "width": 0.04
+    },
+    {
+      "type": "line",
+      "x1": 0.329,
+      "y1": 0.6695,
+      "x2": 0.709,
+      "y2": 0.6695,
+      "color": "$primary",
+      "width": 0.04
+    },
+    {
+      "type": "line",
+      "x1": 0.5,
+      "y1": 0.48,
+      "x2": 0.5,
+      "y2": 0.72,
+      "color": "$highlight",
+      "width": 0.045
+    },
+    {
+      "type": "polyline",
+      "points": [
+        [
+          0.39,
+          0.6
+        ],
+        [
+          0.5,
+          0.48
+        ],
+        [
+          0.61,
+          0.6
+        ]
+      ],
+      "color": "$highlight",
+      "width": 0.04
+    }
+  ]
+}

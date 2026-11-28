@@ -1,0 +1,76 @@
+{
+  "script": "D:/down/主题生成物/S009-暗黑美学/theme_source/lock/base/script.json",
+  "form": "Lockscreen",
+  "canvas": {
+    "width": 1080,
+    "height": 2340
+  },
+  "elements": 14,
+  "element_types": {
+    "image": 1,
+    "video": 1,
+    "rect": 2,
+    "text": 3,
+    "datetime": 2,
+    "line": 1,
+    "arc": 1,
+    "unlocker": 1,
+    "startpoint": 1,
+    "endpoint": 1
+  },
+  "animations": 0,
+  "infinite_animations": [],
+  "duration_ms": 2000,
+  "lockscreen_datetime": {
+    "required": true,
+    "date": true,
+    "time": true,
+    "ok": true
+  },
+  "issues": {
+    "unsupported_nodes": [
+      {
+        "name": "Arc_11",
+        "type": "arc"
+      },
+      {
+        "name": "swipeUnlock",
+        "type": "unlocker"
+      },
+      {
+        "name": "StartPoint_13",
+        "type": "startpoint"
+      },
+      {
+        "name": "EndPoint_14",
+        "type": "endpoint"
+      },
+      {
+        "warning": "未完整支持节点 Arc[name=Arc_11]，预览中跳过"
+      },
+      {
+        "warning": "未完整支持节点 Unlocker[name=swipeUnlock]，预览中跳过"
+      },
+      {
+        "warning": "未完整支持节点 StartPoint[name=StartPoint_13]，预览中跳过"
+      },
+      {
+        "warning": "未完整支持节点 EndPoint[name=EndPoint_14]，预览中跳过"
+      }
+    ],
+    "unresolved_expressions": [],
+    "missing_resources": [],
+    "clip_ignored": [],
+    "animation_warnings": [],
+    "lockscreen_datetime": []
+  },
+  "notes": [],
+  "coverage": 0.429,
+  "strict_ok": false,
+  "warnings": [
+    "未完整支持节点 Arc[name=Arc_11]，预览中跳过",
+    "未完整支持节点 Unlocker[name=swipeUnlock]，预览中跳过",
+    "未完整支持节点 StartPoint[name=StartPoint_13]，预览中跳过",
+    "未完整支持节点 EndPoint[name=EndPoint_14]，预览中跳过"
+  ]
+}

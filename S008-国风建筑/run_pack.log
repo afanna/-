@@ -1,0 +1,16 @@
+BUILD_PACKAGE plan: description.json, i18n, lock, home, icons, preview/base
+BUILD_PACKAGE build_dir=D:\down\主题生成物\S008-国风建筑\build\S008-国风建筑
+BUILD_PACKAGE out=D:\down\主题生成物\S008-国风建筑\build\S008-国风建筑.hwt
+GATE C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\skill-deps\py-venv\Scripts\python.exe C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\xiaoyiwork\agent\workspace\skills\harmonyos-theme-lockscreen-win\scripts\quality_gate.py --src D:\down\主题生成物\S008-国风建筑\build\S008-国风建筑 --stage prepack --json D:\down\主题生成物\S008-国风建筑\build\S008-国风建筑_gate.json --width 1440 --height 3120 --intents animation_intents.json
+  RESULT: FAIL=0 WARN=0；自动检查通过
+PACK C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\skill-deps\py-venv\Scripts\python.exe C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\xiaoyiwork\agent\workspace\skills\harmonyos-theme-lockscreen-win\scripts\pack_hwt.py --src D:\down\主题生成物\S008-国风建筑\build\S008-国风建筑 --out D:\down\主题生成物\S008-国风建筑\build\S008-国风建筑.hwt
+    lock/base/script.json                         6329
+    lock/base/resources/eave_glow.png             718
+    lock/base/resources/halo_0.png                11635
+    lock/base/resources/halo_1.png                6926
+    lock/base/resources/lock_wallpaper_0.jpg      1187630
+    lock/base/resources/unlock_wallpaper_0.jpg    1187630
+    preview/base/cover.jpg                        158668
+    preview/base/cover_icons.jpg                  8360
+BUILD_REPORT D:\down\主题生成物\S008-国风建筑\build\S008-国风建筑_build_report.json
+BUILD_PACKAGE OK out=D:\down\主题生成物\S008-国风建筑\build\S008-国风建筑.hwt size=3799765 copied=93 aigc_ok=0 aigc_failed=0 duration=1.01s

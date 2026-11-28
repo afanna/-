@@ -1,0 +1,33 @@
+{
+  "nodeName": "Wallpaper",
+  "attributes": {
+    "screenWidth": "540"
+  },
+  "childNodes": [
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "homeFallback",
+        "src": "home_wallpaper_0.jpg",
+        "isFullScreenNode": "true",
+        "isBackground": "true",
+        "scaleType": "center_crop"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "homeMotion",
+        "src": "home_dynamic.gif",
+        "loop": "true",
+        "x": "0",
+        "y": "0",
+        "w": "540",
+        "h": "1170",
+        "scaleType": "center_crop"
+      },
+      "childNodes": []
+    }
+  ]
+}

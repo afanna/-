@@ -1,0 +1,38 @@
+{
+  "src": "D:\\down\\主题生成物\\S009-暗黑美学\\theme_source",
+  "build_dir": "D:\\down\\主题生成物\\S009-暗黑美学\\build\\package_root",
+  "out": "D:\\down\\主题生成物\\S009-暗黑美学\\曜银_Obsidian_Silver_HarmonyOS7.hwt",
+  "forms": [
+    "lock",
+    "home",
+    "icons"
+  ],
+  "copied_files": 129,
+  "aigc": {
+    "enabled": false
+  },
+  "gate": {
+    "skipped": false,
+    "returncode": 0,
+    "log": "D:\\down\\主题生成物\\S009-暗黑美学\\reports\\final_build_gate.log",
+    "json": "D:\\down\\主题生成物\\S009-暗黑美学\\reports\\final_build_gate.json",
+    "tail": [
+      "WARN L03  lock/base/script.json: root.childNodes[0] 引用 #w，未发现同名 Var；若为系统变量请核对 Wiki",
+      "WARN L03  lock/base/script.json: root.childNodes[0] 引用 #h，未发现同名 Var；若为系统变量请核对 Wiki",
+      "WARN L03  lock/base/script.json: root.childNodes[1] 引用 #w，未发现同名 Var；若为系统变量请核对 Wiki",
+      "WARN L03  lock/base/script.json: root.childNodes[1] 引用 #h，未发现同名 Var；若为系统变量请核对 Wiki",
+      "WARN L07  lock/base/resources/lock_wallpaper_0.jpg: 锁屏存在连续 23% 高度的无内容空白带（阈值 18%）；请让主体铺满画面，不要用「渐暗收口」解释大片纯黑；当前为动态背景，仅核对静态兜底图",
+      "WARN L03  home/base/script.json: root.childNodes[0] 引用 #w，未发现同名 Var；若为系统变量请核对 Wiki",
+      "WARN L03  home/base/script.json: root.childNodes[0] 引用 #h，未发现同名 Var；若为系统变量请核对 Wiki",
+      "WARN L03  home/base/script.json: root.childNodes[1] 引用 #w，未发现同名 Var；若为系统变量请核对 Wiki",
+      "WARN L03  home/base/script.json: root.childNodes[1] 引用 #h，未发现同名 Var；若为系统变量请核对 Wiki",
+      "RESULT: FAIL=0 WARN=9；自动检查通过"
+    ]
+  },
+  "pack": {
+    "skipped": false,
+    "returncode": 0,
+    "size_bytes": 5688886
+  },
+  "duration_s": 2.0
+}
