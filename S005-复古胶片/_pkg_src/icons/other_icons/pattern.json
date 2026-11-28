@@ -1,0 +1,12 @@
+{
+  "icon_mask": {
+    "size": {
+      "width": 512,
+      "height": 512
+    },
+    "location": {
+      "x": 0,
+      "y": 0
+    }
+  }
+}
